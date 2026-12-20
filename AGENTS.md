@@ -1,0 +1,51 @@
+# AGENTS.md — Operating Instructions for Any Agent in This Repository
+
+This repository is an offline research/preparation repository for the **ICAR-ASRB Centralized Combined Examination 2026 (T-3 and T-4)**. Research cut-off: **20 December 2026**.
+
+## 1. Read the brain first
+Before doing anything, read `.opencode/brain.md`. It contains the project identity, verified facts, repository structure, source registers, conventions, environment notes, git state, and a session log. Treat it as the single source of truth for "where we are."
+
+## 2. Mandatory: update the brain at the end of every response
+At the end of **every** response (whether you changed files or just answered a question), you MUST:
+1. Open `.opencode/brain.md`.
+2. Refresh any fact that changed (status, counts, dates, decisions, new sources, new gaps).
+3. Append a new dated line to the "Session log" section describing what you did and the outcome.
+4. Save the file.
+
+If you did not change anything, still append a one-line session-log entry noting the interaction (e.g., "Answered question about X; no file changes.").
+
+## 3. Keep it in git (mandatory)
+After updating `.opencode/brain.md` (and any other files you changed):
+1. `git add -A` (`.gitignore` already excludes `_research/venv/` — never commit the venv).
+2. `git commit -m "<concise description of what changed>"`.
+3. `git push origin main`.
+4. Verify with `git fetch origin` + compare `git log --oneline -1` and `git log --oneline origin/main -1`.
+
+Do not leave uncommitted changes at the end of a response. Do not claim work is "pushed" unless you verified remote == local.
+
+## 4. Conventions (do not violate)
+- NEVER fabricate dates, timings, PYQs, links, or documents. Use status labels: OFFICIALLY CONFIRMED / TENTATIVE / NOT ANNOUNCED / HISTORICAL REFERENCE.
+- Do not label unofficial/coaching/memory-based papers as official PYQs; do not download pirated or paid copyrighted material.
+- Preserve earlier official notifications (never overwrite without retaining the original copy).
+- Keep study material / practice MCQs clearly labelled original/AI-generated where not official.
+- Do not claim "top-200 MCQs based on PYQ evidence"; do not guarantee 90%+; do not claim T-4 PYQs exist; do not claim monitoring is active.
+- Syllabus OM dated 28.09.2026 is common to T-3 and T-4 — do not invent a separate T-4 syllabus.
+- Mains negative marking = 1 mark per wrong answer (one-third of 3); document the wording ambiguity.
+- T-3 and T-4 share one preliminary paper; Mains is functional-group-specific; T-4 has vacancies only in A, B, C, D, J.
+- AgriDots 2016 reconstruction is a different question set (classification D) — excluded from all counts.
+- Research cut-off everywhere: 20 December 2026.
+
+## 5. Environment
+- Python venv: `_research/venv/Scripts/python.exe` (requests, bs4, pymupdf, pypdf, reportlab, openpyxl, xlsxwriter, docx, PIL). Global pip unavailable.
+- Use `curl.exe -k` where host TLS cert expired (asrb.gov.in, icar-crida.res.in); asrb.org.in unreachable.
+- PowerShell has no heredoc — write temp `.py` files with the write tool and run them; set `$env:PYTHONIOENCODING='utf-8'` before printing Unicode.
+- ReportLab tables fail (LayoutError) if one cell text is huge — split long lists into one row per item.
+
+## 6. If asked to add automatic monitoring
+Create a real recurring check first (automation tool), then claim it is active. Until then, state clearly that no monitoring exists and point to `Update_History.xlsx` ("Monitoring Status").
+
+## 7. Answering style
+- Be clear and concise; use clear file paths.
+- Do not reproduce `<background-result>` XML or internal tool noise in user-facing output.
+- Distinguish confirmed facts from tentative/unannounced/historical.
+- When in doubt about a fact, check the official source or record it as NOT ANNOUNCED / UNRESOLVED rather than guessing.

@@ -1,0 +1,96 @@
+# Brain / Context Model — ICAR-ASRB 2026 (T-3 & T-4)
+
+> Living context file. Any agent working in this repo MUST read this file first and UPDATE it at the end of every response (append a dated entry under "Session log" and refresh any stale facts). Keep it committed and pushed to git.
+
+Last updated: 20 December 2026 (research cut-off) — pushed commit `3932183`.
+
+## 1. Project identity
+- Repo: https://github.com/RajanCodesDev/ASRB_T3_T4 (branch `main`)
+- Local path: `C:\Users\shive\Desktop\AsrbT3_T4`
+- Objective: complete, verified, offline preparation repository for the **ICAR-ASRB Centralized Combined Examination 2026** covering BOTH Technical Assistant (T-3, ICAR Institutes) and Senior Technical Assistant (T-4, KVKs of ICAR).
+- Research cut-off / as-on date: **20 December 2026**. All "as on" statements use this date.
+
+## 2. Where we are (status)
+- Repository build COMPLETE and validated: 216 files, 90 PDFs, 9 Excel workbooks, 0 validation problems.
+- ZIP created: `ICAR_ASRB_2026_COMPLETE_PREPARATION.zip` (33.67 MB), integrity check passed.
+- Git: committed and pushed to `origin/main` (latest `3932183`). `.gitignore` excludes `_research/venv/`.
+- Root `README.md` indexes the whole project. Preparation repo has its own `README.md`.
+- No recurring monitoring automation exists (Chrome browse extension installed but paired-offline). Do NOT claim monitoring is active.
+
+## 3. Key verified facts (as on 20.12.2026)
+- Notification: F. No. 2(2)/2025-Exam dated **11.11.2026** — single combined notification; no separate T-3/T-4 notification; **no corrigendum** issued.
+- Application window: 18.11.2026 to **31.12.2026, 11:59 PM** (extended by notice dated 17.12.2026). Fee-payment and correction-window dates after extension are UNRESOLVED.
+- Syllabus: ICAR OM F. No. TS-19(6)/2024-Estt.IV (E-332924) dated **28.09.2026** — common to T-3 and T-4 (English 35 pp, Hindi 47 pp).
+- Vacancies (tentative): T-3 **1,254** (all 10 groups A–J); T-4 **139** (only A, B, C, D, J). Total 1,393. Pay Level 5 (T-3) / Level 6 (T-4).
+- Prelims (Paper-I, common, qualifying): GK 25 + English 25 + Quant 25 + General Agriculture 25 = 100 Q, 60 min, +1 / −0.25. Qualifying: UR 30%, EWS/OBC 25%, SC/ST/PwBD 20%. Shortlisting 1:15 of group vacancies, category-wise.
+- Mains (Paper-II, merit only): 100 Q × 3 = 300 marks, 120 min, −1 per wrong answer, group-specific syllabus. No interview.
+- Prelims date: **February 2027 (TENTATIVE, exact NOT ANNOUNCED)**. Mains date, admit card, city intimation, shift/reporting/gate timings, answer keys, results: NOT ANNOUNCED.
+- Age: 21–30 years as on closing date (relaxations per rules). Fee: UR Rs. 300 (one post)/Rs. 600 (both); EWS/OBC Rs. 150/Rs. 300; SC/ST/PwBD/Women/Transgender/Ex-Servicemen NIL.
+- Fisheries (Group C) provisional eligibility notice 18.12.2026 (Kerala HC order 16.12.2026, WP(C) 43825/2026): B.Sc. Aquaculture, B.Sc. Zoology, B.Sc. Industrial Fisheries, B.Sc. Zoology (Model 2 Aquaculture) provisionally permitted; fees non-refundable.
+- Contact: t3t42026@asrb.gov.in; 011-25846166 / 25848172 (Extn. 314).
+
+## 4. Historical (2016) facts
+- ASRB notice dated 02.06.2016: T-3 common written exam held 17.07.2016, 10:00–12:00, 52 ICAR institutes (single 2-hour paper). Hosted by ICAR-CRIDA (TLS expired; downloaded with curl -k).
+- 20-page helpBIOTECH scan on Google Drive = bilingual (Hindi + English) CCIITA-2016 booklet (18 pages) + 2-page signed Part-I answer key (Q1–85, dated 02.08.2016, Q10 = B+D). Classified A-equivalent (paper scan) / B-equivalent (key scan), marked Unverified (unofficial host).
+- AgriDots 2016 PDF = third-party reconstruction with a DIFFERENT question set (classification D); excluded from all frequency counts. The two only share section arithmetic.
+- Part-II (Q86–100) keys for Codes 01–04 are NOT in the collected extract → unavailable.
+- No authentic T-4 PYQ exists for any year.
+
+## 5. Ambiguities (recorded, not resolved)
+- AMB-01 Mains negative marking wording: "1/3 marks (i.e. 1 marks)" vs "1 mark i.e 0.33 per wrong answer". Used: 1 mark (one-third of 3) per wrong answer.
+- AMB-02/AMB-03 Fee-payment and correction-window dates after the 17.12.2026 extension: UNRESOLVED.
+- AMB-04 Tie-break: Mains aggregate, then Prelims marks, then Prelims Quantitative Aptitude marks, then older age / alphabetical.
+- AMB-05 2016 Q10 key = B+D.
+- AMB-06 Which 2016 document is genuine: scan (primary, A-/B-equivalent) vs AgriDots (D, excluded).
+
+## 6. Repository structure (13 folders)
+01_OFFICIAL_NOTIFICATIONS, 02_EXAM_DATES_AND_TIMINGS, 03_OFFICIAL_SYLLABUS, 04_EXAM_PATTERN_AND_MARKING, 05_PREVIOUS_YEAR_QUESTION_PAPERS, 06_OFFICIAL_ANSWER_KEYS, 07_PYQ_ANALYSIS, 08_STUDY_MATERIAL, 09_PRACTICE_QUESTIONS, 10_30_DAY_STUDY_PLAN, 11_TRACKERS_AND_DASHBOARD, 12_SOURCE_REGISTER, 13_FINAL_REPORT.
+- `08_STUDY_MATERIAL/` has General_Knowledge, General_English, Quantitative_Aptitude, General_Agriculture, T3_Technical (A–J), T4_Technical (A,B,C,D,J), Revision_Notes.
+- `09_PRACTICE_QUESTIONS/`: Preliminary_MCQ, Answer_Explanations, Mock_Tests, T3_Mains_MCQ, T4_Mains_MCQ.
+- `10_30_DAY_STUDY_PLAN/`: Daily_Timetable, T3_Preparation, T4_Preparation, Revision_Strategy, Exam_Strategy.
+- `11_TRACKERS_AND_DASHBOARD/`: 5 xlsx (main 10-sheet tracker, Study_Tracker, Mock_Test_Tracker, Syllabus_Completion, PYQ_Tracker).
+- `12_SOURCE_REGISTER/`: Verified_Sources, Download_Register, Missing_Documents, Update_History + Evidence/.
+- `13_FINAL_REPORT/`: 6 report PDFs + Validation_Report.txt.
+
+## 7. Source registers
+- `Verified_Sources.xlsx`: SRC-01..SRC-13, status labels, ambiguities, verification method.
+- `Download_Register.xlsx`: download attempts (incl. rejected/irrelevant), downloaded files with SHA-256 + page counts, full file inventory (216 files).
+- `Missing_Documents.xlsx`: 19 missing/unavailable items + "What IS available" sheet.
+- `Update_History.xlsx`: version history + "Monitoring Status" (no automation).
+
+## 8. Conventions / rules for agents
+- NEVER fabricate dates, timings, PYQs, links or documents. Use status labels OFFICIALLY CONFIRMED / TENTATIVE / NOT ANNOUNCED / HISTORICAL REFERENCE.
+- Do not label unofficial/coaching/memory-based papers as official PYQs; do not download pirated/paid copyrighted material.
+- Preserve earlier official notifications (never overwrite without retaining original).
+- Keep study material/practice MCQs clearly labelled original/AI-generated where not official.
+- Do not claim top-200 MCQs based on PYQ evidence; do not guarantee 90%+; do not claim T-4 PYQs exist; do not claim monitoring is active.
+- Syllabus OM dated 28.09.2026 is common to both posts — do not artificially differentiate.
+- Mains negative marking: 1 mark per wrong answer (one-third of 3); document the wording ambiguity.
+- T-3 and T-4 share one preliminary paper; Mains is functional-group-specific; T-4 has vacancies only in A, B, C, D, J.
+- AgriDots reconstruction is a different question set from the official scan → classification D, excluded from frequency counts.
+- Research cut-off everywhere: 20 December 2026.
+
+## 9. Environment / tooling
+- Python venv at `_research/venv/Scripts/python.exe` (has requests, bs4, pymupdf, pypdf, reportlab, openpyxl, xlsxwriter, docx, PIL). Global pip unavailable.
+- Use `curl.exe -k` where host TLS cert expired (asrb.gov.in, icar-crida.res.in); asrb.org.in unreachable.
+- PowerShell has no heredoc; write temp `.py` files with the write tool and run them; set `$env:PYTHONIOENCODING='utf-8'` before printing Unicode.
+- ReportLab tables fail (LayoutError) if one cell text is huge — split long lists into one row per item.
+- `build/` helper scripts `_patch*.py`, `_sheet.py` are temporary and can be deleted before final inventory (currently still present; harmless).
+- `data_pyq.py` has an unused `K = list(...)` line (harmless); real key is `KEY_TEXT`.
+
+## 10. Git
+- Remote: https://github.com/RajanCodesDev/ASRB_T3_T4.git (branch `main`).
+- `.gitignore` excludes `_research/venv/`.
+- Commit style: descriptive messages; push after committing. Auth configured globally (Shivendra Rajan / shivendrarajan10@gmail.com).
+
+## 11. Open / next steps (if continuing)
+- No further build work is required; repository is complete and validated.
+- If ASRB publishes new info: save PDF to the relevant folder without overwriting; add rows to Verified_Sources/Download_Register; update Missing_Documents; add Update_History row; update 02_EXAM_DATES_AND_TIMINGS and regenerate if needed; commit+push.
+- If the user asks for automatic monitoring: create a real recurring check (automation tool) first, then claim it is active. Do not claim otherwise.
+- Browser: Chrome browse extension installed via official script but paired-offline; research used direct HTTP + PyMuPDF.
+- Optional cleanup: delete `build/_patch*.py` and `build/_sheet.py` (harmless). Not required.
+
+## Session log
+- 2026-12-20: Full research + build completed. 216 files, 90 PDFs, 9 xlsx. Validation 0 problems. ZIP created (33.67 MB). Committed and pushed to origin/main (3932183). Root README.md added. `.opencode/` brain + AGENTS.md created.
+- 2026-12-20: Fetched HN top story on request: "Block Anthropic traffic from your websites" (github.com/lexuge), 793 points.
+- 2026-12-20: Created `.opencode/brain.md` and `AGENTS.md`; committed and pushed.
