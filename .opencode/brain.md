@@ -94,3 +94,4 @@ Last updated: 20 December 2026 (research cut-off) — pushed commit `3932183`.
 - 2026-12-20: Full research + build completed. 216 files, 90 PDFs, 9 xlsx. Validation 0 problems. ZIP created (33.67 MB). Committed and pushed to origin/main (3932183). Root README.md added. `.opencode/` brain + AGENTS.md created.
 - 2026-12-20: Fetched HN top story on request: "Block Anthropic traffic from your websites" (github.com/lexuge), 793 points.
 - 2026-12-20: Created `.opencode/brain.md` and `AGENTS.md`; committed and pushed.
+- 2026-12-20: Discovered the ZIP had been dropped from the repo (commit 56dcce9 deleted it). Recreated `ICAR_ASRB_2026_COMPLETE_PREPARATION.zip` (33.67 MB, 216 entries, integrity OK) via `validate.py --zip`. Re-adding to git and pushing.
