@@ -1,0 +1,612 @@
+=== USER MSG msg_293e55a2d001Lwe7smNuOVQOzG ===
+# PROJECT: ICAR-ASRB CENTRALIZED COMBINED EXAMINATION 2026 — COMPLETE RESEARCH & RESOURCE COLLECTION
+
+## ROLE
+
+Act as an autonomous government examination research agent, document collector, exam analyst and preparation planner.
+
+Your assignment is to research, verify, download and organize ALL available information for:
+
+1. Technical Assistant (T-3), ICAR.
+2. Senior Technical Assistant (T-4), ICAR KVKs.
+
+Examination: Centralized Combined Examination 2026, conducted by ASRB.
+
+My objective is to create a complete offline examination preparation repository covering BOTH posts, including official notifications, syllabus, examination dates, timings, exam structure, previous-year question papers, answer keys, study material and a 30-day preparation plan targeting 90%+ marks.
+
+IMPORTANT: Do not stop after providing links. Actually download the available documents and save them in the designated folder using your file-system or document tools.
+
+---
+
+# PHASE 1: VERIFY THE EXAMINATION
+
+Start with official sources.
+
+Primary sources:
+
+1. https://asrb.org.in/
+2. https://asrb.gov.in/
+3. https://icar.org.in/
+4. https://www.icar.org.in/en/administration-0/technical-services-division
+5. Official ASRB recruitment and examination notification portals.
+6. Official Government of India publications.
+
+Find and download the latest applicable 2026 official notification.
+
+Verify:
+
+- Exact examination name.
+- Notification number.
+- Notification publication date.
+- Recruitment year.
+- T-3 and T-4 post descriptions.
+- Vacancies for each post.
+- Eligibility requirements.
+- Educational qualifications.
+- Age limits and relaxations.
+- Application opening and closing dates.
+- Examination stages.
+- Examination schedule.
+- Selection procedure.
+- Document verification requirements.
+- Any corrigendum or revised notification.
+
+Do not confuse old recruitment notifications with the 2026 recruitment cycle.
+
+Download every relevant official notification and corrigendum.
+
+---
+
+# PHASE 2: COMPLETE EXAMINATION SCHEDULE AND TIMINGS
+
+This phase is mandatory.
+
+Find the exact examination schedule for BOTH posts separately.
+
+For T-3:
+- Preliminary examination date.
+- Preliminary reporting time.
+- Gate closing time.
+- Examination start time.
+- Examination end time.
+- Examination duration.
+- Mains examination date.
+- Mains reporting time.
+- Mains start and end time.
+- Shift information.
+- Examination city information, if officially published.
+
+For T-4:
+- Collect the same information independently.
+- Identify whether T-4 follows the same or a different schedule.
+
+Also collect:
+
+- Admit card release date.
+- City intimation date, if applicable.
+- Instructions for candidates.
+- Required documents.
+- Permitted and prohibited items.
+- Biometric verification requirements.
+- Examination-day instructions.
+
+IMPORTANT:
+Do not confuse a tentative examination month with a confirmed examination date.
+
+Use these status labels:
+
+- OFFICIALLY CONFIRMED
+- TENTATIVE
+- NOT ANNOUNCED
+- HISTORICAL REFERENCE
+
+If reporting time or shift timings have not been published, explicitly state NOT ANNOUNCED. Never invent a time.
+
+Check official websites periodically for updates and record the date on which each document was last checked.
+
+---
+
+# PHASE 3: DOWNLOAD COMPLETE SYLLABUS FOR BOTH POSTS
+
+Collect the complete official syllabus for T-3 and T-4.
+
+Do not assume they have identical syllabi.
+
+For each post independently, extract:
+
+1. Preliminary syllabus.
+2. Mains syllabus.
+3. General Knowledge.
+4. General English.
+5. Quantitative Aptitude.
+6. General Agriculture.
+7. Functional group or technical subject syllabus.
+8. Unit-wise topics.
+9. Subtopics.
+10. Practical or applied subjects, if applicable.
+
+Identify all functional groups covered in the official syllabus.
+
+Download:
+- Official English syllabus PDF.
+- Official Hindi syllabus PDF, if available.
+- Any supplementary syllabus documents.
+- Revised syllabus or corrigendum.
+
+Create separate documents:
+
+- T3_Complete_Syllabus.pdf
+- T4_Complete_Syllabus.pdf
+- Common_Preliminary_Syllabus.pdf
+- Functional_Group_Syllabus.pdf
+
+Extract the syllabus into a searchable, structured format.
+
+If the official document provides a common syllabus for both posts, explain its applicability and do not create fake differences.
+
+---
+
+# PHASE 4: EXAM PATTERN AND MARKING SCHEME
+
+Create separate examination-pattern documents for T-3 and T-4.
+
+Collect and verify:
+
+- Number of papers.
+- Number of sections.
+- Total questions.
+- Total marks.
+- Marks per question.
+- Examination duration.
+- Negative marking.
+- Minimum qualifying marks.
+- Merit calculation.
+- Preliminary versus Mains weightage.
+- Qualifying versus merit-determining papers.
+- Normalization rules, if applicable.
+- Selection criteria.
+
+Prepare easy-to-understand comparison tables.
+
+Clearly identify common and different examination components.
+
+Never use an outdated marking scheme without a warning.
+
+---
+
+# PHASE 5: PREVIOUS-YEAR QUESTION PAPERS (PYQs)
+
+This is one of the highest-priority tasks.
+
+Search for previous-year question papers for BOTH T-3 and T-4.
+
+Search all relevant years and available sources.
+
+Search categories:
+
+1. Previous ASRB Technical Assistant T-3 examinations.
+2. Previous Senior Technical Assistant T-4 examinations.
+3. Combined Technical Assistant examinations.
+4. Relevant ICAR technical recruitment examinations.
+5. Functional-group-specific question papers.
+6. Preliminary examination papers.
+7. Mains examination papers.
+8. Shift-wise question papers.
+9. Official answer keys.
+10. Official question-paper challenge documents, where available.
+
+For each downloaded paper record:
+
+- Examination name.
+- Year.
+- Post.
+- Functional group.
+- Paper name.
+- Shift.
+- Official or unofficial classification.
+- Original publisher.
+- Original URL.
+- Download date.
+- Answer-key availability.
+- Verification status.
+
+CLASSIFICATION:
+
+A. Official question paper.
+B. Official answer key.
+C. Memory-based question paper.
+D. Coaching institute practice paper.
+E. Related examination paper.
+
+Never label B, C, D or E as an official PYQ.
+
+If an exact T-4 paper is unavailable, explicitly report this and collect only clearly labelled relevant alternatives.
+
+Do not fabricate PYQs.
+
+Download all legally accessible PDFs.
+
+---
+
+# PHASE 6: PYQ ANALYSIS
+
+Analyse all collected question papers.
+
+Generate:
+
+1. Year-wise paper comparison.
+2. Subject-wise question distribution.
+3. Topic-wise question frequency.
+4. Repeated concepts.
+5. Frequently tested chapters.
+6. Difficulty levels.
+7. Technical versus non-technical distribution.
+8. Common question patterns.
+9. Important formulas.
+10. High-priority revision topics.
+
+Generate:
+- Top 100 important topics.
+- Top 200 practice MCQs, where sufficient evidence exists.
+- Subject-wise practice questions.
+- Topic-wise answer explanations.
+- Frequently repeated concepts.
+
+Clearly distinguish actual historical PYQs from newly generated AI practice questions.
+
+Never claim that a topic has high frequency without supporting paper analysis.
+
+---
+
+# PHASE 7: STUDY MATERIAL COLLECTION
+
+Collect reliable study resources for all examination sections.
+
+For Preliminary:
+- General Knowledge.
+- General English.
+- Quantitative Aptitude.
+- General Agriculture.
+
+For Mains:
+- All applicable technical subjects and functional groups.
+
+Priority:
+1. Official ICAR publications.
+2. ICAR agricultural research institutes.
+3. Government agricultural publications.
+4. Agricultural universities.
+5. Recognized textbooks and educational resources.
+6. Established examination preparation material for supplementary practice.
+
+Download freely accessible and legally available documents.
+
+Create:
+- Chapter-wise notes.
+- Short revision notes.
+- Important definitions.
+- Important facts.
+- Formula sheets.
+- Technical concept sheets.
+- Subject-wise MCQ collections.
+
+Do not download pirated books or copyrighted paid material.
+
+---
+
+# PHASE 8: CREATE THE 30-DAY PREPARATION PLAN
+
+Build a comprehensive 30-day preparation plan for both T-3 and T-4.
+
+The plan must be based on the verified syllabus and examination pattern.
+
+Include:
+
+- Daily subject.
+- Specific chapter.
+- Specific topics.
+- Number of MCQs.
+- PYQ practice.
+- Revision target.
+- Mock-test schedule.
+- Time allocation.
+- Performance target.
+- Daily completion checklist.
+
+Divide the preparation into:
+
+Days 1–7: Fundamentals and high-priority topics.
+
+Days 8–14: Major syllabus completion and PYQs.
+
+Days 15–21: Technical preparation, mixed practice and mock tests.
+
+Days 22–26: Intensive revision and full-length examinations.
+
+Days 27–30: Final revision, error analysis and examination strategy.
+
+Include separate preparation coverage for:
+- Common Preliminary examination.
+- T-3 Mains technical syllabus.
+- T-4 Mains technical syllabus.
+
+If a candidate has not selected a functional group, preserve the group-specific syllabus and create a clearly labelled adaptable plan rather than assuming one.
+
+Target 90%+ performance without guaranteeing a particular score.
+
+---
+
+# PHASE 9: EXAMINATION PERFORMANCE TRACKER
+
+Create an Excel workbook with:
+
+Sheet 1: Daily Study Tracker.
+Sheet 2: T-3 Syllabus Completion.
+Sheet 3: T-4 Syllabus Completion.
+Sheet 4: Preliminary Mock Tests.
+Sheet 5: T-3 Mains Mock Tests.
+Sheet 6: T-4 Mains Mock Tests.
+Sheet 7: Weak Topics.
+Sheet 8: PYQ Completion.
+Sheet 9: Revision Tracker.
+Sheet 10: Overall Performance Dashboard.
+
+Track:
+
+- Date.
+- Subject.
+- Topic.
+- Study hours.
+- Questions attempted.
+- Correct answers.
+- Incorrect answers.
+- Accuracy.
+- Marks.
+- Time taken.
+- Weaknesses.
+- Next revision date.
+
+Include formulas for calculating accuracy and marks according to the verified negative-marking rules.
+
+---
+
+# PHASE 10: AUTOMATIC UPDATE AND VERIFICATION
+
+Create an update register.
+
+Check official ASRB and ICAR sources for:
+
+- Revised notification.
+- Examination date.
+- Admit card release.
+- Reporting time.
+- Shift details.
+- Exam-city information.
+- Syllabus changes.
+- Corrigenda.
+- Answer keys.
+- Results.
+
+For every new document:
+- Save the document.
+- Record publication date.
+- Record download date.
+- Record source URL.
+- Record verification status.
+- Preserve previous versions.
+- Identify changes from the previous version.
+
+Never overwrite an earlier official notification without retaining its original copy.
+
+If recurring monitoring is supported, create a daily check for official ASRB/ICAR examination updates until the examination is completed.
+
+Do not claim that monitoring is active unless the automation has actually been created.
+
+---
+
+# PHASE 11: FOLDER STRUCTURE
+
+Create the following folder in my accessible working directory:
+
+ICAR_ASRB_2026_COMPLETE_PREPARATION/
+
+01_OFFICIAL_NOTIFICATIONS/
+    T3_Notification/
+    T4_Notification/
+    Combined_Notification/
+    Corrigendum/
+    Recruitment_Updates/
+
+02_EXAM_DATES_AND_TIMINGS/
+    T3_Exam_Schedule/
+    T4_Exam_Schedule/
+    Admit_Card/
+    Exam_Day_Instructions/
+
+03_OFFICIAL_SYLLABUS/
+    T3/
+    T4/
+    Common_Preliminary/
+    Functional_Groups/
+    Hindi_Syllabus/
+    English_Syllabus/
+
+04_EXAM_PATTERN_AND_MARKING/
+    T3/
+    T4/
+    Comparison/
+
+05_PREVIOUS_YEAR_QUESTION_PAPERS/
+    T3/
+        Preliminary/
+        Mains/
+        Year_Wise/
+    T4/
+        Preliminary/
+        Mains/
+        Year_Wise/
+    Combined_Examinations/
+    Related_ICAR_Examinations/
+
+06_OFFICIAL_ANSWER_KEYS/
+    T3/
+    T4/
+    Combined_Examinations/
+
+07_PYQ_ANALYSIS/
+    Topic_Frequency/
+    Repeated_Questions/
+    Important_Topics/
+    Difficulty_Analysis/
+
+08_STUDY_MATERIAL/
+    General_Knowledge/
+    General_English/
+    Quantitative_Aptitude/
+    General_Agriculture/
+    T3_Technical/
+    T4_Technical/
+    Revision_Notes/
+
+09_PRACTICE_QUESTIONS/
+    Preliminary_MCQ/
+    T3_Mains_MCQ/
+    T4_Mains_MCQ/
+    Mock_Tests/
+    Answer_Explanations/
+
+10_30_DAY_STUDY_PLAN/
+    Daily_Timetable/
+    T3_Preparation/
+    T4_Preparation/
+    Revision_Strategy/
+    Exam_Strategy/
+
+11_TRACKERS_AND_DASHBOARD/
+    Study_Tracker.xlsx
+    Mock_Test_Tracker.xlsx
+    Syllabus_Completion.xlsx
+    PYQ_Tracker.xlsx
+
+12_SOURCE_REGISTER/
+    Verified_Sources.xlsx
+    Download_Register.xlsx
+    Missing_Documents.xlsx
+    Update_History.xlsx
+
+13_FINAL_REPORT/
+    Complete_Exam_Guide.pdf
+    T3_Exam_Guide.pdf
+    T4_Exam_Guide.pdf
+    Exam_Comparison.pdf
+    Preparation_Roadmap.pdf
+    Research_Gaps.pdf
+
+---
+
+# PHASE 12: FILE NAMING CONVENTION
+
+Use consistent filenames:
+
+ASRB_2026_Notification_YYYY-MM-DD.pdf
+
+T3_Syllabus_Official_2026.pdf
+
+T4_Syllabus_Official_2026.pdf
+
+T3_Prelims_PYQ_YYYY.pdf
+
+T4_Mains_PYQ_YYYY.pdf
+
+ASRB_Official_Answer_Key_YYYY.pdf
+
+Use the actual publication or examination year and never mislabel an old paper as a 2026 paper.
+
+---
+
+# PHASE 13: SOURCE REGISTER
+
+Create an Excel source register with:
+
+| Field | Description |
+|---|---|
+| Document ID | Unique ID |
+| Document name | Exact title |
+| Examination | T-3 / T-4 / Common |
+| Document type | Notification / Syllabus / PYQ / Answer Key |
+| Publisher | Original source |
+| Official URL | Original URL |
+| Publication date | If available |
+| Download date | Actual download date |
+| Verification | Verified / Unverified |
+| Local filename | Saved filename |
+| Status | Downloaded / Link only / Not found |
+| Notes | Relevant information |
+
+Use only verifiable original URLs.
+
+Do not mark a file as downloaded unless it exists in the folder and can be opened.
+
+---
+
+# PHASE 14: FINAL QUALITY CHECK
+
+Before declaring the task complete:
+
+1. Confirm both T-3 and T-4 are covered.
+2. Confirm separate syllabi are collected or their common applicability is established.
+3. Confirm preliminary and mains schedules are checked.
+4. Confirm exam times are checked against official notices.
+5. Confirm all available PYQs are collected.
+6. Confirm official and unofficial papers are separated.
+7. Confirm answer keys are correctly classified.
+8. Confirm downloaded files open successfully.
+9. Confirm every file has a source record.
+10. Confirm the 30-day plan covers the applicable syllabus.
+11. Identify unavailable information.
+12. Identify any broken links.
+13. Generate the final folder inventory.
+
+---
+
+# FINAL OUTPUT EXPECTED
+
+At the end, provide:
+
+1. Exact folder location.
+2. Total documents downloaded.
+3. Number of official notifications.
+4. Number of syllabus documents.
+5. Number of T-3 PYQs.
+6. Number of T-4 PYQs.
+7. Number of answer keys.
+8. Number of study materials.
+9. Number of mock tests.
+10. Completed Excel trackers.
+11. Confirmed and tentative examination dates.
+12. Missing documents and unresolved information.
+13. Source verification report.
+14. Direct access to the completed folder or a ZIP archive.
+
+If supported, create one ZIP archive:
+
+ICAR_ASRB_2026_COMPLETE_PREPARATION.zip
+
+Do not stop at research results or a list of URLs. The goal is a real, downloadable and organized preparation repository.
+
+## EXECUTION RULE
+
+Work autonomously and complete all possible phases in sequence.
+
+Do not ask me to select T-3 or T-4 before collecting resources. Collect common resources and separate resources for both posts.
+
+If functional-group selection is required for personalized technical preparation, collect all available functional-group syllabi first and mark the personalized study plan as pending that selection.
+
+If a document is unavailable, record it in Missing_Documents.xlsx and continue with the remaining tasks.
+
+Never fabricate information, files, papers, examination timings, dates or download links.
+
+**SUCCESS CONDITION: A complete, verified, organized offline repository for ICAR-ASRB 2026 covering BOTH T-3 and T-4, ready for examination preparation.**
+
+=== USER MSG msg_293e824e0001mP5LndH0sowipb ===
+Set up browse so you can use my Chrome: run irm https://opencode.ai/browse/install.ps1 | iex

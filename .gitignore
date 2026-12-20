@@ -1,0 +1,15 @@
+﻿# Python environment (recreatable; not source)
+_research/venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Large generated artifacts optional - keep ZIP committed (uncomment to exclude)
+# ICAR_ASRB_2026_COMPLETE_PREPARATION.zip

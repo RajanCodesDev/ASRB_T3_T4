@@ -1,0 +1,151 @@
+VALIDATION REPORT - ICAR_ASRB_2026_COMPLETE_PREPARATION
+Generated: 20 December 2026 (research cut-off)
+
+SUMMARY
+  Total files: 216
+  Total size: 34.24 MB
+  PDF files: 90 (all opened with PyMuPDF: PASS)
+  XLSX workbooks: 9 (all opened with openpyxl: PASS)
+  Zero-byte / non-PDF-masquerade issues: 0
+  Problems: 0 | Warnings: 3
+
+FILES PER TOP-LEVEL FOLDER
+  01_OFFICIAL_NOTIFICATIONS              9
+  02_EXAM_DATES_AND_TIMINGS              8
+  03_OFFICIAL_SYLLABUS                   12
+  04_EXAM_PATTERN_AND_MARKING            7
+  05_PREVIOUS_YEAR_QUESTION_PAPERS       12
+  06_OFFICIAL_ANSWER_KEYS                5
+  07_PYQ_ANALYSIS                        14
+  08_STUDY_MATERIAL                      51
+  09_PRACTICE_QUESTIONS                  52
+  10_30_DAY_STUDY_PLAN                   15
+  11_TRACKERS_AND_DASHBOARD              6
+  12_SOURCE_REGISTER                     9
+  13_FINAL_REPORT                        14
+  (root files)                           0
+
+XLSX WORKBOOKS AND SHEETS
+  11_TRACKERS_AND_DASHBOARD/ICAR_ASRB_2026_Exam_Performance_Tracker.xlsx
+     sheets (10): Daily Study Tracker[304 rows]; T-3 Syllabus Completion[101 rows]; T-4 Syllabus Completion[54 rows]; Preliminary Mock Tests[34 rows]; T-3 Mains Mock Tests[44 rows]; T-4 Mains Mock Tests[44 rows]; Weak Topics[154 rows]; PYQ Completion[30 rows]; Revision Tracker[124 rows]; Overall Performance Dashboard[70 rows]
+  11_TRACKERS_AND_DASHBOARD/Mock_Test_Tracker.xlsx
+     sheets (4): Prelims Mocks[34 rows]; T-3 Mains Mocks[44 rows]; T-4 Mains Mocks[44 rows]; Score Dashboard[20 rows]
+  11_TRACKERS_AND_DASHBOARD/PYQ_Tracker.xlsx
+     sheets (2): PYQ & Practice Log[30 rows]; Paper Register[12 rows]
+  11_TRACKERS_AND_DASHBOARD/Study_Tracker.xlsx
+     sheets (2): Daily Study Log[304 rows]; Phase Summary[13 rows]
+  11_TRACKERS_AND_DASHBOARD/Syllabus_Completion.xlsx
+     sheets (3): T-3 Syllabus[101 rows]; T-4 Syllabus[54 rows]; Group Summary[17 rows]
+  12_SOURCE_REGISTER/Download_Register.xlsx
+     sheets (3): Download Attempts[19 rows]; Downloaded Files[19 rows]; Generated Deliverables[220 rows]
+  12_SOURCE_REGISTER/Missing_Documents.xlsx
+     sheets (2): Missing Documents[23 rows]; What IS available[15 rows]
+  12_SOURCE_REGISTER/Update_History.xlsx
+     sheets (2): Update History[17 rows]; Monitoring Status[10 rows]
+  12_SOURCE_REGISTER/Verified_Sources.xlsx
+     sheets (4): Verified Sources[17 rows]; Status Labels[13 rows]; Ambiguities[10 rows]; Verification Method[12 rows]
+
+PDF FILES (path | pages | bytes)
+  OK  01_OFFICIAL_NOTIFICATIONS/Combined_Notification/ASRB_2026_Notification_2026-11-11.pdf                      34 pages    1373672 bytes
+  OK  01_OFFICIAL_NOTIFICATIONS/Combined_Notification/ASRB_2026_Notification_2026-11-11_HomePageCopy_with_Cover.pdf  35 pages    1994839 bytes
+  OK  01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Notice_Application_Extension_2026-12-17.pdf         1 pages      94664 bytes
+  OK  01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Notice_Fisheries_Eligibility_2026-12-18.pdf         1 pages     826930 bytes
+  OK  02_EXAM_DATES_AND_TIMINGS/ASRB_2026_Schedule_Status_T3_T4_2026-12-20.pdf                                    2 pages       8486 bytes
+  OK  02_EXAM_DATES_AND_TIMINGS/Exam_Day_Instructions/ASRB_2026_Exam_Day_Instructions_From_Notification.pdf       2 pages       7998 bytes
+  OK  03_OFFICIAL_SYLLABUS/Common_Preliminary/Common_Preliminary_Syllabus.pdf                                     2 pages       6465 bytes
+  OK  03_OFFICIAL_SYLLABUS/English_Syllabus/T3T4_Syllabus_Official_English_2026.pdf                              35 pages    6069033 bytes
+  OK  03_OFFICIAL_SYLLABUS/Functional_Groups/Functional_Group_Syllabus.pdf                                       22 pages      71876 bytes
+  OK  03_OFFICIAL_SYLLABUS/Hindi_Syllabus/T3T4_Syllabus_Official_Hindi_2026.pdf                                  47 pages    1696846 bytes
+  OK  03_OFFICIAL_SYLLABUS/T3/T3_Complete_Syllabus.pdf                                                           26 pages      82046 bytes
+  OK  03_OFFICIAL_SYLLABUS/T3/T3_Syllabus_Official_2026.pdf                                                      35 pages    6069033 bytes
+  OK  03_OFFICIAL_SYLLABUS/T4/T4_Complete_Syllabus.pdf                                                           17 pages      54265 bytes
+  OK  03_OFFICIAL_SYLLABUS/T4/T4_Syllabus_Official_2026.pdf                                                      35 pages    6069033 bytes
+  OK  04_EXAM_PATTERN_AND_MARKING/Comparison/T3_vs_T4_Exam_Comparison.pdf                                         3 pages      10137 bytes
+  OK  04_EXAM_PATTERN_AND_MARKING/T3/T3_Exam_Pattern_And_Marking_Scheme.pdf                                       3 pages      13138 bytes
+  OK  04_EXAM_PATTERN_AND_MARKING/T4/T4_Exam_Pattern_And_Marking_Scheme.pdf                                       3 pages      13373 bytes
+  OK  05_PREVIOUS_YEAR_QUESTION_PAPERS/Combined_Examinations/T3_2016_CCIITA_Question_Paper_Scan_UnofficialHost.pdf  18 pages    6317926 bytes
+  OK  05_PREVIOUS_YEAR_QUESTION_PAPERS/Combined_Examinations/T3_2016_Paper_Reconstruction_With_Key_AgriDots_ThirdParty.pdf  18 pages     571468 bytes
+  OK  05_PREVIOUS_YEAR_QUESTION_PAPERS/Related_ICAR_Examinations/ASRB_2016_Notice_T3_Common_Written_Exam_2016-06-02.pdf   8 pages     821979 bytes
+  OK  06_OFFICIAL_ANSWER_KEYS/T3/ASRB_Official_Answer_Key_2016_T3_PartI_Scan_UnofficialHost.pdf                   2 pages     980819 bytes
+  OK  07_PYQ_ANALYSIS/00_PYQ_Analysis_Overview.pdf                                                                2 pages       9261 bytes
+  OK  07_PYQ_ANALYSIS/Difficulty_Analysis/Difficulty_And_Pattern_Observations_2016.pdf                            2 pages       7888 bytes
+  OK  07_PYQ_ANALYSIS/Important_Topics/Top_100_Priority_Topics.pdf                                                5 pages      17844 bytes
+  OK  07_PYQ_ANALYSIS/Repeated_Questions/Repeated_Concepts_2016.pdf                                               2 pages       7707 bytes
+  OK  07_PYQ_ANALYSIS/Topic_Frequency/Subject_Wise_Distribution_2016.pdf                                          3 pages      11331 bytes
+  OK  07_PYQ_ANALYSIS/Topic_Frequency/Topic_Wise_Frequency_2016.pdf                                               7 pages      23106 bytes
+  OK  08_STUDY_MATERIAL/General_Agriculture/General_Agriculture_Notes.pdf                                         7 pages      31236 bytes
+  OK  08_STUDY_MATERIAL/General_English/General_English_Notes.pdf                                                 3 pages      13856 bytes
+  OK  08_STUDY_MATERIAL/General_Knowledge/General_Knowledge_Notes.pdf                                             4 pages      17863 bytes
+  OK  08_STUDY_MATERIAL/Quantitative_Aptitude/Quantitative_Aptitude_Notes_And_Formulas.pdf                        3 pages      12523 bytes
+  OK  08_STUDY_MATERIAL/Revision_Notes/Error_Log_And_Revision_Register_Template.pdf                               1 pages       4390 bytes
+  OK  08_STUDY_MATERIAL/Revision_Notes/Formula_Sheet_Quant_Aptitude_And_Agriculture.pdf                           2 pages       8208 bytes
+  OK  08_STUDY_MATERIAL/Revision_Notes/Last_7_Days_And_Exam_Day_Timer_Strategy.pdf                                1 pages       4686 bytes
+  OK  08_STUDY_MATERIAL/Revision_Notes/Rapid_Revision_150_One_Liners.pdf                                          6 pages      25995 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_A_Agriculture_Technical_Notes.pdf                                      3 pages      13079 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_B_Animal_Science_Technical_Notes.pdf                                   3 pages      11704 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_C_Fisheries_Science_Technical_Notes.pdf                                3 pages      11385 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_D_Social_Science_Home_Science_Technical_Notes.pdf                      2 pages       7337 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_E_Civil_Engineering_Technical_Notes.pdf                                2 pages       9026 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_F_Agricultural_Engineering_Technical_Notes.pdf                         2 pages       8034 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_G_Electrical_Engineering_Technical_Notes.pdf                           3 pages      10671 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_H_Electronics_Instrumentation_Engineering_Technical_Notes.pdf          3 pages      11660 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_I_Library_Information_Science_Technical_Notes.pdf                      3 pages      11034 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/Group_J_Information_Technology_Technical_Notes.pdf                           4 pages      19362 bytes
+  OK  08_STUDY_MATERIAL/T3_Technical/T3_Mains_Technical_Notes_Compendium.pdf                                     21 pages      92196 bytes
+  OK  08_STUDY_MATERIAL/T4_Technical/Group_A_Agriculture_Technical_Notes.pdf                                      3 pages      13081 bytes
+  OK  08_STUDY_MATERIAL/T4_Technical/Group_B_Animal_Science_Technical_Notes.pdf                                   3 pages      11707 bytes
+  OK  08_STUDY_MATERIAL/T4_Technical/Group_C_Fisheries_Science_Technical_Notes.pdf                                3 pages      11388 bytes
+  OK  08_STUDY_MATERIAL/T4_Technical/Group_D_Social_Science_Home_Science_Technical_Notes.pdf                      2 pages       7339 bytes
+  OK  08_STUDY_MATERIAL/T4_Technical/Group_J_Information_Technology_Technical_Notes.pdf                           4 pages      19363 bytes
+  OK  08_STUDY_MATERIAL/T4_Technical/T4_Mains_Technical_Notes_Compendium.pdf                                     12 pages      54041 bytes
+  OK  09_PRACTICE_QUESTIONS/Answer_Explanations/Prelims_200_Answer_Key_And_Explanations_Original_AI.pdf           5 pages      24640 bytes
+  OK  09_PRACTICE_QUESTIONS/Mock_Tests/Prelims_Mock_Test_01_100Q_Original_AI.pdf                                  5 pages      24510 bytes
+  OK  09_PRACTICE_QUESTIONS/Mock_Tests/Prelims_Mock_Test_02_100Q_Original_AI.pdf                                  5 pages      25759 bytes
+  OK  09_PRACTICE_QUESTIONS/Preliminary_MCQ/General_Agriculture_Practice_50_Questions_Original_AI.pdf             3 pages      13180 bytes
+  OK  09_PRACTICE_QUESTIONS/Preliminary_MCQ/General_English_Practice_50_Questions_Original_AI.pdf                 3 pages      12050 bytes
+  OK  09_PRACTICE_QUESTIONS/Preliminary_MCQ/General_Knowledge_Practice_50_Questions_Original_AI.pdf               3 pages      14535 bytes
+  OK  09_PRACTICE_QUESTIONS/Preliminary_MCQ/Prelims_Practice_MCQ_200_Questions_Original_AI.pdf                    6 pages      27427 bytes
+  OK  09_PRACTICE_QUESTIONS/Preliminary_MCQ/Quantitative_Aptitude_Practice_50_Questions_Original_AI.pdf           3 pages      11660 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_A_Agriculture_Practice_Original_AI.pdf                    2 pages       7774 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_B_Animal_Science_Practice_Original_AI.pdf                 1 pages       5429 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_C_Fisheries_Science_Practice_Original_AI.pdf              1 pages       5570 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_D_Social_Science_Home_Science_Practice_Original_AI.pdf    2 pages       6408 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_E_Civil_Engineering_Practice_Original_AI.pdf              1 pages       5595 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_F_Agricultural_Engineering_Practice_Original_AI.pdf       1 pages       5632 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_G_Electrical_Engineering_Practice_Original_AI.pdf         2 pages       6445 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_H_Electronics_Instrumentation_Engineering_Practice_Original_AI.pdf   2 pages       6525 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_I_Library_Information_Science_Practice_Original_AI.pdf    2 pages       6419 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Group_J_Information_Technology_Practice_Original_AI.pdf         1 pages       5292 bytes
+  OK  09_PRACTICE_QUESTIONS/T3_Mains_MCQ/T3_Mains_Sectional_Practice_Compendium_All_Groups_Original_AI.pdf        8 pages      33498 bytes
+  OK  09_PRACTICE_QUESTIONS/T4_Mains_MCQ/T4_Mains_Group_A_Agriculture_Practice_Original_AI.pdf                    2 pages       7773 bytes
+  OK  09_PRACTICE_QUESTIONS/T4_Mains_MCQ/T4_Mains_Group_B_Animal_Science_Practice_Original_AI.pdf                 1 pages       5429 bytes
+  OK  09_PRACTICE_QUESTIONS/T4_Mains_MCQ/T4_Mains_Group_C_Fisheries_Science_Practice_Original_AI.pdf              1 pages       5569 bytes
+  OK  09_PRACTICE_QUESTIONS/T4_Mains_MCQ/T4_Mains_Group_D_Social_Science_Home_Science_Practice_Original_AI.pdf    2 pages       6407 bytes
+  OK  09_PRACTICE_QUESTIONS/T4_Mains_MCQ/T4_Mains_Group_J_Information_Technology_Practice_Original_AI.pdf         1 pages       5292 bytes
+  OK  09_PRACTICE_QUESTIONS/T4_Mains_MCQ/T4_Mains_Sectional_Practice_Compendium_Groups_A_B_C_D_J_Original_AI.pdf   4 pages      18453 bytes
+  OK  10_30_DAY_STUDY_PLAN/30_Day_Study_Plan_Complete.pdf                                                         6 pages      22433 bytes
+  OK  10_30_DAY_STUDY_PLAN/Daily_Timetable/30_Day_Daily_Timetable.pdf                                             5 pages      17772 bytes
+  OK  10_30_DAY_STUDY_PLAN/Daily_Timetable/Daily_Completion_Checklist_Template.pdf                                1 pages       4233 bytes
+  OK  10_30_DAY_STUDY_PLAN/Exam_Strategy/Exam_Day_Strategy_And_Time_Management.pdf                                2 pages       8388 bytes
+  OK  10_30_DAY_STUDY_PLAN/Revision_Strategy/Revision_Cycle_And_Error_Analysis_Plan.pdf                           2 pages       6964 bytes
+  OK  10_30_DAY_STUDY_PLAN/T3_Preparation/T3_30_Day_Plan_Technical_Track.pdf                                      3 pages      10116 bytes
+  OK  10_30_DAY_STUDY_PLAN/T4_Preparation/T4_30_Day_Plan_Technical_Track.pdf                                      2 pages       7532 bytes
+  OK  13_FINAL_REPORT/Complete_Exam_Guide.pdf                                                                     9 pages      30271 bytes
+  OK  13_FINAL_REPORT/Exam_Comparison.pdf                                                                         3 pages      11329 bytes
+  OK  13_FINAL_REPORT/Preparation_Roadmap.pdf                                                                     4 pages      16169 bytes
+  OK  13_FINAL_REPORT/Research_Gaps.pdf                                                                           4 pages      15495 bytes
+  OK  13_FINAL_REPORT/T3_Exam_Guide.pdf                                                                           6 pages      20373 bytes
+  OK  13_FINAL_REPORT/T4_Exam_Guide.pdf                                                                           5 pages      19641 bytes
+
+PROBLEMS
+  None.
+
+WARNINGS / NOTES
+  [NOTE] Low text on first pages (may be a scan): 01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Notice_Application_Extension_2026-12-17.pdf
+  [NOTE] Low text on first pages (may be a scan): 05_PREVIOUS_YEAR_QUESTION_PAPERS/Related_ICAR_Examinations/ASRB_2016_Notice_T3_Common_Written_Exam_2016-06-02.pdf
+  [NOTE] Low text on first pages (may be a scan): 06_OFFICIAL_ANSWER_KEYS/T3/ASRB_Official_Answer_Key_2016_T3_PartI_Scan_UnofficialHost.pdf
+
+NOTES
+  - Low-text warnings are expected for scanned official notices (17.12.2026 extension notice, 2016 notice) and the historical 2016 scans.
+  - Source verification: official downloads from asrb.gov.in and icar.org.in; historical 2016 booklet/key scans from an unofficial host are marked Unverified and classification A-/B-equivalent; AgriDots is classification D.
+  - Every file in the repository is listed in Repository_Inventory.csv (relative path, size, SHA-256).

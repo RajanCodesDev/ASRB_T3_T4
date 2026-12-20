@@ -1,0 +1,2362 @@
+बड ववरण/Bid Details
+बड बंद होने क तारख/समय /Bid End Date/Time
+06-01-2027 12:00:00
+बड खुलने क तारख/समय /Bid Opening
+Date/Time
+07-01-2027 12:00:00
+बड पेशकश वैधता (बंद होने क तारख से)/Bid Offer
+Validity (From End Date)
+180 (Days)
+मं ालय/रा!य का नाम/Ministry/State Name
+Ministry Of Agriculture And Farmers Welfare
+वभाग का नाम/Department Name
+Department Of Agricultural Research And Education (dare)
+संगठन का नाम/Organisation Name
+Agricultural Scientists Recruitment Board
+काया%लय का नाम/Office Name
+Chayan Bhavan Pusa New Delhi
+िशकायत िनवारण के संपक% ववरण/ Contact details of
+Grievance redressal
+HOD Email id :nareshs.icar@nic.in 
+Buyer Email id: kumarnilesh.icar@gov.in
+व'तु (ेणी /Item Category
+Custom Bid for Services - As per tender documents
+समान (ेणी/Similar Category
+Examination Service
+Cyber Security Audit
+अनुबंध अविध /Contract Period
+ 2 Year(s) 1 Day(s)
+पछले 3 व-ीय वष/ का बडर का 0यूनतम औसत वाष%क
+व-ीय टन%ओवर/Minimum Average Annual
+Turnover of the bidder (For the last 3
+Financial Years)
+500 Lakh (s)
+उ0हं/समान सेवा के िलए अपे78त वगत अनुभव के
+वष%/Years of Past Experience Required for
+same/similar service
+5 Year (s)
+इसी तरह क सेवाओं का पछला आव;यक अनुभव है/Past
+Experience of Similar Services required
+Yes
+टन%ओवर पा ता मानदंड/Turnover eligibility criteria
+To be verified by the buyer at the time of technical
+evaluation
+एमएसएमई के िलए अनुभव के वष/ और टन%ओवर से छूट =दान
+क गई है/MSE Relaxation for Years of
+Experience and Turnover
+No
+'टाट%अप के िलए अनुभव के वष/ और टन%ओवर से छूट =दान
+क गई है /Startup Relaxation for Years of
+Experience and Turnover
+No
+ 
+बड सं>या/Bid Number: GEM/2026/B/8390845
+?दनांक /Dated: 16-12-2026
+बड द'तावेज़ / Bid Document
+1 / 7
+
+वGेता से मांगे गए द'तावेज़/Document required
+from seller
+Experience Criteria,Bidder Turnover,Certificate (Requested
+in ATC)
+*In case any bidder is seeking exemption from Experience /
+Turnover Criteria, the supporting documents to prove his
+eligibility for exemption must be uploaded for evaluation by
+the buyer
+Hया आप िनवदाकारI Jारा अपलोड ?कए गए द'तावेज़I को
+िनवदा मK भाग लेने वाले सभी िनवदाकारI को ?दखाना
+चाहते हM? संदभ% मेनू है/Do you want to show
+documents uploaded by bidders to all
+bidders participated in bid?
+Yes (Documents submitted as part of a clarification or
+representation during the tender/bid process will also be
+displayed to other participated bidders after log in)
+बड लगाने क समय सीमा 'वतः नहं बढ़ाने के िलए
+आव;यक बड क सं>या। / Minimum number of
+bids required to disable automatic bid
+extension
+1
+?दनI क सं>या, 7जनके िलए बड लगाने क समय-सीमा
+बढ़ाई जाएगी। / Number of days for which Bid
+would be auto-extended
+3
+ऑटो एHसटKशन अिधकतम ?कतनी बार ?कया जाना है। /
+Number of Auto Extension count
+1
+बड से Uरवस% नीलामी स?Gय ?कया/Bid to RA enabled
+No
+बड का =कार/Type of Bid
+Two Packet Bid
+तकनीक मूVयांकन के दौरान तकनीक 'पXीकरण हेतु
+अनुमत समय /Time allowed for Technical
+Clarifications during technical evaluation
+3 Days
+अनुमािनत िनवदा मूVय (सभी करI स?हत) भारतीय Yपये मK
+/ Estimated Bid Value in INR (Inclusive of all
+taxes)
+30000000
+मूVयांकन पZित/Evaluation Method
+Total value wise evaluation
+मूVय दशा%ने वाला व-ीय द'तावेज [ेकअप आव;यक है /
+Financial Document Indicating Price
+Breakup Required
+Yes
+म\य'थता खंड/Arbitration Clause
+No
+सुलह खंड/Mediation Clause
+No
+बड ववरण/Bid Details
+ईएमड ववरण/EMD Detail
+एडवाईजर बMक/Advisory Bank
+State Bank of India
+ईएमड रािश/EMD Amount
+1000000
+ईपीबीजी ववरण /ePBG Detail
+2 / 7
+
+एडवाइजर बMक/Advisory Bank
+State Bank of India
+ईपीबीजी =ितशत (%)/ePBG Percentage(%)
+3.00
+ईपीबीजी क आव;यक अविध (माह) /Duration of ePBG
+required (Months).
+26
+(a). जेम क शत/ के अनुसार ईएमड छूट के इ_छुक बडर को संबंिधत केटेगर के िलए बड के साथ वैध समिथ%त द'तावेज़ ='तुत करने है। एमएसई
+केटेगर के अंतग%त केवल व'तुओं के िलए विनमा%ता तथा सेवाओं के िलए सेवा =दाता ईएमड से छूट के पा  हM। `यापाUरयI को इस नीित के दायरे से
+बाहर रखा गया है।/EMD EXEMPTION: The bidder seeking EMD exemption, must submit the valid supporting document
+for the relevant category as per GeM GTC with the bid. Under MSE category, only manufacturers for goods and
+Service Providers for Services are eligible for exemption from EMD. Traders are excluded from the purview of this
+Policy.
+(b).ईएमड और संपादन जमानत रािश, जहां यह लागू होती है, लाभाथa के प8 मK होनी चा?हए। / EMD & Performance security should be
+in favour of Beneficiary, wherever it is applicable.
+(c).ईएमड और संपादन जमानत रािश लाभाथa के प8 मK होनी चा?हए। / Earnest Money Deposit (EMD) shall also be accepted by
+the buyer in the form of a surety bond. 
+लाभाथa /Beneficiary : 
+PAO Sectt-I
+New Delhi
+(Pao Sectt-i)
+बोली वभाजन लागू नहं ?कया गया/ Bid splitting not applied.
+एमआईआई अनुपालन/MII Compliance
+एमआईआई अनुपालन/MII Compliance
+Yes
+एमएसई खरद वरयता/MSE Purchase Preference
+एमएसई खरद वरयता/MSE Purchase Preference
+Yes
+सूbम और लघु उdम मूल उपकरण िनमा%ताओं/सेवा =दाता
+को खरद मK =ाथिमकता, य?द उनका मूVय L1+X% /
+Purchase Preference to MSE OEMs/ Service
+Provider available upto price within L1+X%
+15
+1. The minimum average annual financial turnover of the bidder during the last three years, ending on 31st
+March of the previous financial year, should be as indicated above in the bid document. Documentary evidence in
+the form of certified Audited Balance Sheets of relevant periods or a certificate from the Chartered Accountant /
+Cost Accountant indicating the turnover details for the relevant period shall be uploaded with the bid. In case the
+date of constitution / incorporation of the bidder is less than 3-year-old, the average turnover in respect of the
+completed financial years after the date of constitution shall be taken into account for this criteria. 
+2. Years of Past Experience required: The bidder must have experience for number of years as indicated above in
+bid document (ending month of March prior to the bid opening) of providing similar type of services to any
+Central / State Govt Organization / PSU. Copies of relevant contracts / orders to be uploaded along with bid in
+support of having provided services during each of the Financial year. 
+3. Purchase preference to Micro and Small Enterprises (MSEs): Purchase preference will be given to MSEs
+having valid Udyam Certificate and whose credentials are validated online through Udyam Registration portal as
+defined in Public Procurement Policy for Micro and Small Enterprises (MSEs) Order, 2012 dated 23.03.2012 issued
+by Ministry of Micro, Small and Medium Enterprises and its subsequent Orders/Notifications issued by concerned
+3 / 7
+
+Ministry. If the bidder wants to avail themselves of the Purchase preference, the bidder must be the
+manufacturer / OEM of the offered product on GeM. In respect of bid for Services, the bidder must be the Service
+provider of the offered Service. Traders are excluded from the purview of Public Procurement Policy for Micro and
+Small Enterprises and hence resellers offering products manufactured by some other OEM are not eligible for any
+purchase preference. Relevant documentary evidence in this regard shall be uploaded along with the bid in
+respect of the offered product or service, and Buyer will decide eligibility for purchase preference based on
+documentary evidence submitted in case of product bids, whereas in case of services the eligibility is
+automatically validated. If L-1 is not an MSE and MSE Seller (s) has / have quoted price within L-1+ 15% (Selected
+by Buyer) of margin of purchase preference /price band defined in relevant policy, such MSE Seller shall be given
+opportunity to match L-1 price and contract will be awarded for % (selected by Buyer) percentage of total
+quantity. The buyers are advised to refer the OM_No.1_4_2021_PPD_dated_18.05.2023 for compliance of
+Concurrent application of Public Procurement Policy for Micro and Small Enterprises Order, 2012 and Public
+Procurement (Preference to Make in India) Order, 2017. Benefits of MSE will be allowed only if seller is validated
+on-line in GeM profile as well as validated and approved by Buyer after evaluation of documents submitted. 
+4. If L-1 is not an MSE and MSE Service Provider (s) has/have quoted price within L-1+ 15% of margin of purchase
+preference /price band as defined in the relevant policy, then 100% order quantity will be awarded to such MSE
+bidder subject to acceptance of L1 bid price. 
+5. Estimated Bid Value indicated above is being declared solely for the purpose of guidance on EMD amount and
+for determining the Eligibility Criteria related to Turn Over, Past Performance and Project / Past Experience etc.
+This has no relevance or bearing on the price to be quoted by the bidders and is also not going to have any
+impact on bid participation. Also this is not going to be used as a criteria in determining reasonableness of
+quoted prices which would be determined by the buyer based on its own assessment of reasonableness and
+based on competitive prices received in Bid / RA process. 
+6. Past Experience of Similar Services: The bidder must have successfully executed/completed similar Services
+over the last three years i.e. the current financial year and the last three financial years(ending month of March
+prior to the bid opening): - 
+1. Three similar completed services costing not less than the amount equal to 40% (forty percent) of the
+estimated cost; or 
+2. Two similar completed services costing not less than the amount equal to 50% (fifty percent) of the estimated
+cost; or 
+3. One similar completed service costing not less than the amount equal to 80% (eighty percent) of the estimated
+cost. 
+अितUरf योgयता /आव;यक डेटा/Additional Qualification/Data Required
+Scope of Work:1797234956.pdf
+Payment Terms:1797234965.pdf
+GEM Availability Report ( GAR):1797234987.pdf
+Undertaking of Competent Authority is mandatory to create Custom Bid for Services. Please
+download standard format document and upload:1797235747.pdf
+This Bid is based on Least Cost Method Based Evaluation (LCS). The technical qualification
+parameters are:-
+Parameter Name
+Max Marks
+Min Marks
+Evaluation Document
+Seller Document Required
+As per tender documents
+100
+70
+View file
+Yes
+Total Minimum Passing Technical Marks: 70
+Custom Bid For Services - As Per Tender Documents ( 1 )
+तकनीक विशXयाँ /Technical Specifications
+4 / 7
+
+ववरण/ Specification
+मूVय/ Values
+कोर / Core
+Description /Nomenclature of Service Proposed for procurement using custom bid
+functionality
+As per tender
+documents
+Regulatory/ Statutory Compliance of Service
+YES
+Compliance of Service to SOW, STC, SLA etc
+YES
+एडऑन /Addon(s)
+अितUरf विशX द'तावेज़ /Additional Specification Documents
+परेषती/Uरपो?टiग अिधकार /Consignees/Reporting Officer and Quantity
+G.सं./S.N
+o.
+परेषती/Uरपो?टiग
+अिधकार /Consignee
+Reporting/Officer
+पता/Address
+Quantity
+अितUरf आव;यकता
+/Additional
+Requirement
+1
+Nilesh Kumar
+110012,AGRICULTURAL
+SCIENTISTS RECRUITMENT
+BOARD, CHAYAN BHAWAN,
+PLOT NO. A/17-18, PUSA
+CAMPUS, NEW DELHI-110012
+Project /
+Lumpsum
+Based
+N/A
+Gेता Jारा जोड़ गई बड क वशेष शतl/Buyer Added Bid Specific Terms and Conditions
+1. Generic
+Documents required for payments:
+Document Name
+Submitted
+by
+Source
+Contract copy
+Buyer
+System Generated
+Invoice / GST Invoice (as applicable)
+Seller
+Upload By Seller on
+GeM
+Delivery Challan / Proof of Delivery/PRC
+Consignee
+System Generated
+on GeM
+CRAC for product or SDAC for services as generated
+Consignee
+System Generated
+on GeM
+Excise/Customs Duty Documents (if applicable) - In case of imports
+or excisable goods.
+Seller
+Seller
+Confirmation of receipt of Security Deposit if required as per
+contract
+Buyer
+Buyer
+Price Variation related documents (If PVC is applicable)
+Seller
+Seller
+Statutory Variation related documents (If SVC is applicable)
+Seller
+Seller
+Bill cum sanction Document (only for PFMS)
+DDO/Buyer/PA
+O
+System Generated
+Claim document (RPR 49) & Bill cum Sanction document (RPR 100)
+(Only for PFMS)
+System
+Generated
+System Generated
+5 / 7
+
+2. Generic
+OPTION CLAUSE 50% : The buyer can increase or decrease the contract quantity or contract duration up
+to 50 percent at the time of issue of the contract. However, once the contract is issued, the contract
+quantity or contract duration can only be increased up to 50 percent. Bidders are bound to accept the
+revised quantity or duration.
+For lumpsum-based service contracts, the buyer may increase the scope of work and contract value up to
+50 percent with the consent of the service provider
+3. Buyer Added Bid Specific ATC
+Buyer uploaded ATC document Click here to view the file.
+अ'वीकरण/Disclaimer
+The Additional Terms and Conditions (ATC) have been incorporated by the Buyer after approval of their
+Competent Authority. The Buyer ,is solely responsible for the impact of these clauses on the bidding process, its
+outcome, and consequences thereof including any restriction arising in the bidding process due to these ATCs
+and including the modification of technical specifications and / or terms and conditions governing the bid.All
+representations / grievances pertaining to the ATC clauses shall be raised with the buyer organization directly
+and not with GeM.If any of the clause(s) is/are incorporated by the Buyer regarding the following, the bid &
+resultant contract shall be treated as null & void. Further, GeM reserves the right, at its sole discretion, to cancel
+the bid forthwith, without issuance of any prior notice or intimation :-
+1. Publishing Custom / BOQ bids for items for which regular GeM categories are available (unless such
+Custom / BOQ item is bunched with the major regular product Category Item).
+2. Mandating procurement of / from specific Brand / Make / Model / Manufacturer / Dealer except in case of
+Single Bid / Proprietary Article Certificate (PAC) Buying.
+3. Inclusion of disqualification criteria related to suspension of seller / service provider, where such
+suspension period has already expired.
+4. Mandating submission of documents (other than EMD and signed Integrity Pact - which can be submitted
+within 5 days of bid opening) in physical form as a pre-requisite to qualify bidders.
+5. Publishing bids on GeM for procurement of works.
+6. Procurement of Goods by creating a Service bid on GeM & vice-versa.
+7. Seeking sample with bid or approval of samples during bid evaluation process. However, trial / sample, as
+the case may be, shall be permitted in cases where trial / sample are allowed as per approved and
+published procurement policy of the Buyers’ controlling Ministry / Department / State / Public Sector
+Enterprises Headquarters. If there is any violation of trial / sample clause with regard to approved policy
+of the Buyers’ Ministry / Department / State / Public Sector Enterprises Headquarters, then this is to be
+determined and redressed by the concerned Buyer Organisation only.
+8. Seeking experience from specific organization / department / institute only or from foreign / export
+experience.
+9. Creating bid for items from incorrect categories.
+10. Reference of conditions published on any external site or reference to external documents/clauses.
+11. Asking for any Tender fee / Bid Participation fee, as the case may be.
+12. Buyer added ATC Clauses which are in contravention of clauses defined in bid detail section, including
+specifications, EMD Detail, ePBG Detail and MII and MSE Purchase Preference sections of the bid, unless
+otherwise allowed by the applicable GeM GTC.
+13. Any ATC clause in contravention with GeM GTC Clause 4 (xiii) (h) will be invalid. In case of multiple L1
+bidders against a service bid, the buyer shall place the Contract by selection of a bidder amongst the L-1
+bidders through a Random Algorithm executed by GeM system.
+14. In a category based bid, adding additional items, through buyer added, additional scope of work/
+additional terms and conditions/or any other document. If buyer needs more items along with the main
+item, the same must be added through bunching category based items or by bunching custom catalogues
+or bunching a BoQ with the main category based item, the same must not be done through ATC or Scope
+of Work.
+Further, if any seller has any objection/grievance against these additional clauses or otherwise on any aspect of
+6 / 7
+
+this bid, they can raise their representation against the same by using the Representation window provided in
+the bid details field in Seller dashboard after logging in as a seller. Buyer is duty bound to reply to all such
+representations and would not be allowed to open bids if he fails to reply to such representations.
+All GeM Sellers/Service Providers shall ensure full compliance with all applicable labour laws,
+including the provisions, rules, schemes and guidelines under the four Labour Codes i.e. the Code
+on Wages, 2019; the Industrial Relations Code, 2020; the Occupational Safety, Health and Working
+Conditions Code, 2020; and the Code on Social Security, 2020 as and when notified and brought into
+force by the Government of India.
+For all provisions of the Labour Codes that are pending operationalisation through rules, schemes or
+notifications, the corresponding provisions of the pre-existing labour enactments (such as The
+Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The
+Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972, etc. and relevant State Rules)
+shall continue to remain applicable.
+The Seller/ Service Providers shall, therefore, be responsible for ensuring compliance under:
+All notified and enforceable provisions of the new Labour Codes as mentioned hereinabove;
+and
+All operative provisions of the erstwhile Labour Laws until their complete substitution.
+All obligations relating to wages, social security, safety, working conditions, industrial relations etc.
+and any other statutory requirements shall be strictly met by the Seller/ Service Provider. Any non-
+compliance shall constitute a breach of the contract and shall entitle the Buyer to take appropriate
+action in accordance with the contract and applicable law.
+This Bid is governed by the General Terms and Conditions, conditions stipulated in Bid and Service
+Level Agreement specific to the Service, as the case may be, as provided in the Marketplace.
+However, in case of Service, if any condition specified in General Terms and Conditions is
+contradicted by the conditions stipulated in Service Level Agreement specific to said Service, then it
+will over-ride the conditions in the General Terms and Conditions.
+This Bid is governed by the सामा0य िनयम और शतl/General Terms and Conditions, conditions stipulated in Bid and
+Service Level Agreement specific to this Service as provided in the Marketplace. However in case if any condition
+specified in सामा0य िनयम और शतl/General Terms and Conditions is contradicted by the conditions stipulated in
+Service Level Agreement, then it will over ride the conditions in the General Terms and Conditions.
+जेम क सामा0य शत/ के खंड 26 के संदभ% मK भारत के साथ भूिम सीमा साझा करने वाले देश के बडर से खरद पर =ितबंध के संबंध मK
+भारत के साथ भूिम सीमा साझा करने वाले देश का कोई भी बडर इस िनवदा मK बड देने के िलए तभी पा  होगा जब वह बड देने वाला
+स8म =ािधकार के पास पंजीकृत हो।बड मK भाग लेते समय बडर को इसका अनुपालन करना होगा और कोई भी गलत घोषणा ?कए जाने
+व इसका अनुपालन न करने पर अनुबंध को तoकाल समाp करने और कानून के अनुसार आगे क कानूनी कार%वाई का आधार होगा।/In terms
+of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a
+land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority. While participating in bid, Bidder has to undertake
+compliance of this and any false declaration and non-compliance of this would be a ground for immediate termination of the contract and further legal action in
+accordance with the laws.
+---ध0यवाद/Thank You---
+7 / 7
+
+1 | P a g e 
+ 
+ 
+कृषि वैज्ञाषिक चयि मंडल 
+(कृषि अनुसंधान एवं षिक्षा षवभाग) 
+कृषि एवं षकसान कल्याण मंत्रालय 
+चयन भवन,पूसा कैंपस,नई षिल्ली-110012 
+AGRICULTURAL SCIENTISTS RECRUITMENT BOARD 
+ (DEPARTMENT OF AGRICULTURAL RESEARCH & EDUCATION) 
+Ministry of Agriculture & Farmers Welfare 
+Chayan Bhavan, Pusa Campus, New Delhi-110012 
+ 
+ 
+                                                                     
+ 
+ 
+ 
+ 
+ 
+REQUEST OF ONLINE BIDS 
+ 
+for 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Issued on: 14th December, 2026 
+ 
+ 
+ Examination Monitoring Agency for   
+Agricultural Scientists Recruitment Board (ASRB) 
+
+2 | P a g e 
+ 
+TABLE OF CONTENTS 
+ 
+ 
+SECTION NO. 
+Particulars 
+Page No 
+RELEVANT INFORMATION AT A GLANCE 
+3-4 
+E-TENDER NOTICE 
+5-6 
+I 
+BACKGROUND 
+7 
+II 
+ELIGIBILITY CRITERIA 
+8-10 
+III 
+SCOPE OF THE WORK 
+11 
+IV 
+BID OPENING, EVALUATION PROCESS AND SELECTION 
+PROCEDURE 
+12-13 
+V 
+GENERAL CONDITIONS OF CONTRACT 
+14-23 
+Schedule-I 
+TECHNICAL BID 
+24-26 
+Schedule-II 
+FINANCIAL BID 
+13 
+Annexure-I 
+FINANCIAL INFORMATION 
+27 
+Annexure-II 
+ UNDERTAKING 
+28-29 
+Annexure-III 
+DECLERATION ABOUT BLACKLISTING 
+30 
+Annexure-IV 
+DRAFT SPECIMAN AGREEMENT 
+31-32 
+Annexure-V 
+Format for Bank Guarantee for Earnest Money Deposit (EMD) 
+33-34 
+
+3 | P a g e 
+ 
+RELEVANT INFORMATION AT A GLANCE 
+ 
+ 
+ 
+ 
+S.No. 
+Particulars 
+Details 
+1.  Tender date 
+         14 December , 2026 
+2.  Selection Method 
+Tender will be awarded to the lowest Bidder based on 
+the Two stage evaluation system comprising Technical 
+Evaluation and Financial Evaluation. Bidders securing at 
+least 70 marks in Technical evaluation shall qualify for 
+opening of their financial bids. The contract shall be 
+awarded to the technically qualified bidder quoting the 
+Lowest Evaluated Financial bid (L-1).  
+3.  Tender issued by 
+Agricultural Scientists Recruitment Board (ASRB) 
+4.  Availability of Tender Document Tender can be downloaded from the websites 
+http://gem.gov.in and www.asrb.gov.in 
+5.  Earnest Money Deposit 
+Earnest Money Deposit of ₹10,00,000 (Rupees Ten 
+lakhs) only in the form of Bank Guarantee (as per 
+Format given in Annexure-V) in favour of PAO Sectt-I, 
+New Delhi from any of the nationalized/ scheduled/ 
+commercial bank valid for a period of 90 days from the 
+date of opening of tender. Bidders can submit EMD in 
+the form of Demand Draft also in favour of PAO Sectt-I, 
+New 
+Delhi 
+from 
+any 
+nationalized/ 
+scheduled/ 
+commercial bank. EMD received in any other 
+form/name will not be accepted. 
+ 
+Exemption for Micro and Small Enterprises (MSEs): 
+In accordance with Rule 170 of the General Financial 
+Rules (GFR), Micro and Small Enterprises (MSEs), as 
+defined in the MSE Procurement Policy issued by the 
+Department of Micro, Small and Medium Enterprises 
+(MSME) are exempt from submitting EMD (Bid 
+Security). However, bidders claiming EMD exemption 
+under Rule 170 of the GFR must submit a signed Bid 
+Securing Declaration accepting that if they withdraw or 
+modify their bids during the validity period or if they 
+are awarded the contract but fail to sign the contract or 
+submit performance security before the defined 
+deadline, they will be suspended for 12 months from 
+being eligible to submit bids for Tenders with the 
+Agricultural Scientists Recruitment Board( ASRB). 
+6.  Nodal Officer for 
+correspondence and 
+Clarification 
+Controller of Examinations-II, ASRB, Chayan Bhavan, 
+New Delhi-110012 
+7.  Pre-bid Meeting 
+As per Gem Bid Document 
+8.  Opening of Financial bids of 
+technically eligible bidders 
+The date & time for opening of Financial Bids will be 
+intimated separately to the technically eligible firms. 
+
+4 | P a g e 
+ 
+ 
+ 
+Note: 
+1. 
+Submission of rates is mandatory otherwise; the bid will be treated as incomplete and is 
+liable to be rejected. 
+2. 
+Bidder should have valid GST registration number and should meet all legal requirements. 
+3. 
+Any amendment/ corrigendum to the tender document shall be posted on the ASRB’s 
+Website www.asrb.gov.in 
+4. 
+The ASRB reserves the right to call for any other details or information from any or from all the 
+Bidders. 
+5. 
+ASRB reserves all rights to reject any bid at any time, at any stage, fully or partly for whole 
+process and/ or for particular bidder and also reserves all rights at any time to add, alter, 
+modify, change, edit & delete any condition at any stage. ASRB also reserves the right to cancel 
+the entire tender process without assigning any reason. In this regard, the decision of ASRB 
+shall be final and binding on all the Bidders. 
+ 
+
+5 | P a g e 
+ 
+ 
+E-TENDER NOTICE 
+ 
+On-line Bids are invited for Examination Monitoring Agency for ASRB. On-line bids completed in all 
+respects should be submitted through GeM portal https://gem.gov.in 
+ 
+1. 
+The Agricultural Scientists Recruitment Board (ASRB), an independent recruitment agency, 
+attached with Department of Agricultural Research & Education (DARE), Ministry of Agriculture 
+and Farmers’ Welfare, Govt. of India, invites Technical & Financial bids through E-tendering 
+process for Examination Monitoring Agency for ASRB, for a period of two years and which may be 
+extended for two more years on year to year basis based on performance and mutual agreement 
+of the parties to contract. 
+ 
+2. 
+Details of Tender Deposits:- 
+ 
+ 
+            Earnest Money Deposit:  
+EMD of ₹10,00,000 (Rupees Ten lakhs) must be received in the form of Bank Guarantee (as 
+per Format given in Annexure-V) payable to PAO Sectt-I, New Delhi from any of the 
+nationalized/ scheduled/ commercial bank on or before the last date/time of submission of 
+tender in Room No. 314, Examination Section, ASRB, Chayan Bhavan, New Delhi-12 during 
+working hours i.e. 9.00 A.M. to 5.30 P.M. on any working day (except Saturday, Sunday and 
+Gazetted Holidays). The Bank Guarantee should be valid for a period of not less than 90 days 
+from the opening date of the tender. Bidders can submit EMD in the form of Demand Draft also 
+in favour of PAO Sectt-I, New Delhi from any nationalized/ scheduled/ commercial bank. 
+ 
+EMD received in any other form/name will not be accepted. 
+ 
+Exemption for Micro and Small Enterprises (MSEs): In accordance with Rule 170 of the 
+General Financial Rules (GFR), Micro and Small Enterprises (MSEs), as defined in the MSE 
+Procurement Policy issued by the Department of Micro, Small and Medium Enterprises 
+(MSME) are exempt from submitting EMD (Bid Security). However, bidders claiming EMD 
+exemption under Rule 170 of the GFR must submit a signed Bid Securing Declaration 
+accepting that if they withdraw or modify their bids during the validity period or if they 
+are awarded the contract but fail to sign the contract or submit performance security 
+before the defined deadline, they will be suspended for 12 months from being eligible to 
+submit bids for Tenders with the Agricultural Scientists Recruitment Board( ASRB). 
+ 
+3. 
+On-line bids are invited under two-bid system through e-procurement system from well-
+established/reputed firms for Examination Monitoring Agency for ASRB. The information to be 
+furnished by the agency, evaluation criteria for selection and other relevant details have been 
+laid down in the tender document. The instructions for uploading the tender/bid/quotation 
+may be obtained from the website of GeM portal i.e. http://gem.gov.in. 
+ 
+4. 
+Tender form, terms & conditions and draft agreement can be obtained from the websites 
+http://gem.gov.in and www.asrb.gov.in. On-line bids completed in all respects should be 
+submitted through GeM portal https://gem.gov.in only on or before the last date and time of Bid 
+End date.  
+ 
+ 
+ 
+
+6 | P a g e 
+ 
+ 
+5. 
+In case, holiday is declared by the Government on the day of opening bids, the bids will be opened 
+on the next working day at the same time. The Board reserves the right to accept or reject any 
+or all the tenders without assigning any reason. 
+Please note that only online bids uploaded on GeM portal will be accepted. 
+ 
+Sd/- 
+(Shrikrishan Yadav) 
+Controller of Examinations 
+
+7 | P a g e 
+ 
+ 
+SECTION-I  
+BACKGROUND 
+ 
+ 
+The Agricultural Scientists Recruitment Board (ASRB) is an independent recruiting agency, 
+attached with Department of Agricultural Research & Education (DARE), Ministry of 
+Agriculture and Farmers’ Welfare, Govt. of India for recruitment to scientific and other posts in 
+the ICAR and to such other posts and services that the President, ICAR, may specify from time 
+to time. 
+ 
+ASRB is presently conducting Combined Computer Based Test (CBT) Examination for National 
+Eligibility Test (NET) & Preliminary Examination for ARS, SMS & STO followed by Combined 
+Mains (Descriptive) Examination for ARS, SMS & STO in 60 disciplines of Agricultural & Allied 
+sciences across the country with the objectives of efficiency, accuracy, fairness and to 
+improve the overall quality of examination system. 
+ 
+National Eligibility Test (NET) is an eligibility condition for recruitment of Assistant 
+Professor/Lecturer in State Agricultural Universities (SAUs) as well as Central Agricultural 
+Universities (CAUs). 
+ 
+Apart from above, ASRB also conducts recruitment examinations for various other posts and 
+services that the President, ICAR may specify from time to time.  
+ 
+CBT based NET Exams were commenced in 2013. Since then, the Board is conducting 
+examination every year as per detail highlighted below: 
+ 
+30,066 candidates had registered for NET-2015 held during 4th-10th December, 2015. 
+ 
+28,558 candidates had registered for NET-2016 held during 1st -6th August, 2016. 
+ 
+42,937 candidates had registered for NET-2017 held during 16th - 21st May, 2017. 
+ 
+70,645 candidates had registered for Assistant Grade (Pre) Examination in the year 2014. 
+ 
+59,960 candidates had registered for the NET (I)-2018/ARS (P) Examination 2017 held 
+during 6-10 April, 2018, 
+ 
+41,778 candidates had registered for the NET (II)-2018 Examination held during 27-29 
+December, 2018, 
+ 
+46,353 candidates had registered for the NET-2019 Examination held during 09-11 
+January, 2020, 
+ 
+68,473 candidates had registered for the Combined NET-2021, ARS-2021 (Preliminary) 
+and STO (T-6) Examination held during 23-27 August, 2021, 
+ 
+1,35,026 candidates had registered for the Tier-I of AO and F&AO Examination-2021 
+Examination held on 10 May, 2022. 
+ 
+66,428 candidates had registered for the Combined NET-2023, SMS and STO (T-6) 
+Examination held during 27-30th April, 2023. 
+ 
+87,794 candidates had registered for the Combined NET-2025, ARS, SMS(T-6) & STO (T-
+6) Examination-2025 held during 12-13th November, 2025. 
+ 
+ASRB has also published the notification dated 11.11.2026 of Centralized Combined 
+recruitment examination for the post of Technical Assistant (T-3) in ICAR Institutes and 
+Senior Technical Assistant (T-4) for KVKs of ICAR. Registration process for this 
+recruitment is still ongoing and a final count of registered candidates will be available 
+after the closing date of form filling up process.    
+
+8 | P a g e 
+ 
+ 
+ 
+SECTION-II  
+ELIGBILITY CRITERIA 
+ 
+The tenderer firms/agency/consortium must meet the following eligibility criteria: 
+ 
+S.No. 
+Parameter 
+Criteria 
+A 
+Earnest Money Deposit of ₹10,00,000 
+(Rupees Ten lakhs) received in the 
+form of Bank Guarantee (as per Format 
+given in Annexure-V) in favour of PAO 
+Sectt-I, New Delhi from any of the 
+nationalized/ scheduled/ commercial 
+bank on or before the last date/time 
+of submission of tender. Bidders can 
+submit EMD in the form of Demand 
+Draft also in favour of PAO Sectt-I, New 
+Delhi 
+from 
+any 
+nationalized/ 
+scheduled/ commercial bank. 
+Exemption for Micro and Small 
+Enterprises (MSEs): In accordance 
+with Rule 170 of the General Financial 
+Rules 
+(GFR), 
+Micro 
+and 
+Small 
+Enterprises (MSEs), as defined in the 
+MSE Procurement Policy issued by the 
+Department of Micro, Small and Medium 
+Enterprises (MSME) are exempt from 
+submitting 
+EMD 
+(Bid 
+Security). 
+However, 
+bidders 
+claiming 
+EMD 
+exemption under Rule 170 of the GFR 
+must submit a signed Bid Securing 
+Declaration accepting that if they 
+withdraw or modify their bids during 
+the validity period or if they are 
+awarded the contract but fail to sign the 
+contract 
+or 
+submit 
+performance 
+security before the defined deadline, 
+they will be suspended for 12 months 
+from being eligible to submit bids for 
+Tenders with the Agricultural Scientists 
+Recruitment Board( ASRB). 
+ Compulsory 
+
+9 | P a g e 
+ 
+B 
+Past experience in work of similar 
+nature-i.e.-Examination 
+Monitoring 
+Agency. 
+Should have executed a total of at least three 
+(3) projects of similar nature in last 05 
+years.  
+Photocopies 
+of 
+satisfactory 
+completion 
+certificates from the user Department(s) 
+need to be attached; otherwise, bid will be 
+treated invalid. 
+Work experience claimed without satisfactory 
+completion certificate will not be considered. 
+C 
+Average Annual turnover of the Agency 
+during the financial years (2023-24, 
+2024-25 and 2025-26) relating to 
+examination work 
+The firm should have Average Annual 
+Turnover of at least Rs 5 crores during the 
+Financial Years 2023-24, 2024-25 and 
+2025-26 . Turnover should be of the bidding 
+agency and not that of the group to which the 
+agency belongs. The turnover refers to a 
+company and not the composite turnover of 
+its subsidiaries/sister concern etc. 
+ Moreover, the bidder should be a profitable 
+firm/company during Financial Years 2023-24, 
+2024-25 and 2025-26. 
+D 
+Financial Strength during the financial 
+years 2023-2024,2024-2025 and 2025-
+26 
+Bidder should have positive net worth during 
+the financial years 2023-2024, 2024-2025 
+and 
+2025-26. 
+Documentary 
+proof, 
+i.e., 
+certified copies of company balance sheet and 
+profit & loss account (duly audited) need to 
+be uploaded with the bid. 
+E 
+Party should be able to furnish a copy of 
+the Income tax Return for the year 2025-
+26 
+Compulsory 
+F 
+Declaration 
+about 
+Blacklisting 
+(Annexure- III) 
+Companies against whom any charge-sheet is 
+pending before any court of law or company 
+which has been found guilty by any court of 
+law or the companies which have been 
+blacklisted in connection with examination 
+related 
+activities 
+are 
+not 
+eligible 
+to 
+participate in the tender process. 
+To be furnished on a Non-Judicial Stamp Paper 
+of value Rs. 100/- duly attested by Notary 
+public 
+ 
+ 
+
+10 | P a g e 
+ 
+G 
+Legal Entity 
+i.) 
+A Company incorporated in India 
+under 
+the 
+companies 
+Act, 
+2013 
+and 
+subsequent amendments there to (firm/ 
+Limited Liability Partnership/ Govt./PSU). 
+ii.) 
+Should have GST Number 
+iii.) Should have a valid PAN Number 
+H 
+If at any stage before or after the award 
+of contract, it comes to the notice of the 
+Board that the company has concealed 
+or 
+manipulated 
+/ 
+fabricated 
+any 
+information to mislead the Board, claim 
+of such companies whatsoever, will be 
+summarily rejected and any money 
+deposited 
+in 
+the 
+form 
+of 
+EMD, 
+Performance Security, etc. will be 
+forfeited and such firm shall also be 
+blacklisted for future examinations. 
+For information. 
+I 
+Infrastructure 
+The Bidder should have a branch office in 
+Delhi/NCR 
+J 
+Other documents listed in Schedule-I to 
+this tender document 
+Certificate(s) to be submitted 
+ 
+Bids which are not otherwise rejected for the reasons indicated above will be evaluated on the 
+basis of rates quoted by the technically eligible bidder 
+ 
+1. 
+The technical bids shall not be considered for technical evaluation at all unless it is 
+accompanied by submission of all the documents as stated above in Section II. 
+ 
+ 
+The evaluators of the Technical bid shall not have access to the financial bid till technical 
+evaluation is completed. The Technical bids shall be opened by a Technical Evaluation 
+Committee (TEC) constituted for the purpose. 
+ 
+2. 
+ASRB reserves the right to accept or reject any or all tender bids without assigning any reasons 
+thereof. 
+ 
+ 
+
+11 
+ 
+ 
+ 
+SECTION-III 
+SCOPE OF WORK 
+ 
+The interested bidder can get scope of work from Monday to Friday (between 11:00 A.M. to 
+05:00 P.M.) from Examination Division of ASRB Office- ‘Room No.311- Chayan Bhavan , Pusa, New 
+Delhi-110012’ after submission of Non-disclosure agreement. Contact Number: 011-2584-6166. 
+ 
+ 
+                                                                                                                                                       
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+12 
+ 
+ 
+SECTION-IV 
+1. Technical Evaluation Criteria – 100 Marks 
+ 
+S. No. 
+Criterion / Sub-criterion 
+Marks 
+Documentary Proof 
+1 
+Experience in Similar Projects (last five 
+years) 
+Maximum marks - 30 
+ satisfactory completion certificates for 
+each project claimed. 
+1.1 
+3 similar completed projects 
+15 
+ 
+1.2 
+4–5 similar completed projects 
+20 
+ 
+1.3 
+6–7 similar completed projects 
+25 
+ 
+1.4 
+8 or more similar completed projects 
+30 
+ 
+ 
+Similar projects: independent audit of 
+CBT examinations/ examination 
+management systems/ IT systems/ 
+cyber security or related large-scale 
+digital processes. 
+ 
+ 
+2 
+Qualification and Experience of 
+Proposed Key Team 
+Maximum marks - 30 
+Individual CVs, educational/professional 
+certificates and experience certificates for 
+each proposed member. 
+2.1 
+a) Team Leader / Project Manager – 
+relevant qualification and minimum 10 
+years’ relevant experience 
+10 
+ 
+b) Team Leader / Project Manager – 
+relevant qualification and minimum 5 
+years to 10 years’ relevant experience 
+5  
+2.2 
+a) IT / Cyber Security Auditor – 
+relevant qualification and minimum 5 
+years’ relevant experience 
+8 
+ 
+b) IT / Cyber Security Auditor – 
+relevant qualification and minimum 3 
+years to 5 years’ relevant experience 
+4 
+ 
+2.3 
+a) System / Process Auditor – relevant 
+qualification and minimum 5 years’ 
+relevant experience 
+6 
+ 
+b) System / Process Auditor – relevant 
+qualification and minimum 3 years to 5 
+years’ relevant experience 
+3 
+ 
+2.4 
+a) Data Analyst / Technical Expert – 
+relevant qualification and minimum 3 
+years’ relevant experience 
+6 
+ 
+b) Data Analyst / Technical Expert – 
+relevant qualification and minimum2 
+years to 3 years’ relevant experience 
+3 
+ 
+3 
+General Manpower on Regular Payroll 
+Maximum marks - 20 
+Employee-wise manpower list with 
+designation, supported by EPF/ESI records 
+or certified payroll statements of the 
+bidding entity. 
+3.1 
+50–74 personnel 
+5 
+ 
+3.2 
+75–99 personnel 
+10 
+ 
+3.3 
+100–149 personnel 
+15 
+ 
+3.4 
+150 or more personnel 
+20 
+ 
+4 
+Average Annual Turnover during FY 
+2023–24, 2024–25 and 2025–26 
+Maximum marks - 20 
+Audited financial statements and CA 
+certificate showing year-wise and average 
+annual turnover. 
+4.1 
+₹5 crore to less than ₹10 crore 
+5 
+ 
+4.2 
+₹10 crore to less than ₹15 crore 
+10 
+ 
+4.3 
+₹15 crore to less than ₹20 crore 
+15 
+ 
+4.4 
+₹20 crore and above 
+20 
+ 
+ 
+TOTAL 
+100 
+ 
+ 
+Note:  Conditions for Technical Evaluation 
+ 
+Minimum average annual turnover shall be ₹5 crore. Bidders below this threshold shall be ineligible. 
+ 
+Only manpower on the regular payroll of the bidding entity shall be counted. Outsourced and third-party agency manpower shall 
+not be counted. 
+ 
+Manpower strength shall be certified by the authorised signatory and supported by EPF/ESI records or payroll statements. 
+ 
+The same professional shall not be counted against more than one proposed key team position. Proposed team members shall 
+be available for deployment. 
+ 
+Turnover of the bidding entity alone shall be considered; turnover of parent, subsidiary, sister or group concerns shall not be 
+considered. 
+ 
+Marks shall be awarded only on the basis of documentary proof prescribed against the respective criterion. 
+ 
+ 
+ 
+ 
+ 
+
+13 
+ 
+ 
+ 
+Schedule-II 
+ 
+2. Financial Evaluation & Financial Bid 
+The Financial Bid of only those Bidders who have been found to be technically eligible will be 
+opened. 
+ 
+The Financial bids of technically ineligible bidders will not be opened. 
+ 
+The Financial Bids shall be opened in the presence of representatives of technically eligible Bidders, 
+who may like to be present. ASRB shall inform the date, place and time for opening of the Financial 
+Bid to the technically eligible bidder(s). 
+ 
+The Financial bid should contain a quote in Indian Rupees. Applicable taxes will be paid as per 
+applicable rates of the Government. In case of discrepancy between the price/rates in figures and 
+words, the price/rates in words will be considered as final.  
+ 
+The bidder shall quote a rate for per centre per shift for different phases. The quoted rate shall be for 
+completion of the entire assigned scope of work, covering pre-examination, examination-day and post-
+examination activities.   
+ 
+S. No. 
+Phase of Work 
+Rate per Centre per shift 
+for Complete Scope (₹) 
+GST (₹ / %) 
+Total Rate per Centre 
+per shift(₹) 
+1 
+Pre-Examination 
+__________ 
+__________ 
+__________ 
+2 
+During Examination 
+__________ 
+__________ 
+__________ 
+3 
+Post- Examination 
+__________ 
+__________ 
+__________ 
+4 
+Grand Total of per centre per 
+shift quoted rates 
+__________ 
+__________ 
+__________ 
+ 
+   The rate shall cover all resources, manpower, equipment, software, travel, infrastructure, security and 
+incidental expenses required for successful completion of the assigned work. 
+  GST shall be shown separately. Rates shall include all other costs and expenses required for 
+performance of the scope. 
+  
+3. Bid Evaluation and Selection Method 
+ 
+ 
+Technical evaluation shall be out of 100 marks. A bidder securing at least 70 marks out of 100 shall be 
+technically qualified and eligible for opening of its financial bid. A bidder securing less than 70 marks shall be 
+disqualified. 
+ 
+Financial bids of only technically qualified bidders shall be opened.  
+ 
+The contract shall be awarded to the L-1 bidder, i.e. the technically qualified bidder quoting the lowest 
+evaluated total per centre per phase rate for all three phases.  
+ 
+The 70-mark technical threshold is only a qualifying/pass criterion.  
+ 
+Financial comparison will be on based on the aggregate basic rate of all three phases only, excluding GST.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+14 
+ 
+ 
+ 
+ 
+ 
+SECTION-V 
+General Conditions of Contract 
+ 
+1. 
+ASRB conducts online examinations for appointment to various posts under ICAR. In some 
+cases, online CBT is followed by a Written Examination. The contract shall be initially for a period 
+of two years which may be further extended for two (02) more years on year-to-year basis, 
+based on satisfactory performance of firm and mutual agreement of the two parties to the 
+contract. 
+ 
+1.1 
+The tender bids should be uploaded on GeM portal. The name and signature of bidder’s 
+authorized person should be recorded on each page. All pages of the tender shall be numbered 
+and submitted online along with Undertaking on agency’s letter head as per Annexure-II. If 
+the bidder gives any misleading incorrect information or try to conceal the facts in their tender 
+or wrongfully create circumstances for acceptance of the tender, ASRB reserve the right to 
+reject such a tender bid at any stage. 
+1.2 
+Late bids i.e., bids received after the specified last date and time for receipt of bids shall not be 
+entertained under any circumstances. 
+ 
+1.3 
+Earnest Money Deposit: 
+ 
+EMD of ₹10,00,000/-(Rs. Ten Lakhs only) must be received in the form of Bank Guarantee (as 
+per format given in Annexure-V) payable to PAO Sectt-I at New Delhi on or before the last 
+date/time of submission of tender in Room No. 314, Examination Section, ASRB, Chayan 
+Bhavan, Pusa, New Delhi-12 during working hours (9.00 A.M. to 5.30 P.M.) on any working 
+day (except Saturday, Sunday and Gazetted Holidays). The Bank Guarantee received after due 
+date and time will not be accepted and should be valid for a period of not less than 90 days 
+from the opening date of the tender. Bidders can submit EMD in the form of Demand Draft 
+also in favour of PAO Sectt-I, New Delhi from any nationalized/ scheduled/ commercial bank.  
+ 
+ 
+ 
+EMD received in any other form/name will not be accepted. 
+             Exemption for Micro and Small Enterprises (MSEs): In accordance with Rule 170 of the 
+General Financial Rules (GFR), Micro and Small Enterprises (MSEs), as defined in the 
+MSE Procurement Policy issued by the Department of Micro, Small and Medium 
+Enterprises (MSME) are exempt from submitting EMD. However, bidders claiming EMD 
+exemption under Rule 170 of the GFR must submit a signed Bid Securing Declaration 
+accepting that if they withdraw or modify their bids during the validity period or if 
+they are awarded the contract but fail to sign the contract or submit performance 
+security before the defined deadline, they will be suspended for 12 months from being 
+eligible to submit bids for Tenders with the Agricultural Scientists Recruitment Board. 
+ 
+ 
+ 
+ 
+1.4 
+The EMD would be returned to the successful bidder on receipt of Performance Security. No 
+interest on Performance Security would be payable by ASRB under any circumstances. 
+1.5 
+No interest on security deposit and Earnest Money Deposit shall be paid by the Board to the 
+tenderer. 
+1.6 
+Considering the confidentiality and sensitivity of the work involved, the bidders have to 
+submit a certificate along with the technical bid to the effect that it would not divulge any 
+details pertaining to the examination to anybody without prior permission of ASRB. Failure to 
+comply would attract a penalty as the ASRB may deem fit to impose, including forfeiture of 
+security deposit / Performance Security and termination of contract. 
+1.7 
+The tenderer is being permitted to give tenders in consideration of the stipulations on his part 
+that after submitting his tenders, he will not resile from his offer or modify the terms and 
+conditions thereof. If the tenderer fails to observe and comply with the foregoing stipulations,  
+
+15 
+ 
+ 
+ 
+ 
+the aforesaid amount of EMD will be forfeited by the Board. In the event of the offer made by 
+ the tenderer not being accepted by ASRB, the amount of Earnest Money Deposited by the 
+tenderer will be refunded to him after he has applied for the same, in the manner prescribed 
+by the Board. An Undertaking on agency’s letter head as per Annexure-II is also required to 
+be submitted by the tendering firm. 
+ 
+1.8 
+The Schedule -I  as well as Annexure-I, II, III , IV & V of the tender form should be 
+uploaded with online bids. In the event of the space provided on the schedule form being 
+insufficient for the required purposes, additional pages may be added. Each additional page 
+must be numbered consecutively and be signed in full by the tenderer. In such cases 
+reference to the additional pages must be made in the tender form. 
+ 
+ 
+1.9 
+The tenders are liable to be ignored if complete information as required is not given therein 
+or if the particulars asked for in the schedules to the tenders are not fully filled in. Individual 
+signing the tenders or other documents connected with the contract may specify whether he 
+signs it in the capacity of (i) a sole proprietor of the firm, or (ii) a partner of the firm if it be 
+partnership in which case he must have authority to refer to arbitration dispute concerning 
+the partnership whether by virtue of the partnership agreement or power of attorney or (iii) 
+constituted attorney of the firm, if it is a company. 
+ 
+1.10 If a tenderer does not accept the offer, after issue of letter of award by ASRB within 07 (seven) 
+days, the offer made shall be deemed to be withdrawn without any notice & earnest money 
+forfeited. 
+1.11 In case of partnership firms, where no authority has been given to any partner to execute the 
+contract/ agreement concerning the business of the partnership, the tenders and all other 
+related document must be signed by every partner of the firm. A person signing the tender 
+form or any other documents forming part of the contract on behalf of another shall be 
+deemed to warranty that he has authority to bind such other and if, on enquiry it appears that 
+the persons so signing had no authority to do so, the Board shall without prejudice to other 
+civil and criminal remedies cancel the contract and hold the signatory liable for all costs and 
+damages. Each page of the tender and the schedules to the tender and annexure(s), if 
+any, should be signed by the tenderer. 
+ 
+ 
+ 
+ 
+1.12 The rates quoted by each firm for job/service contract in tenders be given both in words and 
+figures. Tenders will be opened online by the authorised officer.  
+1.13 Tenderer is at liberty to be present or to authorize a representative to be present at the time 
+of opening of the tenders. The name and address of the representative who would be attending 
+the opening of the tenders on your behalf should be indicated in your tender. Name and 
+address of permanent representative of the tenderer, if any, may also be indicated. 
+1.14 The Income tax or any other tax which is as per the rules of the Govt. of NCT of Delhi/Govt. of 
+India shall be deducted at source from the bills of the successful tenderer, as per rules/ 
+instructions made applicable from time to time by government. 
+1.15 Decision of Secretary, ASRB shall be final for any aspect of the contract and binding to all 
+parties. The dispute arising, if any, on the contract between the parties to the agreement shall 
+be settled by mutual discussion and consultation. In case of failure of settlement through 
+discussion/ consultation, the dispute shall be settled through arbitrator appointed under the 
+provisions of the Arbitration & Conciliation Act, 1996 as amended from time to time. The 
+decision of the sole arbitrator, so appointed, shall be final and binding on all the parties.  
+
+16 
+ 
+ 
+ 
+ 
+Arbitration proceedings shall be governed by the Arbitration & Conciliation Act, 1996 as 
+amended from time to time. 
+1.16 Acceptance by the Board will be communicated by Registered letter/ letter through E-mail or 
+any other form of communication. Formal letter of acceptance and work order to the 
+tenderer will be forwarded as soon as possible, but the instructions in the form of e-
+mail/Fax/ Registered letter etc. should be acted upon immediately. 
+1.17 The Board does not pledge itself to accept the lowest or any other tenders and also reserve to 
+itself the right of accepting the tenders whole or in part keeping in view valid reasons. 
+Conditional bids/ tenders will not be accepted and will be summarily rejected. 
+1.18 Successful Bidder/tenderer will have to enter into a detailed contract agreement with ASRB 
+on non- judicial stamp paper of ₹ 100/- (One hundred only) for work as per draft agreement 
+enclosed at Annexure-IV. 
+ 
+2. 
+Payment Terms 
+ 
+S. 
+No. 
+Payment Stage 
+Report 
+Payment 
+1 
+First installment – 60% 
+After completion of the 
+examination phase for the 
+relevant examination cycle 
+and acceptance of 
+examination-phase reports, 
+including required response-
+data, audit-trail and 
+CCTV/attendance handover 
+etc. 
+60% of accepted contract value for the 
+relevant examination cycle, based on 
+document submitted as per scope of 
+work.  
+2 
+Final installment – 40% 
+After completion of all post-
+examination activities, 
+acceptance of phase-wise 
+and consolidated reports, 
+final data handover and 
+fulfilment of contractual 
+obligations. 
+Balance 40% of accepted contract 
+value for the relevant examination 
+cycle. 
+ 
+   Payment shall be released only after verification and written acceptance by ASRB of the relevant deliverables. 
+GST shall be paid as admissible against a valid tax invoice. Applicable  recoveries may be deducted as per law. 
+
+17 
+ 
+ 
+ 
+ 
+3. 
+Other Conditions of the Tender: 
+ 
+a. 
+Standard of performance 
+The Bidder shall provide the services and carry out its other obligations under the agreement with 
+due diligence, efficiency, economy, confidentiality, promptness and techniques. It shall apply 
+appropriate advanced technology and safe and effective methods during execution of this Project 
+and shall always act in respect of any matter relating to this agreement, as faithful advisors to the 
+ASRB. The Bidder shall always support and safeguard the legitimate interests of the ASRB in any 
+dealings with the third party. The system shall be based on the application software. The 
+vender/bidder shall be liable to pay to the ASRB for any financial losses by way of some of system 
+and process failure. 
+ 
+b. 
+Intellectual Property Rights 
+No software or services covered by the contract shall be developed, sold, disposed of or done by the 
+Bidder in violation of any right whatsoever of third party, and in particular, but without prejudice to 
+the generality of the foregoing of any patent right, trademark or similar right, or of any charge, 
+mortgage or lien. The Bidder shall warrant that there is no infringement of any patent or intellectual 
+proprietary rights caused by the supply of IT Infrastructure and Software and the documents, which 
+are subject matter of this tender/ contract. 
+ 
+c. 
+ Applicable Law and Statutory Obligations: 
+The workers employed by the Agency to perform the contract, shall be the employees of the Agency 
+and the Agency alone shall be liable to pay the wages and all other payments as may be due to the 
+workers and ASRB shall in no way be liable for the same. The Agency shall also comply with all the 
+provisions under the laws of the land pertaining to its workers and their employment for the 
+purpose of performing the contract and the Agency shall also indemnify ASRB for any claims 
+whatsoever made by such workers against ASRB in that behalf. 
+ASRB shall not be responsible for death, disablement, injury, accident to Agency’s employees, which 
+may arise out of and in the course of their duties with the Agency. ASRB shall not be liable to pay 
+any damages or compensation to the Agency’s employees. The same are to be paid by the Agency as 
+per the provisions of Law. 
+ 
+The Agency shall comply with all the Central, State and Municipal Laws & Rules and shall be solely 
+responsible for the implementation of the provisions of the various Labor Laws and Rules there 
+under and other statutory regulations, rules that are in force. 
+d. 
+Consortium 
+A Company registered in India under the Companies Act. 2013 having single entity or Indian 
+Partnership Act, 1932 or consortium firm(s) fulfilling the following criteria is eligible to apply: 
+i. All the partners of consortium must be registered either under Companies Act, 2013 or 
+Indian Partnership Act, 1932. 
+ii. Average Turn over: 
+ 
+Average Annual Turnover of Rs. 5 crores during the financial years 2023-24, 2024-25 and 
+2025-26. Scanned copy of the audited document to show the turn-over is required to be 
+submitted. 
+iii. Turnover should be of the bidding agency and not that of the group to which the agency 
+belongs. The turnover refers to a company and not the composite turnover of its 
+subsidiaries/sister concern etc. Moreover, the bidder should be a profitable firm/company 
+during the financial years 2023-24, 2024-25 and 2025-26. 
+
+18 
+ 
+ 
+iv. Experience: 
+       a. The bidder or the consortium firms should have executed a total of at least three 
+(3) projects of similar nature.  Photocopies of work orders and satisfactory 
+performance report from the user Department need to be attached; otherwise bids will 
+be treated invalid. 
+b. All consortium firm(s) should notify among themselves one entity as lead bidder. 
+ 
+The proposal made on behalf of a consortium must include signed statements by an 
+authorised officer of each organization participating in the consortium agreeing that the 
+proposal is binding on each of them. The leadership role should be clearly mentioned and 
+rolled out. The participating organizations constituting the said consortium for agreeing to 
+participate in the bidding on the terms and conditions of the tender shall be jointly liable for 
+the performance of all of the consortium’s obligations under this proposal. The Board would 
+interact only with the lead bidder who would be fully responsible for carrying out or 
+enforcing the conditions of the Contract. 
+ 
+e. 
+Penalty Clause / Liquidated Damage 
+i. 
+If at any stage before or after the award of contract, it comes to the notice of the Board that 
+the company has concealed or manipulated / fabricated any information to mislead the Board 
+or has not carried out the assignment as per terms and conditions mentioned in the contract or 
+has committed any irregularity, claim of such companies whatsoever, will be summarily 
+rejected and any money deposited in the form of EMD, Performance Security, etc. will be 
+forfeited and such firm shall also be blacklisted for future examinations. 
+ 
+ii. 
+The payment to the service provider shall be made in Indian rupees and shall be paid only 
+after the successful completion of the work as indicated in payment schedule, without any 
+errors. 
+ 
+iii. 
+In case of non-fulfillment of the service provider’s specific obligation as under the contract, 
+which not-fulfillment leads to data loss/ non-compliance of event based log/data saving, the 
+service provider shall indemnify ASRB to the extent of any loss suffered by ASRB as a result of 
+such data loss/non-compliance of event based log/data saving. However, the total liability of 
+the service provider under this clause as well as under any other clause of the contract shall 
+be limited to total amount payable by ASRB to the service provider (under the terms of the 
+contract), provided, however, that this limitation shall not apply to any liability for damages 
+arising from willful misconduct or negligence. 
+ 
+iv. 
+In case the Service provider fails to fulfill the obligations as per the terms and conditions of 
+the contract, the ASRB may impose penalty to the extent of 100% of the total payment due for 
+that particular Centre/Phase/Shift. In addition, the Performance Security may be forfeited, 
+which will be decided by Competent Authority of ASRB. 
+ 
+ 
+v. 
+If the Service provider fails to deliver any or all of the Service(s)/Systems or perform the 
+Services within the time period(s) and in the manner specified in the Contract/Agreement, 
+ASRB shall, without prejudice to its other rights and remedies under and in accordance with 
+the Contract/Agreement, deduct from the Contract price, as liquidated damages, a sum 
+equivalent to 0.5% per week or part thereof of Contract Price subject to maximum deduction 
+of 10% of the order value of the delayed Service(s) or unperformed Service(s). 
+ 
+ 
+
+19 
+ 
+ 
+vi. 
+In case the service provider fails to execute the contract in part or full, the ASRB shall have 
+liberty to get it done through any other agency with full cost recoverable from the service 
+provider in addition to damages and penalty. The ASRB may, after giving a written notice of 
+suspension to the selected service provider, and considering the representation, if any, 
+submitted by him within a period of 07 days from receipt of such notice, suspend all 
+payments to the selected service provider, if the selected service provider fails to perform 
+any of its obligations (including the carrying out of the services) provided that such notice of 
+suspension: 
+ 
+ 
+Shall specify the nature of the failure and 
+ 
+Shall direct the Bidder to remedy such failure within a specified period from the date of 
+receipt of such notice of suspension by the selected service provider. 
+ 
+vii. 
+If the delay adversely affects conduct of examination the security deposit/performance 
+security will be forfeited and other legal action would be initiated as per terms and 
+conditions of contract. 
+ 
+viii. 
+If the service provider fails or neglects any of the bid obligations under the contract, it shall 
+be lawful for ASRB to forfeit either whole or any part of performance security furnished by 
+the service provider for such failure. 
+ 
+ix. 
+If the delay adversely affects conduct of examination, the performance security will be 
+forfeited and other legal action would be initiated as per terms and conditions of contract. The 
+ASRB may rescind this part of the contract and shall be free to get it done from any other 
+agency at the risk and cost of the Bidder. 
+ 
+x. 
+Moreover, if the service providing agency does not provide any of the facilities mentioned in 
+the Tender, penalty as decided by the Secretary, ASRB will be imposed to it on the basis of 
+feedback received from the ASRB representative deployed at Centre and it may be up to 
+100% of quoted rates (per centre per shift) for each deficiency, after issue of a written show 
+cause notice to the agency. 
+ 
+xi. 
+In addition to above stipulation, ASRB reserves the right to initiate debarment proceedings as 
+per Clause 3.8 of Manual for Procurement of Consultancy Services, 2025, Ministry of Finance, 
+GOI. 
+ 
+ 
+f. 
+Prices 
+The prices quoted for the items/services shall under no condition be changed during the period of 
+agreement. 
+ 
+g. 
+Subcontracts 
+The Bidder shall not assign / transfer / subcontract the awarded contract or part thereof without 
+written consent of the ASRB, New Delhi. 
+ 
+h. 
+ Delays in the Bidder’s Performance. 
+ 
+The activities involved are time bound and it is expected that no extension of time for performance 
+of any activity/ activities will either be sought or given in this project. However, if at any time during 
+the course of the contract, the Bidder encounters conditions impeding the timely delivery of the 
+items and the performance of the service, the Bidder shall promptly notify to the ASRB in writing 
+
+20 
+ 
+ 
+the fact of the delay, it’s likely duration and its cause(s). The ASRB will evaluate the situation and in 
+the exceptional circumstances and in the interest of work, may extend the Bidder’s time for 
+execution of said item of work, but in no case extension shall be granted having adverse effect on 
+scheduled conduct of examination. The dates declared for examinations are absolute unless 
+changed by the ASRB on its own. Delay on part of the Bidder in the performance of its delivery 
+obligations shall render the bidder liable to the imposition of penalty unless an extension of time is 
+agreed upon by the Competent Authority. 
+ 
+i. 
+ Termination for Default 
+ASRB may, without prejudice to any other course of action for breach of contract, by written notice 
+of a month period (30 days) to the other party, terminate the agreement in whole or in part, if: 
+ 
+ 
+The tenderer/ bidder fails to perform any or all of the obligations within the time period(s) 
+specified in the agreement or any extension thereof granted, by the other party. 
+ 
+The quality of the delivery of various tasks is not up to the satisfaction of the ASRB. 
+ 
+The defaulting party fails to perform any other obligation under the contract agreement. 
+ 
+In the event of the ASRB terminating the contract in whole or in part, the ASRB may procure, upon 
+such terms and in such a manner as it deems appropriate, items or services similar to those 
+undelivered, and the Bidder shall be liable to the ASRB for any excess costs for such similar items or 
+services. However, the Bidder shall continue with the performance of the contract to the extent not 
+terminated. The Bidder shall stop the performance of the contract from the effective date of 
+termination and hand over all the documents, data, equipment etc. to ASRB for which payment has 
+been made. The Bidder may request ASRB to withdraw items, for which payment has not been 
+made. No consequential damages shall be payable to the Bidder in the event of termination. In case 
+of termination of contract, all Bank Guarantee furnished by the Bidder by way of Bid Security / 
+Performance Security shall stand forfeited. In case of suspension/termination, the Bidder shall be 
+liable to pay compensation for any direct loss or additional liability, if incurred due to completion of 
+work by another agency. 
+ 
+j. 
+Termination for Insolvency 
+The ASRB may at any time terminate the contract by giving notice to the Bidder, if the Bidder 
+becomes bankrupt or otherwise insolvent. In this event, termination will be without compensation 
+to the Bidder, provided that such termination will not prejudice or affect any right of action or 
+remedy, which has accrued or will accrue thereafter to the ASRB. If during the pendency of this 
+contract, any insolvency proceeding is initiated against the agency/ firm, the agency shall 
+immediately inform in writing about the complete details of the proceeding to the ASRB and ASRB 
+may take appropriate action as deem fit. 
+ 
+k. 
+Suspension 
+The ASRB may, after giving a written notice of suspension to the Bidder, and considering the 
+representation, if any, submitted by him/her within a period of 07 days from receipt of such notice, 
+suspend all payments to the Bidder, if the Bidder fails to perform any of its obligations (including 
+the carrying out of the services) provided that such notice of suspension: 
+ 
+ 
+Shall specify the nature of the failure and 
+ 
+Shall direct the Bidder to remedy such failure within a specified period from the date of 
+receipt of such notice of suspension by the Bidder. 
+ 
+ 
+
+21 
+ 
+ 
+The ASRB may engage some other agency for the completion of suspended work, which will be 
+carried out at the risk, and cost of the Bidder. 
+ 
+ 
+l. 
+Confidentiality 
+The Bidder and their personnel shall not, either during implementation or after completion of the 
+project, disclose any proprietary or confidential information relating to the services, agreement or 
+the ASRB’s business or operations without the prior consent of the ASRB. 
+ 
+Code of Integrity: 
+The Bidders should observe the highest standard of ethics and should not indulge in the following 
+prohibited practices, either directly or indirectly, at any stage during the services or during 
+execution of resultant contracts: 
+ 
+i. “Corrupt practice” 
+Making offers, solicitation or acceptance of bribe, rewards 
+or gifts or any material benefit, in exchange for an unfair 
+advantage in the services or to otherwise influence the 
+procurement process or contract execution; 
+ii. “Fraudulent Practice” 
+Any omission or misrepresentation that may mislead or 
+attempt to mislead so that financial or other benefits may 
+be obtained or an obligation avoided. This includes making 
+false declaration or providing false information for 
+participation in a tender process or to secure a contract or 
+in execution of the contract; 
+iii. “Anti-competitive 
+practice” 
+Any collusion, bid rigging or anti-competitive arrangement, 
+or any other practice coming under the purview of the 
+Competition Act, 2002, between two or more bidders, with 
+or without the knowledge of the Purchaser, that may 
+impair the transparency, fairness and the progress of the 
+procurement process or to establish bid prices at artificial, 
+not-competitive levels; 
+iv. “Coercive Practice” 
+Harming or threatening to harm persons or their property 
+to influence their participation in the procurement process 
+or affect the execution of a contract; 
+v. “Conflict of Interest” 
+Participation by a bidding firm or any of its affiliates that 
+are either involved in the consultancy contract to which 
+this procurement is linked; or if they are part of more than 
+one bid in the procurement; or if the bidding firm or their 
+personnel have relationships of financial or business 
+transactions with any official of Purchaser who are directly 
+or indirectly related to tender or execution process of 
+contract; or improper use of information obtained by the 
+(prospective) bidder from the Purchaser with an intent to 
+gain unfair advantage in the services or for personal gain; 
+
+22 
+ 
+ 
+vi. “Obstructive Practice” 
+Materially impede the Purchaser’s investigation into 
+allegations of one or more of the above mentioned 
+prohibited practices either by deliberately destroying, 
+falsifying, altering; or by concealing of evidence material to 
+the investigation; or by making false statements to 
+investigators 
+and/or by 
+threatening, 
+harassing 
+or 
+intimidating any party to prevent it from disclosing its 
+knowledge of matters relevant to the investigation or from 
+pursuing the investigation; or by impeding the Purchaser’s 
+Entity’s rights of audit or access to information; 
+ 
+m. 
+Force Majeure 
+Notwithstanding anything contained in the Bid Document, the Bidder shall not be liable for 
+forfeiture of security, liquidated damages or termination for default, if and to the extent that, it’s 
+delay in performance or other failures to perform its obligations under the agreement is the result 
+of an event of Force Majeure. 
+ 
+For purposes of this clause “Force Majeure” means an event beyond the control of the Bidder and 
+not involving the Bidder’s fault or negligence and which was not foreseeable. Such events may 
+include wars or revolutions, fires, floods, earthquakes, epidemics. The preventive majors for fire 
+breakdown must be followed otherwise will not be applicable here. The decision of the ASRB, 
+regarding Force Majeure shall be final and binding on the Bidder. If a Force Majeure situation arises, 
+the Bidder shall promptly notify to the ASRB in writing, of such conditions and the cause thereof. 
+Unless otherwise directed by the ASRB in writing, the Bidder shall continue to perform its 
+obligations under the agreement as far as reasonably practical, and shall seek all reasonable 
+alternative means for performance not prevented by the Force Majeure event. The ASRB may, 
+terminate this agreement by giving a written notice of a minimum 15 days to the Bidder, if as a 
+result of Force Majeure; the Bidder is unable to perform a material portion of the services for a 
+period of more than 30 days. Force Majeure does not include insufficiency of funds, any event which 
+is caused by the negligence or any event which a party could reasonably have been expected to 
+foresee or overcome in carrying out of its obligations. 
+ 
+n. 
+ Resolution of Disputes 
+Decision of Secretary, ASRB shall be final for any aspect of the contract and binding to all parties. 
+Disputes arising, if any, on the contract will be settled at his/her level by mutual consultation and in 
+case of failure or settlement, dispute shall be referred to the sole arbitrator to be appointed by the 
+Secretary, ASRB. The decision of the sole arbitrator so appointed shall be final and binding on the 
+parties. Arbitration proceedings shall be governed by the Arbitration & Conciliation Act, 1996 as 
+amended from time to time. 
+ 
+ 
+o. 
+Legal Jurisdiction 
+All legal disputes between the parties shall be subject to the jurisdiction of the courts situated in 
+Delhi only. 
+ 
+p. 
+Local Conditions 
+The Bidder shall inspect the cities/sites of operation and shall satisfy himself /herself of the 
+cities/site conditions and availability of required resources and shall apprise himself /herself of the 
+procedure for engagement of agencies and shall collect any other information that may be required 
+before submitting the bid. Claims and objections due to ignorance about site conditions shall not be 
+
+23 
+ 
+ 
+considered after the submission of bid. 
+ 
+q. 
+Responsibilities of the Bidder 
+The bidder shall be responsible for the successful completion of work as per the terms and 
+specification and direction of ASRB. 
+ 
+ 
+r. 
+Interpretation 
+In these Terms & Conditions: 
+ 
+ 
+References to laws shall mean the applicable laws of India and references in the singular shall 
+include references in the plural and vice versa. 
+ 
+References to a particular article, paragraph, sub-paragraph or schedule shall, except where 
+the context otherwise requires, be a reference to that article, paragraph, sub-paragraph or 
+schedule in or to this tender. 
+ 
+The headings are inserted for convenience and are to be ignored for the purposes of 
+construction. 
+ 
+Whenever provision is made for the giving of notice, approval or consent by any Party, unless 
+otherwise specified such notice, approval or consent shall be in writing and the words 'notify', 
+'approve', and 'consent' shall be construed accordingly. 
+ 
+In case of any inconsistency between this tender and the Bid made to ASRB, the terms of this 
+Tender shall prevail. 
+ 
+
+24 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1. Name of the Firm/Agency 
+ 
+ 
+SCHEDULE-I 
+PART –I 
+Technical Bid 
+ 
+2. Full address with Post Box No. and telephone no. if any. ________________________________ 
+_________________________________ 
+_________________________________ 
+3. Constitution of the firm/ agency (Attach copy) 
+(i) Indian Companies Act, 2013 
+ 
+(ii) Indian Partnership Act, 1932 (Please give 
+names of partners) 
+ 
+(iii) Consortium: 
+ 
+4. 
+(i) For Partnership firms registered under the Indian 
+Partnership Act, 1932, please state further whether 
+in the partnership agreement, arbitration has been 
+conferred on the partner who has signed the 
+Tender. 
+ 
+(ii) If answer to the above is in negative, whether there 
+is any general power of attorney executed by all 
+the partners of the firm authorizing the partner 
+who has signed the tenders to refer dispute 
+condemning business of the partnership to 
+arbitration. 
+ 
+(iii) Regarding (i) / (ii) above, please furnish a copy of 
+either the partnership agreement or the general 
+power of attorney as the case may be. The copy 
+should be attested by a Notary Public or its 
+execution would be admitted by affidavit on a 
+properly stamped paper by all partner(s) 
+ 
+5. 
+Name, address, tel. no. of the proprietor/ Partner of the 
+agency/firm or if it is a company, the same details of 
+the Director(s) of the company 
+ 
+ 
+6. 
+Address of office in the National Capital Region (NCR). 
+ 
+ 
+ 
+ 
+
+25 
+ 
+ 
+ 
+ 
+7. 
+Name and full address of your banker 
+ 
+ 
+8. 
+Your Permanent Account No. (PAN) (copy of PAN to 
+be uploaded) 
+9. 
+GST Registration No. 
+ 
+10. Date of establishment of the agency/firm/company 
+ 
+11. Any other relevant information 
+ 
+ 
+PART-II (Documents to be submitted) 
+ 
+12. Earnest Money Deposit (EMD) in the form of Bank Guarantee (As per format given in 
+Annexure V). Bidders can submit EMD in the form of Demand Draft also in favour of PAO 
+Sectt-I, New Delhi from any nationalized/ scheduled/ commercial bank. 
+Exemption for Micro and Small Enterprises (MSEs): In accordance with Rule 170 of 
+the General Financial Rules (GFR), Micro and Small Enterprises (MSEs), as defined in 
+the MSE Procurement Policy issued by the Department of Micro, Small and Medium 
+Enterprises (MSME) are exempt from submitting EMD (Bid Security). However, bidders 
+claiming EMD exemption under Rule 170 of the GFR must submit a signed Bid Securing 
+Declaration accepting that if they withdraw or modify their bids during the validity 
+period or if they are awarded the contract but fail to sign the contract or submit 
+performance security before the defined deadline, they will be suspended for 12 
+months from being eligible to submit bids for Tenders with the Agricultural Scientists 
+Recruitment Board( ASRB). 
+13. Scanned copy of Registration Certificate of the firm under Indian Companies Act ,2013/ 
+Indian Partnership Act 1932 
+14. Scanned copy of the profile of the Agency/Tenderer 
+15. List of clients (including PSUs/ Educational Institutions/ Central Government/ State 
+Government etc.)needs to be furnished in Annexure-I where bidder has executed  a total 
+of at least three (3) projects of similar  nature. Self-attested copies of work orders 
+along with scanned copies of satisfactory service reports are required to be enclosed 
+with the bid. 
+16. Bidder should have positive net worth during the financial years 2023-2024, 2024-2025 
+and 2025-26. Documentary proof, i.e., certified copies of company balance sheet and 
+profit & loss account (duly audited) need to be uploaded with the bid. (Annexure-I). 
+17. The firm should have Average Annual Turnover of at least Rs 5 crores during the 
+Financial Years 2023-24, 2024-25 and 2025-26. Turnover should be of the bidding 
+agency and not that of the group to which the agency belongs. The turnover refers to a 
+company and not the composite turnover of its subsidiaries/sister concern etc. Scanned 
+copy of the audited document to show the turn-over be uploaded with the bid. 
+ 
+18. Scanned copies of Income Tax and GST Registration Certificates and copy of Income Tax 
+Return for the FY 2025-26 & PAN Card copy. 
+ 
+ 
+
+26 
+ 
+ 
+ 
+19. An Undertaking as per ANNEXURE-II duly attested by Notary on a non-judicial stamp 
+paper of value of ₹100/- (Rupees One Hundred Only) regarding no pending charge-
+sheet and non-blacklisting by any PSU or Any Regulatory Body or Government of India or 
+State Government or any of its agencies or any other organization. 
+20. An Undertaking regarding Bidding through E-tendering processing work of ASRB as per 
+Annexure-II. 
+21. Scanned copy of a Certificate as per para 1.6 of Section-V of this tender document. 
+22. Copy of Pay Roll of the Firm to show Overall  Strength (not Outsourced) need to be 
+attached. 
+ 
+ 
+PART-III 
+ 
+23. Name 
+and 
+address 
+of 
+the 
+firm's 
+representative and whether the firm 
+would be representing at the opening of 
+the tenders 
+ 
+24. Name of the permanent representative to 
+be visiting ASRB, Chayan Bhavan, Pusa, 
+New Delhi-12 regarding the contract 
+ 
+Date:  
+ 
+Place:  
+ 
+AUTHORISED SIGNATORY 
+
+27 
+ 
+ 
+ANNEXURE-I 
+FINANCIAL INFORMATION 
+ 
+1. 
+Financial Analysis: Details to be furnished duly supported by figure in Balance Sheet/profit and 
+Loss Account during the Financial years 2023-2024, 2024-2025 and 2025-26 duly certified by the 
+Chartered Accountant, as submitted by the Bidder to the Income-Tax Department (Copies to be 
+attached). 
+ 
+ Table-1 : Total Turnover 
+ 
+S.No. 
+Details 
+(1) 
+2023-24 
+(2) 
+2024-25 
+(3) 
+2025-26 
+i. 
+Gross annual turnover 
+ii. 
+Profit/Loss (please tick as 
+applicable) 
+iii. 
+Financial Position: 
+a) Cash 
+b) Current Assets 
+c) Current liabilities 
+d) Working Capital (b-c) 
+e) Current Ratio: 
+[Current Assets/Current 
+Liabilities (b/c)] 
+ 
+2. 
+Please attach - Up to date Income Tax Clearance Certificate 
+- Audited Balance Sheet for the above financial years 
+- Certificate of financial soundness from Bankers of Bidder 
+3. 
+Note: Attach additional Sheet, if necessary. 
+ 
+ 
+ 
+ 
+(Signature with date and Seal of Bidder) 
+
+28 
+ 
+ 
+ANNEXURE-II 
+UNDERTAKING 
+ 
+Bidding through E-tendering process for Examination Monitoring Agency for 
+ASRB 
+ 
+Full Name & Address of the tenderer in addition 
+to Post Box No., if any, should be quoted in all 
+communications to this office 
+: 
+Telephone No. 
+ 
+: 
+Fax No.                                                                                       : 
+Mobile No. 
+: 
+E-Mail Address 
+: 
+ 
+From  
+ 
+              _____________________________ 
+ 
+ 
+To, 
+The Controller of Examinations 
+ASRB, Chayan Bhavan, Pusa 
+New Delhi-110 012 
+ 
+Sir, 
+ 
+ 
+I/we have read all the particulars regarding the general information and other terms and 
+conditions of the contract for Examination Monitoring Agency for ASRB. 
+ 
+I / We have deposited the Earnest Money Deposit in the shape of Demand draft/Bank 
+Guarantee (as per format given in Annexure-V) of Rs.10,00,000/- (Rupees Ten lakhs only) 
+(Refundable) in the name of the PAO Sectt-I payable at New Delhi, Issued from Bank -----------------
+-------(Scanned copy attached). 
+ 
+I / We hereby agree to all the terms and conditions, stipulated by the ASRB, in this 
+connection including delivery, penalty etc., quotation is being submitted online and shall be 
+considered on its face value. 
+ 
+I/We undertake that penalty amounting upto 100% of the Project Cost will be imposed on 
+us in case of failure of the firm in carrying out the assigned work. 
+ 
+I/ We have noted that overwritten entries shall be deleted unless duly struck out & re-
+written and initialed. Tender is duly signed (No thumb impression should be affixed) and 
+scanned copy is attached herewith. 
+ 
+I / We certify that no charge-sheet against the company / consortium firms is pending 
+before any court of law and the company / any of the consortium firms has not been found guilty 
+by any court of law in connection with examination related activities. 
+ 
+I / We undertake to sign the contract / agreement within 07 (seven) days from receiving a 
+communication from the Board about award of contract and start the work as per instruction 
+immediately, failing which our / my earnest money deposit may be forfeited and our / my name 
+may be removed from the list of service providers / suppliers at the ASRB, New Delhi. 
+ 
+
+29 
+ 
+ 
+ 
+I/We agree to abide by this bid for a period of 90 days after the date fixed for bid opening 
+or for any further period for which bid validity is extended and it shall remain binding upon us and 
+may be accepted at any time before the expiration of that period. 
+ 
+I / We agree that until a formal contract is prepared and executed, this bid together with 
+your written acceptance thereof and your notification of award shall constitute a binding Contract 
+between us. 
+ 
+I / We understand that you are not bound to accept the lowest or any bid you may receive. 
+I / We have gone through all terms & conditions of the tender documents before submitting the same 
+and accept the same and shall provide the best services strictly in accordance with these 
+requirements. 
+ 
+I/We undertake to not to divulge any details pertaining to the examination to anybody 
+without prior written permission of ASRB. 
+ 
+I/We undertake to inform to ASRB in writing about the details of insolvency proceedings 
+that are initiated against us/ firm. 
+ 
+I/We undertake that if the firm fails to fulfill any of the terms and conditions of this 
+agreement or commits breach of the contract, ASRB shall cancel/ terminate the contract and forfeit 
+the performance security and initiate such other suitable legal action as the Board may deem fit 
+against the firm/ agency. 
+ 
+I/We undertake to communicate promptly to ASRB any changes in the condition or 
+working of the firm. It is certified that we have not been blacklisted/debarred by any organisation 
+of Government of India/State Govt./ Govt. of NCT of Delhi including Central Vigilance Commission 
+(CVC)/ by any other Organization. The undersigned is fully authorised to sign and submit this 
+application form on behalf of the organisation, he/she represent. We authorise ASRB to approach 
+individuals, employees, firms and corporations to verify our competence and general reputation. 
+ 
+ 
+Yours faithfully, 
+Date: 
+ 
+ 
+Signature of witness: 
+Signature & Seal of the Tenderer 
+ 
+Telephone No. Office: 
+Name & Designation of witness 
+Res.: 
+Address: 
+Mobile: 
+
+30 
+ 
+ 
+ 
+ 
+To, 
+Controller of Examinations 
+ASRB, Chayan Bhavan, 
+Pusa, New Delhi 110012 
+ 
+Sir, 
+ 
+Declaration  about Blacklisting 
+ANNEXURE-III 
+ 
+      In response to the request of Bids for Examination Monitoring Agency for ASRB, I/We 
+hereby declare that presently our Agency/firm 
+ is 
+having 
+unblemished 
+record.Our 
+Agency/firm is neither blacklisted nor debarred by any PSU or Any Regulatory Body or 
+Government of India or State Government or any of its agencies or any other organization for any 
+reasons whatsoever for indulging in corrupt or fraudulent practices or for indulging in unfair 
+trade practices. 
+ 
+It is further certified that no charge-sheet is pending against the firm. 
+ 
+If this declaration is found to be incorrect then without any prejudice, action may be taken 
+against us and we may be disqualified to participate in the Bid. 
+ 
+ 
+                                                                 Thanking You, 
+ 
+ 
+Yours faithfully 
+ 
+ 
+ 
+ 
+Name of the Bidder 
+       Authorized Signatory 
+ 
+ 
+ 
+Seal of the Organization 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Note: This is to be furnished on a Non-Judicial Stamp Paper of value Rs. 100/- duly attested by 
+Notary public. 
+
+31 
+ 
+ 
+ANNEXURE-IV 
+DRAFT SPECIMEN AGREEMENT 
+ 
+This agreement is made at …………… (place) ……………..on (month/year)…………… day of 
+between 
+Agricultural 
+Scientists 
+Recruitment 
+Board 
+(hereinafter 
+called 
+ASRB) 
+through……………… (designation of the competent authority in ASRB) ………………[ which term 
+shall include its successors, assignees etc. on the first part] and ………………….(name & 
+address of the firm) (hereinafter called the firm) [which term shall include its authorized 
+representatives, successor, assignees etc. on the other part]. 
+ 
+Whereas the ASRB has decided to assign a contract of Examination Monitoring Agency for 
+ASRB at different Centres all over the Country to the firm on the terms and conditions 
+hereinafter contained. 
+ 
+NOW IT IS HEREBY AGREED by and between the parties hereto as follows: 
+ 
+1. 
+This agreement shall come into force w.e.f. …………..(date) ....................... and will remain 
+in force for a period for two years but can be terminated by ASRB by giving one calendar 
+month notice in writing of its intentions to terminate the agreement. The agreement can be 
+renewed, on mutually agreed terms for two (02) more years on year-to-year basis. 
+ 
+2. 
+The firm shall be responsible for  providing all services as given under Scope of work in 
+Section-III of the tender document. 
+ 
+3. 
+All personnel posted for performance of awarded work shall at all times and for all 
+purposes be deemed to be employees of the firm and the ASRB shall have no liability 
+on this account in any manner. 
+ 
+4. 
+That the Firm shall ensure that all persons deployed at ASRB premises are of good 
+character, well behaved and otherwise competent and qualified to perform the work 
+for which they are deployed. 
+ 
+5. 
+The ASRB shall have the right to ask for the removal from its premises any personnel 
+considered by them to be incompetent, disorderly or any other reason and such person 
+shall not again be deployed without the consent of the ASRB. 
+ 
+6. 
+The deduction of taxes (as per applicable rules/guidelines) from the bills of the agency 
+will be made at source as per rates applicable from time to time. 
+ 
+7. 
+In case of dispute between the parties, the matter shall be referred to the sole 
+arbitrator appointed by the Secretary, ASRB. The decision of the sole arbitrator shall be 
+final and binding in any respect of any dispute between the parties. The arbitration 
+proceedings shall be governed by Arbitration & Conciliation Act, 1996 as amended 
+from time to time. 
+ 
+8. 
+That the firm shall ensure the successful implementation of the terms and conditions of 
+the agreement by proper control and supervision of the work. 
+ 
+
+32 
+ 
+ 
+9. 
+That in case the firm fails to fulfill any of the terms and conditions of this agreement or 
+commits breach of the contract, ASRB shall cancel/ terminate the contract and forfeit 
+the performance security and initiate such other suitable legal action as the Board may 
+deem fit against the firm/ agency as per terms and conditions of the contract. 
+ 
+10. The contract is subject to the conditions that the firm shall comply with all the laws and 
+bye-laws of Central Govt./ State Govt. / NCT of Delhi as applicable relating to this 
+contract. 
+ 
+11. In case of any loss or damage to the property of the Board which is attributable to the 
+firm, the full damages will be recovered from the firm as decided by Board. 
+ 
+12. The firm shall not transfer its right or sub- contract to anyone else. 
+ 
+13. The firm or its workers shall not misuse the premises allotted to them for any purpose 
+other than for which contract is awarded. 
+ 
+14. The firm shall devote its full attention in service to ensure highest quality in all aspects 
+and discharge its obligations under the contract with trust, diligence and honesty. 
+ 
+15. The terms and conditions as stipulated in the tender documents and enclosed 
+herewith, shall be part of the agreement. 
+ 
+PENALTY CLAUSE: LIQUIDATED DAMAGES CLAUSE (As stipulated in Section-V of the 
+tender document) 
+ 
+The decision of the competent authority at ASRB shall be final and binding on the 
+contractor/agency in respect of any clause covered under the contract and any matter 
+incidental to the contract. 
+ 
+IN WITNESS whereof the parties have executed those present on the day, month and 
+year as mentioned above. 
+ 
+ 
+(For Firm) 
+(For ASRB) 
+ 
+Witness:- 
+ 
+1.   
+ 
+ 
+ 
+ 
+2.   
+ 
+
+33 
+ 
+ 
+Annexure- V 
+ 
+Format for Bank Guarantee for Earnest Money Deposit (EMD) 
+ 
+To, 
+ 
+ 
+Sir, 
+ 
+PAO, Sectt-1, 
+New Delhi. 
+ 
+In   accordance   with   ASRB’s   Tender   No. ______ dated _______, M/s ________________ 
+having its registered office at _______________ (hereafter called ‘Bidder’), wishes to participate in 
+the said bid for Examination Monitoring Agency for ASRB. 
+ 
+An irrevocable Financial Bank Guarantee (issued by a Scheduled Commercial Bank) against 
+Earnest Money Deposit amounting to Rs.10,00,000 (Rupees Ten Lakhs only) and valid for 90 
+days from the date of opening of tender, is required to be submitted by the bidder as a condition 
+for participation in the said bid, which amount is liable to be forfeited on the occurrence of any 
+contingency mentioned in the tender. 
+ 
+M/s  
+in pursuance of their offer dated ------- to Agricultural Scientists 
+Recruitment Board, Chayan Bhavan, PUSA, New Delhi (hereafter called the ‘Beneficiary’) has 
+expressed its intention to participate in the said bid and in terms thereof has approached us 
+and requested us,  
+ 
+ Bank, to issue an irrevocable Financial Bank Guarantee against 
+the Earnest Money Deposit of Rs.10,00,000 (Rupees Ten Lakhs only) and valid for a period of 
+90 days from the date of opening of tender. 
+ 
+We, ______________ Bank, having our Head office at _______________, therefore guarantee 
+and undertake to pay immediately on first written demand by Agricultural Scientists 
+Recruitment Board (ASRB), Chayan Bhavan, PUSA, New Delhi an amount of Rs.10,00,000 
+(Rupees Ten lakhs only) without any reservation, protest, demur and recourse in case the 
+bidder fails to comply with any condition of the bid, or does not accept the order after receiving 
+a communication from the Board about award of contract, without the beneficiary needing to 
+prove or demonstrate reasons for its such demand. Any such demand made by the said 
+beneficiary shall be conclusive and binding on us irrespective of any dispute or difference 
+raised by the bidder. 
+ 
+This guarantee shall be irrevocable and shall remain valid for a period of 90 days from the date 
+of opening of tender i.e. upto 
+. If any further extension of this Guarantee is required, 
+the same shall be extended to such required period (not exceeding one year) on receiving 
+instructions in writing, from  
+on whose behalf the guarantee is issued. 
+ 
+In witness whereof the Bank, through its authorized officer, has set its hand stamped on _____. 
+ 
+Signature of Authorized Signatory 
+  
+Name 
+ 
+Designation 
+ 
+Seal of Bank 
+ 
+
+34 
+ 
+ 
+Witness: 
+1. Name: ……………………………………  
+Designation: 
+Address: 
+ 
+ 
+2. Name: ………………………………….…  
+Designation:  
+Address: 
+ 
