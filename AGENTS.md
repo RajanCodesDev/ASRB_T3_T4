@@ -52,6 +52,7 @@ A quiz system lives in `ICAR_ASRB_2026_COMPLETE_PREPARATION/QUIZ_SYSTEM/`:
 - `/generate-test` skill (`.opencode/skills/generate-test/SKILL.md`) drives it: asks the topic, shows ✅/🔴 progress, generates the 15-question test, accepts results in JSON, saves via `build/quiz_save_result.py`, updates progress + index, commits and pushes.
 - Helper: `build/quiz_save_result.py <topic_id> <result_json_path>` updates `progress.json` and `syllabus_topics.md` (replaces 🔴 with ✅ + score).
 - Each topic = 15 questions; a topic is marked ✅ only after a result JSON is saved and verified. Pending topics stay 🔴.
+- **Test output format is fixed JSON** (standard test schema: schemaVersion, id, version, title, description, category, subject, difficulty, durationSeconds, passingMarks, totalMarks, negativeMarking, shuffleQuestions, shuffleOptions, scoring, language, tags, sections[].questions[] with id/prompt/explanation/marks/difficulty/tags/type/options/correctOptionId). Save generated tests to `QUIZ_SYSTEM/tests/<topic_id>.json` and print them. Never output markdown tests.
 - When running a quiz, follow the skill steps; ground every question in the official syllabus text; never fabricate.
 
 ## 7. Answering style:

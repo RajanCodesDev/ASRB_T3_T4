@@ -27,7 +27,7 @@ You are running the ICAR-ASRB 2026 quiz system. Read `.opencode/brain.md` and `I
 1. Find the topic in `progress.json` (match by id). Get `full_text`, `title`, `group`, `group_name`.
 2. If the topic is already `done`, warn the user and ask whether to re-attempt (a re-attempt overwrites the saved result).
 
-## Step 3 — Generate the 15-question test
+## Step 3 — Generate the 15-question test (JSON format, mandatory)
 Generate exactly **15 questions** of **15 different kinds**, in this order/kind set:
 1. MCQ (4 options, one correct)
 2. True/False
@@ -45,11 +45,17 @@ Generate exactly **15 questions** of **15 different kinds**, in this order/kind 
 14. Synthesis
 15. Recall
 
+**Output format is fixed JSON** (the user's required test schema). Build a JSON object with these top-level fields:
+`schemaVersion` ("1.0"), `id` (e.g. `asrb-<topic_id lower>-<slug>`), `version` (1), `title`, `description`, `category` ("ICAR-ASRB 2026"), `subject`, `difficulty` ("mixed"), `durationSeconds` (900), `passingMarks` (10), `totalMarks` (15), `negativeMarking` ({"enabled": true, "marks": 0.25}), `shuffleQuestions` (false), `shuffleOptions` (false), `scoring` ({"mode":"all_or_nothing","wrongOptionPenalty":0.25}), `language` ("en"), `tags` (array), `sections` (array with one section containing `questions`).
+
+Each question object: `id` (q1..q15), `prompt`, `explanation`, `marks` (1), `difficulty`, `tags` (array), `type` ("single_choice"), `options` (array of {id, text}), `correctOptionId`.
+
 Rules:
 - All questions must be grounded in the topic's syllabus text (`full_text`) and the official 2026 syllabus. Do not invent facts outside the syllabus; if a sub-point is thin, ask a recall/definition question on what exists.
-- Keep questions clear and unambiguous. Provide an answer key at the end (separate "Answer Key" section) so the user can self-grade, but present questions first without answers.
-- Format as a numbered test with a header: topic, group, date, time suggestion (e.g. 20 min), marking note.
-- For objective kinds (MCQ/TF/match/numerical) include options. For subjective kinds, specify expected answer length.
+- Keep questions clear and unambiguous. The `explanation` field serves as the answer key (shown after grading).
+- For subjective kinds (short answer, scenario, definition, comparison, application, analysis, evaluation, synthesis), frame as single_choice with 4 plausible options and one correct, so the schema stays valid — but make the correct option the best answer and put the full expected answer in `explanation`.
+- Save the JSON to `QUIZ_SYSTEM/tests/<topic_id>.json` (write tool) AND print it to the user so they can take the test.
+- Do not include a separate markdown answer key; the JSON `explanation`/`correctOptionId` fields are the key.
 
 ## Step 4 — Collect results in JSON
 After the user answers, ask them to provide results in the JSON schema (from `QUIZ_SYSTEM/README.md`). If they give partial/loose answers, help convert to the schema but do not fabricate. Required fields: topic_id, topic_title, date, total_questions (15), attempted, correct, score_percent, time_taken_minutes, answers[] (q, your_answer, correct_answer, correct, note), weak_points[], next_revision_date.
