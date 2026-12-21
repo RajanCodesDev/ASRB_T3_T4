@@ -95,3 +95,4 @@ Last updated: 20 December 2026 (research cut-off) — pushed commit `3932183`.
 - 2026-12-20: Fetched HN top story on request: "Block Anthropic traffic from your websites" (github.com/lexuge), 793 points.
 - 2026-12-20: Created `.opencode/brain.md` and `AGENTS.md`; committed and pushed.
 - 2026-12-20: Discovered the ZIP had been dropped from the repo (commit 56dcce9 deleted it). Recreated `ICAR_ASRB_2026_COMPLETE_PREPARATION.zip` (33.67 MB, 216 entries, integrity OK) via `validate.py --zip`. Re-adding to git and pushing.
+- 2026-12-21: Built quiz system: 97 topic-wise syllabus topics, progress.json + syllabus_topics.md (✅/🔴), results/ dir, README, build/quiz_save_result.py helper, and /generate-test skill. Documented in AGENTS.md (section 6b). All pending (97 🔴). ZIP etc. untouched.

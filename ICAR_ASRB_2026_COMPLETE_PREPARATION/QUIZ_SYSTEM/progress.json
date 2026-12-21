@@ -1,0 +1,1001 @@
+{
+  "meta": {
+    "system": "ICAR-ASRB 2026 syllabus quiz system",
+    "questions_per_topic": 15,
+    "kinds": [
+      "MCQ",
+      "True/False",
+      "Fill-in-the-blank",
+      "Match the following",
+      "Short answer",
+      "Scenario/case",
+      "Assertion-Reason",
+      "Numerical",
+      "Definition",
+      "Comparison",
+      "Application",
+      "Analysis",
+      "Evaluation",
+      "Synthesis",
+      "Recall"
+    ],
+    "status_legend": {
+      "done": "✅ (tick)",
+      "pending": "🔴 (red circle)"
+    },
+    "total_topics": 97,
+    "created": "2026-12-21"
+  },
+  "topics": [
+    {
+      "id": "GA-P01",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "preliminary",
+      "seq": 1,
+      "title": "Ecology and its relevance to man, natural resources, their sustainable management and cons…",
+      "full_text": "Ecology and its relevance to man, natural resources, their sustainable management and conservation. Physical and social environment as factors of crop distribution and production. Agro ecology; cropping pattern as indicators of environments. Environmental pollution and associated hazards to crops, animals and humans. Climate change-International conventions and global initiatives. Greenhouse effect and global warming. Advance tools for ecosystem analysis-Remote Sensing (RS) and Geographic Information Systems (GIS), Drones in Agriculture.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-P02",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "preliminary",
+      "seq": 2,
+      "title": "Cropping patterns in different agro-climatic zones of the country. Impact of high-yielding…",
+      "full_text": "Cropping patterns in different agro-climatic zones of the country. Impact of high-yielding and short duration varieties hybrids on shifts in cropping patterns. Concepts of various cropping, and farming systems. Organic and Precision farming. Package of practices for production of important cereals, pulses, oil seeds, fibres, sugar, commercial and fodder crops.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-P03",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "preliminary",
+      "seq": 3,
+      "title": "Agroforestry involving sustainable land use by integrating trees with crops/livestock, inc…",
+      "full_text": "Agroforestry involving sustainable land use by integrating trees with crops/livestock, including Silviculture, Forest Ecology, Agroforestry Systems, Wildlife Management, Forest Mensuration, Soil Science, Climatology, Extension. Important features, and scope of various types of forestry plantations such as social forestry, agroforestry, and natural forests: Propagation of forest plants.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-P04",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "preliminary",
+      "seq": 4,
+      "title": "Forest products. Agroforestry and value addition. Conservation of forest flora and fauna. …",
+      "full_text": "Forest products. Agroforestry and value addition. Conservation of forest flora and fauna. Weeds, their characteristics, dissemination and association with various crops; their multiplications; cultural, biological, and chemical control of weeds. Soil - physical, chemical and biological properties. Processes and factors of soil formation. soils of India. Mineral and organic constituents of soils and their role in maintaining soil productivity.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-P05",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "preliminary",
+      "seq": 5,
+      "title": "Essential plant nutrients and other beneficial elements in soils and plants. Principles of…",
+      "full_text": "Essential plant nutrients and other beneficial elements in soils and plants. Principles of soil fertility, soil testing and fertilizer recommendations, integrated nutrient management Biofertilizers. Losses of nitrogen in soil, nitrogen-use efficiency in submerged rice soils, nitrogen fixation in soils. Efficient phosphorus and potassium use. Problem soils and their reclamation. Soil factors affecting greenhouse gas emission. Soil conservation, integrated watershed management. Soil erosion and its J. management. Dry land agriculture and its problems. Technology for stabilizing agriculture production in rainfed areas.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-P06",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "preliminary",
+      "seq": 6,
+      "title": "Water-use efficiency in relation to crop production, criteria for scheduling irrigations, …",
+      "full_text": "Water-use efficiency in relation to crop production, criteria for scheduling irrigations, ways and means of reducing run-off losses of irrigation water. Rainwater harvesting. Drip and sprinkler irrigation. Drainage of water-logged soils, quality of irrigation water, effect of industrial effluents on soil and water pollution. Irrigation projects in India.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-P07",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "preliminary",
+      "seq": 7,
+      "title": "Farm management, scope, importance and characteristics, farm planning. Optimum resource us…",
+      "full_text": "Farm management, scope, importance and characteristics, farm planning. Optimum resource use and budgeting. Economics of different types of farming systems. Marketing management strategies for development, market intelligence. price fluctuations and their cost; role of co-operatives in agricultural economy; types and systems of farming and factors affecting them. Agricultural price policy. Crop Insurance.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-P08",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "preliminary",
+      "seq": 8,
+      "title": "Agricultural extension, its importance and role, methods of evaluation of extension progra…",
+      "full_text": "Agricultural extension, its importance and role, methods of evaluation of extension programmes, socio-economic survey and status of big, small and marginal farmers and landless agricultural labourers; Training programmes for extension workers. Role of Krishi Vigyan Kendras (KVK) in dissemination of Agricultural technologies. Non-Government Organisation (NGO) and self-help group approach for rural development.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-P09",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "preliminary",
+      "seq": 9,
+      "title": "Agricultural Engineering: Farm power and machinery and equipment design, soil & water cons…",
+      "full_text": "Agricultural Engineering: Farm power and machinery and equipment design, soil & water conservation irrigation and drainage, agricultural structure, food processing, renewable energy, crop production techniques and agricultural automation.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-T10",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "unit",
+      "seq": 10,
+      "title": "Cell structure, function and cell cycle. Synthesis, structure and function of genetic mate…",
+      "full_text": "Cell structure, function and cell cycle. Synthesis, structure and function of genetic material. Laws of heredity. Chromosome structure, chromosomal aberrations, linkage and cross-over, and their significance in recombination breeding. Polyploidy, euploids and aneuploids. Mutation-and their role in crop improvement. Heritability, sterility and incompatibility, classification and their application in crop improvement. Cytoplasmic inheritance, sex-linked, sex-influenced and sex- limited characters.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-T11",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "unit",
+      "seq": 11,
+      "title": "Seed production and processing technologies. Seed certification, Seed testing and storage.…",
+      "full_text": "Seed production and processing technologies. Seed certification, Seed testing and storage. DNA finger printing and seed registration. Role of public and private sectors in seed production, and marketing. Intellectual Property Rights (IPR) issues, WTO issues and its impact on Agriculture.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-T12",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "unit",
+      "seq": 12,
+      "title": "Principles of Plant Physiology with reference to plant nutrition, absorption, translocatio…",
+      "full_text": "Principles of Plant Physiology with reference to plant nutrition, absorption, translocation and metabolism of nutrients. Soil-water-plant relationship.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-T13",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "unit",
+      "seq": 13,
+      "title": "Major fruits, plantation crops, vegetables, spices and flower crops. package practices of …",
+      "full_text": "Major fruits, plantation crops, vegetables, spices and flower crops. package practices of major horticultural crops. Protected cultivation and high tech horticulture. Post-harvest technology and value addition of fruits and vegetables. Landscaping and commercial floriculture. Medicinal and aromatic plants. Role of fruits and vegetables in human nutrition. l6.Diagnosis of pests and diseases of field crops, vegetables, orchard and plantation crops and their economic importance. Classification of pests and diseases and their management. Integrated pest and diseases management. Storage pests and their management. Biological control of pests and diseases. Epidemiology and forecasting of major crop pests and diseases. Plant quarantine measures.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-T14",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "unit",
+      "seq": 14,
+      "title": "Food science and technology: Food's physical, chemical and biological make-up Food process…",
+      "full_text": "Food science and technology: Food's physical, chemical and biological make-up Food processing, preservation and packaging, quality control-nutrition and specific product technologies like cereals and fruits-functional foods, sustainability and AI in food systems.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-T15",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "unit",
+      "seq": 15,
+      "title": "Food production and consumption trends in India. Food security and growing population- vis…",
+      "full_text": "Food production and consumption trends in India. Food security and growing population- vision 2020. Reasons for grain surplus. National and International food policies. Production, procurement, distribution constraints. Availability of foodgrains, per capita expenditure on food. Trends in poverty, Public Distribution System and Below Poverty Line population, Targeted Public Distribution System (PDS), policy implementation in context to globalization. Processing constraints. Relation of food production to National Dietary Guidelines and food consumption pattern. Food based dietary approaches to eliminate hunger. Nutrient deficiency-Micronutrient deficiency: Protein Energy Malnutrition or Protein Calorie Malnutrition (PEM or PCM), Micro nutrient deficiency and HRD in context of work capacity of women and children. Food grain productivity and food security.",
+      "status": "pending"
+    },
+    {
+      "id": "GA-T16",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "unit",
+      "seq": 16,
+      "title": "Biotechnology including application of biological principles for technological innovation,…",
+      "full_text": "Biotechnology including application of biological principles for technological innovation, covering topics like cell biology, genetics, molecular biology, bioinformatics, and genetic engineering",
+      "status": "pending"
+    },
+    {
+      "id": "GA-T17",
+      "group": "A",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Agriculture)",
+      "kind": "unit",
+      "seq": 17,
+      "title": "Food Microbiology, Food Chemistry, Food Processing Techniques (production, processing, and…",
+      "full_text": "Food Microbiology, Food Chemistry, Food Processing Techniques (production, processing, and preservation of food), Food and Safety, Principles of Food Science, Fundamentals of Food Technology, Epidemiology, Engineering in the Food Business.",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T01",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 1,
+      "title": "Animal Nutrition:",
+      "full_text": "Animal Nutrition:",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T02",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 2,
+      "title": "Animal Physiology:",
+      "full_text": "Animal Physiology:",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T03",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 3,
+      "title": "Animal Reproduction: Semen quality.-Preservation and Artificial Insemination-Components of…",
+      "full_text": "Animal Reproduction: Semen quality.-Preservation and Artificial Insemination-Components of semen, composition of spermatozoa, chemical and physical properties of ejaculated semen, factors affecting semen in vivo and in vitro.Factors affecting semen production and quality, preservation, composition of diluents, sperm concentration, transport of diluted semen. Deep freezing techniques in cows, sheep, goats, swine and poultry. Detection of oestrus and time of insemination for better conception. Anoestrus and repeat breeding.",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T04",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 4,
+      "title": "Livestock Production and Management:",
+      "full_text": "Livestock Production and Management:",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T05",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 5,
+      "title": "Genetics and Animal Breeding:",
+      "full_text": "Genetics and Animal Breeding:",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T06",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 6,
+      "title": "Extension: Basic philosophy, objectives, concept and.principles of extension. Different Me…",
+      "full_text": "Extension: Basic philosophy, objectives, concept and.principles of extension. Different Methods adopted to educate farmers under rural conditions. Generation of technology, its transfer and feedback. Problems and constraints in transfer of technology. Animal husbandry programmes for rural development.",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T07",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 7,
+      "title": "Anatomy, Pharmacology and Hygiene:",
+      "full_text": "Anatomy, Pharmacology and Hygiene:",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T08",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 8,
+      "title": "Animal Diseases: 8. t Etiology, epidemiology pathogenesis, symptoms, post-mortem lesions, …",
+      "full_text": "Animal Diseases: 8. t Etiology, epidemiology pathogenesis, symptoms, post-mortem lesions, diagnosis, and control of infectious diseases of cattle, sheep and goat, horses, pigs and poultry.",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T09",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 9,
+      "title": "Veterinary Public Health:",
+      "full_text": "Veterinary Public Health:",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T10",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 10,
+      "title": "Milk and Milk Products Technology:",
+      "full_text": "Milk and Milk Products Technology:",
+      "status": "pending"
+    },
+    {
+      "id": "GB-T11",
+      "group": "B",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Animal Science)",
+      "kind": "unit",
+      "seq": 11,
+      "title": "Meat Hygiene and Technology:",
+      "full_text": "Meat Hygiene and Technology:",
+      "status": "pending"
+    },
+    {
+      "id": "GC-P01",
+      "group": "C",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Fisheries Science)",
+      "kind": "preliminary",
+      "seq": 1,
+      "title": "Aquaculture: Principles of aquaculture. Different aquaculture systems. Major species farme…",
+      "full_text": "Aquaculture: Principles of aquaculture. Different aquaculture systems. Major species farmed globally and in India. Production trends and prospects. Criteria for selection of candidate species for aquaculture. Different culture systems and practices in freshwater- culture of carps, catfishes, freshwater prawn, freshwater mussels, trout and other species; Farming of brackishwater species - shrimp, crab and finfishes; Mariculture of finfishes, mussels, oysters and seaweeds. Cage Aquaculture, Integrated farming, Sewage-fed farming, Flow-through and Recirculatory aquaculture systems, Aquaponics and other farming practices. Management measures in different culture systems: pre-stocking and post-stocking management, including water quality, feed and fish health. Site selection, Design of fish farm and culture systems.",
+      "status": "pending"
+    },
+    {
+      "id": "GC-P02",
+      "group": "C",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Fisheries Science)",
+      "kind": "preliminary",
+      "seq": 2,
+      "title": "Fish Breeding and Seed Production: Natural seed resources and collection methods. Sexual m…",
+      "full_text": "Fish Breeding and Seed Production: Natural seed resources and collection methods. Sexual maturity, gonadal development and breeding seasons of important cultivable finfish and shellfish species. Broodstock development, induced breeding, hatchery management of important freshwater, brackishwater and marine finfishes and shellfishes. Use of pituitary and other synthetic hormones for induced breeding. Design and management of hatcheries for important finfish and shellfish species. Indoor and outdoor nursery rearing. Production of fingerlings and juveniles.",
+      "status": "pending"
+    },
+    {
+      "id": "GC-P03",
+      "group": "C",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Fisheries Science)",
+      "kind": "preliminary",
+      "seq": 3,
+      "title": "Broodstock and fish seed transportation. Culture of micro-algae and other live-food organi…",
+      "full_text": "Broodstock and fish seed transportation. Culture of micro-algae and other live-food organisms. Ornamental Fish Farming and Aquarium Management: Status of ornamental fish trade in the world and India. Important indigenous ornamental fishes of India. Broodstock management, breeding and rearing of important ornamental freshwater, brackishwater and marine ornamental fishes. Trait improvement through genetic improvement and genetic engineering. Management practices of ornamental fish hatchery and farms. Water quality management. Ornamental fish food and feeds. Common diseases and their control. Aquarium plants and their propagation methods.",
+      "status": "pending"
+    },
+    {
+      "id": "GC-P04",
+      "group": "C",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Fisheries Science)",
+      "kind": "preliminary",
+      "seq": 4,
+      "title": "Aquarium setting - fabrication, setting up and maintenance of freshwater and marine aquari…",
+      "full_text": "Aquarium setting - fabrication, setting up and maintenance of freshwater and marine aquarium. Water filtration system-biological, mechanical and chemical. Aquarium accessories - filters, aerators, skimmers etc. Biotope-based aquarium. Fish Genetics and Biotechnology: Principles of fish genetics. Chromosome and genes. Chromosomal structure and aberrations. Chromosome manipulation techniques - androgenesis, gynogenesis and polyploidy. Hybridization, Cross-breeding. Inbreeding and its consequences. Sex determination. Production of monosex population. Cryopreservation of gametes. Introduction to population genetics. Selective breeding. Genetic engineering, Genome editing.",
+      "status": "pending"
+    },
+    {
+      "id": "GC-T05",
+      "group": "C",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Fisheries Science)",
+      "kind": "unit",
+      "seq": 5,
+      "title": "Fish Nutrition and Feed Technology: Fundamentals of fish nutrition and growth in fish. Pri…",
+      "full_text": "Fish Nutrition and Feed Technology: Fundamentals of fish nutrition and growth in fish. Principal nutrients and nutritional requirements of cultivable fish and shellfish. Conventional and non-conventional feed ingredients. Antinutritional factors. Feed formulation. Feed production methodologies. Feed analysis. Feed additives - binders, antioxidants, enzymes, pigments, growth promoters, feed stimulants. Forms of feeds and their production. Feed storage: use of preservatives and antioxidants. Larval feed - microparticulate and micro-encapsulated feed. Feed evaluation: feed conversion ratio, feed efficiency ratio, protein efficiency ratio, net protein utilization and biological value. Feed digestion and assimilation. Factors affecting digestibility.",
+      "status": "pending"
+    },
+    {
+      "id": "GC-T06",
+      "group": "C",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Fisheries Science)",
+      "kind": "unit",
+      "seq": 6,
+      "title": "Soil and Water Chemistry: Water chemistry: properties of fresh water and sea water. Acid, …",
+      "full_text": "Soil and Water Chemistry: Water chemistry: properties of fresh water and sea water. Acid, base, salts, Hydrogen ions, modern concept of pH and buffer. Water quality parameters - temperature. transparency, turbidity, pH, electrical conductivity, salinity, chlorinity, total solids, dissolved oxygen, free carbon dioxide, total alkalinity, total hardness, calcium, magnesium, inorganic Nitrogen (Ammonium and Nitrate), phosphorus, etc. Physical properties of soil. Soil type and their distribution. Soil-water interactions. Soil chemistry: organic carbon, carbon - nitrogen ratio, soil fertility. Determination ofphysical and chemicalproperties of soil and water. Water and soil quality requirements and their management for aquaculture in different environments.",
+      "status": "pending"
+    },
+    {
+      "id": "GD-T01",
+      "group": "D",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Social Science-Home Science/Community Science)",
+      "kind": "unit",
+      "seq": 1,
+      "title": "Importance of agriculture in national economy; basic principles of crop production; cultiv…",
+      "full_text": "Importance of agriculture in national economy; basic principles of crop production; cultivation of rice, wheat, chickpea, pigeon-pea, sugarcane, groundnut, tomato, and mango. Major soils of India; role of NPK and their deficiency symptoms. General structure and function of cell organelles; mitosis and meiosis; Mendelian genetics. Elementary knowledge of growth, development, photosynthesis, respiration and transpiration; Elements of economic botany. General structure and function of carbohydrates, proteins, nucleic acids, enzymes and vitamins. Major pests and diseases of rice, wheat, cotton, chickpea, sugarcane and their management. Organic farming; biofertilizers; biopesticides. Recombinant DNA technology; transgenic crops. Natural Resources: forest, water, mineral, food, energy and land resources. Ecosystems. Biodiversity &. its conservation. Environmental pollution. Environmental ethics. lmportant rural development programmes in India; organizational set up of agricultural research, education and extension in India. Elements of Statistics.",
+      "status": "pending"
+    },
+    {
+      "id": "GD-T02",
+      "group": "D",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Social Science-Home Science/Community Science)",
+      "kind": "unit",
+      "seq": 2,
+      "title": "Elements of Human Nutrition i.e. Food groups and the nutrients contributed by each group t…",
+      "full_text": "Elements of Human Nutrition i.e. Food groups and the nutrients contributed by each group to the diet, composition and nutritive value of foods; food processing and preservation, meal plinning i.e. principles -enu planning for normal'individuals for differeni age groups and at different stages of life, diet therapy, institutional food management, community nutrition and health, food related laws, policy and programmes in India. Organic and genetically modified foods.",
+      "status": "pending"
+    },
+    {
+      "id": "GD-T03",
+      "group": "D",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Social Science-Home Science/Community Science)",
+      "kind": "unit",
+      "seq": 3,
+      "title": "Introduction to child/human development-meaning, concept, principles, prenatal development…",
+      "full_text": "Introduction to child/human development-meaning, concept, principles, prenatal development (conception to child birth), care of new born, pre- natal and post natal care of mother, development of child in early and late childhood, early childhood education, adolescence, development and relationship with peers & family, marriage and family dynamics, meaning, definition of family life cycle, family welfare programmes in India, community education, child studies methods, participation in pre-school/crdche.",
+      "status": "pending"
+    },
+    {
+      "id": "GD-T04",
+      "group": "D",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Social Science-Home Science/Community Science)",
+      "kind": "unit",
+      "seq": 4,
+      "title": "Concept and principles of management, management process, work, work environment, work sim…",
+      "full_text": "Concept and principles of management, management process, work, work environment, work simplification, fundamentals of housing, principles of design & home furnishing-selection, care and maintenance of accessories, equipments, furniture, paintings, family finance/ economics and consumer education. Functional interiors for special needs.",
+      "status": "pending"
+    },
+    {
+      "id": "GD-T05",
+      "group": "D",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Social Science-Home Science/Community Science)",
+      "kind": "unit",
+      "seq": 5,
+      "title": "Introduction to clothing construction- sewing machine its parts and use, preparation of fa…",
+      "full_text": "Introduction to clothing construction- sewing machine its parts and use, preparation of fabric for lay out textile fiber-classification, processing/manufacturing method, clothing need of family members, household textile and consumers, weaving and hosiery, traditional textiles and embroideries of Indiq care of clothing and textile finishes, dying & printing. Organic dyes.",
+      "status": "pending"
+    },
+    {
+      "id": "GD-T06",
+      "group": "D",
+      "group_name": "Field/Farm Technician & Laboratory Technician (Social Science-Home Science/Community Science)",
+      "kind": "unit",
+      "seq": 6,
+      "title": "Introduction to Home Science Education communication and extension methods, programme plan…",
+      "full_text": "Introduction to Home Science Education communication and extension methods, programme planning & evaluation, entrepreneurial education, projected and non- projected aids (audio-visual aids) rural development programmes in India. Empowerment of women.",
+      "status": "pending"
+    },
+    {
+      "id": "GE-P01",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "preliminary",
+      "seq": 1,
+      "title": "Engineering Mathematics: Matrix theory, Eigen values & Eigen vectors, system of linear equ…",
+      "full_text": "Engineering Mathematics: Matrix theory, Eigen values & Eigen vectors, system of linear equations, Numerical methods for solution of non-linear algebraic equations and differential equations, integral calculus, partial derivatives, maxima and minima, Line, Surface and Volume Integrals. Fourier series, linear, non-linear and partial differential equations, initial and boundary value problems, complex variables, Taylor's and Laurent's series, residue theorem, probability and statistics fundamentals, Sampling theorem, random variables, Normal and Poisson distributions, correlation and regression analysis.",
+      "status": "pending"
+    },
+    {
+      "id": "GE-P02",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "preliminary",
+      "seq": 2,
+      "title": "Building Materials: Stone, Lime, Glass, Plastics, Steel, FRP, Ceramics, Aluminum, Fly Ash,…",
+      "full_text": "Building Materials: Stone, Lime, Glass, Plastics, Steel, FRP, Ceramics, Aluminum, Fly Ash, Basic Admixtures, Timber, Bricks and Aggregates: Classification, properties and selection criteria; Cement: Types, Composition, Properties, Uses, Specifications and various Tests; Lime & Cement Mortars and Concrete: Properties and various Tests; Design of Concrete Mixes:",
+      "status": "pending"
+    },
+    {
+      "id": "GE-P03",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "preliminary",
+      "seq": 3,
+      "title": "Proportioning of aggregates andmethods of mix design. Solid Mechanics: Elastic constants, …",
+      "full_text": "Proportioning of aggregates andmethods of mix design. Solid Mechanics: Elastic constants, Stress, plane stress, Strains, plane strain, Mohr's circle of stress and strain, Elastic theories of failure, Principal Stresses, Bending, Shear and Torsion. Structural Analysis: Basics of strength of materials, Types of stresses and strains, Bending moments and shear force, concept of bending and shear stresses; Analysis of determinate and indeterminate structures; Trusses, Seams, plane frames; Rolling loads, Influence Lines, Unit load:nethod & other methods; Free and Forced vibrations of single degree and multi degree freedom system; Suspended Cables; Concepts and use of Computer Aided Design.",
+      "status": "pending"
+    },
+    {
+      "id": "GE-T04",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "unit",
+      "seq": 4,
+      "title": "Design of Steel Structures: Principles of Working Stress methods, Design of tension and co…",
+      "full_text": "Design of Steel Structures: Principles of Working Stress methods, Design of tension and compression members, Design of beams and beam column connections, built-up sections, Girders, Industrial roofs, Principles of Ultimate load design.",
+      "status": "pending"
+    },
+    {
+      "id": "GE-T05",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "unit",
+      "seq": 5,
+      "title": "Design of Concrete and Masonry structures: Limit state design for bending, shear, axial co…",
+      "full_text": "Design of Concrete and Masonry structures: Limit state design for bending, shear, axial compression and combined forces; Design of beams, Slabs, Lintels, Foundations, Retaining walls, Tanks, Staircases; Principles of pre- stressed concrete design including materials and methods; Earthquake resistant design of structures; Design of Masonry Structure.",
+      "status": "pending"
+    },
+    {
+      "id": "GE-T06",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "unit",
+      "seq": 6,
+      "title": "Geo-technical Engineering and Foundation Engineering: Geo-technical Engineering: Soil expl…",
+      "full_text": "Geo-technical Engineering and Foundation Engineering: Geo-technical Engineering: Soil exploration - planning & methods, Properties of soil, classification, various tests and inter- relationships; Permeability & Seepage, Compressibility, consolidation and Shearing resistance, Earth pressure theories and stress distribution in soil; Properties and uses ofgeo-synthetics.",
+      "status": "pending"
+    },
+    {
+      "id": "GE-T07",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "unit",
+      "seq": 7,
+      "title": "Surveying and Geology:",
+      "full_text": "Surveying and Geology:",
+      "status": "pending"
+    },
+    {
+      "id": "GE-T08",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "unit",
+      "seq": 8,
+      "title": "Transportation Engineering: Highways - Planning & construction methodology, Alignment and …",
+      "full_text": "Transportation Engineering: Highways - Planning & construction methodology, Alignment and geometric design; Traffrc Surveys and Controls; Principles of Flexible and Rigid pavements design. Tunneling - Alignment, methods of coristruction, disposal of mu'ck, drainage, lighting and ventilation. Railways Systems - Terminology, Planning, designs and maintenance practices; track modernization.",
+      "status": "pending"
+    },
+    {
+      "id": "GE-T09",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "unit",
+      "seq": 9,
+      "title": "Emerging Technologies and Digital Tools in Civil Engineering: Basics of Building Informati…",
+      "full_text": "Emerging Technologies and Digital Tools in Civil Engineering: Basics of Building Information Modelling (BIM) and its applications in design and execution. Geographic Information System (GIS) and its role in planning and monitoring agricultural infrastructure.",
+      "status": "pending"
+    },
+    {
+      "id": "GE-T10",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "unit",
+      "seq": 10,
+      "title": "Sustainability and Green Infrastructure: Principles of Green Building Concepts and certifi…",
+      "full_text": "Sustainability and Green Infrastructure: Principles of Green Building Concepts and certifications (e.g., GRIHA, LEED). Use of recycled and eco-friendly construction materials (e.g., fly ash bricks, GGBS). Rainwater harvesting systems and their design for institutional campuses and farms. Bioengineering techniques for erosion control and slope stabilization.",
+      "status": "pending"
+    },
+    {
+      "id": "GE-T11",
+      "group": "E",
+      "group_name": "Workshop Staff (Civil Engineering)",
+      "kind": "unit",
+      "seq": 11,
+      "title": "Agricultural Structures and Rural Infrastructure (Specific to ICAR & KVK Systems): ' Desig…",
+      "full_text": "Agricultural Structures and Rural Infrastructure (Specific to ICAR & KVK Systems): ' Design and layout of farm roads, godowns, rural housing, cattle sheds, etc. Basic knowledge of grain storage structures - godowns, silos, CAP storage. Design and construction of farm ponds, check dams, recharge pits. Polyhouse and greenhouse construction techniques.",
+      "status": "pending"
+    },
+    {
+      "id": "GF-T01",
+      "group": "F",
+      "group_name": "Workshop Staff (Agricultural Engineering)",
+      "kind": "unit",
+      "seq": 1,
+      "title": "Elementary Statistics and theory of probability; differential and integral calculus; linea…",
+      "full_text": "Elementary Statistics and theory of probability; differential and integral calculus; linear algebra and Fourier series; differential equations; vector algebra & vector calculus; elementary numerical analysis.",
+      "status": "pending"
+    },
+    {
+      "id": "GF-T02",
+      "group": "F",
+      "group_name": "Workshop Staff (Agricultural Engineering)",
+      "kind": "unit",
+      "seq": 2,
+      "title": "Electric motors: types, performance, selection, installation and maintenance; measuring in…",
+      "full_text": "Electric motors: types, performance, selection, installation and maintenance; measuring instruments; fundamentals of computers; power distribution.",
+      "status": "pending"
+    },
+    {
+      "id": "GF-T03",
+      "group": "F",
+      "group_name": "Workshop Staff (Agricultural Engineering)",
+      "kind": "unit",
+      "seq": 3,
+      "title": "Thermodynamic principles; fluid mechanics; theory of machines.",
+      "full_text": "Thermodynamic principles; fluid mechanics; theory of machines.",
+      "status": "pending"
+    },
+    {
+      "id": "GF-T04",
+      "group": "F",
+      "group_name": "Workshop Staff (Agricultural Engineering)",
+      "kind": "unit",
+      "seq": 4,
+      "title": "Soil mechanics; soil classification; compaction & shear strength of soils; engineering mec…",
+      "full_text": "Soil mechanics; soil classification; compaction & shear strength of soils; engineering mechanics; strength of materials.",
+      "status": "pending"
+    },
+    {
+      "id": "GF-T05",
+      "group": "F",
+      "group_name": "Workshop Staff (Agricultural Engineering)",
+      "kind": "unit",
+      "seq": 5,
+      "title": "Importance of farm equipment and role of mechanization in enhancing productivity & profita…",
+      "full_text": "Importance of farm equipment and role of mechanization in enhancing productivity & profitability of Indian agriculture; analysis of forces; design and production of farm machinery and power units, mechanics of tillage & traction operation; repair and maintenance of farm machines and",
+      "status": "pending"
+    },
+    {
+      "id": "GF-T06",
+      "group": "F",
+      "group_name": "Workshop Staff (Agricultural Engineering)",
+      "kind": "unit",
+      "seq": 6,
+      "title": "Biochemical and engineering properties of biological materials; quality control & safety o…",
+      "full_text": "Biochemical and engineering properties of biological materials; quality control & safety of raw and finished products. Principles, practices and equipment for drying, milling, separation and storage of agricultural produce and by-products; material handling equipment and operations; farmstead planning; heating & cooling load calculation; seed processing practices and equipments; food preservation methods and products development; refrigeration and air conditioning; cold stores; waste management; cost analysis & food processing plants layout; feasibility reports.",
+      "status": "pending"
+    },
+    {
+      "id": "GF-T07",
+      "group": "F",
+      "group_name": "Workshop Staff (Agricultural Engineering)",
+      "kind": "unit",
+      "seq": 7,
+      "title": "Surveying and levelling; hydrology; water resources in India; efficiency in water use; irr…",
+      "full_text": "Surveying and levelling; hydrology; water resources in India; efficiency in water use; irrigation system and equipmenq water conveyance and associated effrciency; soil-plant-water relationship; estimation of evaporation and water requirements of crop; water harvesting and use; farm ponds and reservoir; command area development; land use capability classification; ground water development; wells and pumping equipment; soil erosion and its control; land shaping and grading equipment and practices; hydraulic structures; drainage of irrigated and humid areas; salt balance and reclamation of saline and alkaline soils.",
+      "status": "pending"
+    },
+    {
+      "id": "GG-T01",
+      "group": "G",
+      "group_name": "Workshop Staff (Electrical Engineering)",
+      "kind": "unit",
+      "seq": 1,
+      "title": "Engineering Mathematics Matrix theory, Eigen values & Eigen vectors, system of linear equa…",
+      "full_text": "Engineering Mathematics Matrix theory, Eigen values & Eigen vectors, system of linear equations, Numerical methods for solution of non-linear algebraic equations and differential equations, integral calculus, partial derivatives, maxima and minima, Line, Surface and Volume Integrals. Fourier series, linear, non-linear and partial differential equations, initial and boundary value problems, complex variables, Taylor's and Laurent's series, residue theorem, probability and statistics fundamentals, Sampling theorem, random variables, Normal and Poisson distributions, correlation and regression analysis.",
+      "status": "pending"
+    },
+    {
+      "id": "GG-T02",
+      "group": "G",
+      "group_name": "Workshop Staff (Electrical Engineering)",
+      "kind": "unit",
+      "seq": 2,
+      "title": "Electrical Materials Electrical Engineering Materials, crystal structures and defects, cer…",
+      "full_text": "Electrical Materials Electrical Engineering Materials, crystal structures and defects, ceramic materials, insulating materials, magnetic materials - basics, properties and applications; ferrites, ferro-magnetic materials and components; basics of solid state physics, conductors; Photo-conductivity; Basics of Nano materials and Superconductors.",
+      "status": "pending"
+    },
+    {
+      "id": "GG-T03",
+      "group": "G",
+      "group_name": "Workshop Staff (Electrical Engineering)",
+      "kind": "unit",
+      "seq": 3,
+      "title": "Electric Circuits and Fields Circuit elements, network graph, KCL, KVL, Node and Mesh anal…",
+      "full_text": "Electric Circuits and Fields Circuit elements, network graph, KCL, KVL, Node and Mesh analysis, ideal current and voltage sources, Thevenin's, Norton's, Superposition and Maximum Power Transfer theorems, transient response of DC and AC networks, Sinusoidal steady state analysis, basic filter concepts, two-port networks, three phase circuits, Magnetically coupled circuits, Gauss Theorem, electric field and potential due to point, line, plane and spherical charge distributions, Ampere's and Biot- Savart's laws; inductance, dielectrics, capacitance;",
+      "status": "pending"
+    },
+    {
+      "id": "GG-T04",
+      "group": "G",
+      "group_name": "Workshop Staff (Electrical Engineering)",
+      "kind": "unit",
+      "seq": 4,
+      "title": "Electrical and Electronic Measurements: Principles of measurement, accuracy, precision and…",
+      "full_text": "Electrical and Electronic Measurements: Principles of measurement, accuracy, precision and standards; Bridges and potentiometers; moving coil, moving iron, dynamometer and induction type instruments, measurement of voltage, current, power, energy and power factor, instrument transformers, digital voltmeters and multi-meters, phase, time and frequency measurement, Q-meters, oscilloscopes, potentiometric recorders, error analysis, Basics of sensors, Transducers, basics of data acquisition systems",
+      "status": "pending"
+    },
+    {
+      "id": "GG-T05",
+      "group": "G",
+      "group_name": "Workshop Staff (Electrical Engineering)",
+      "kind": "unit",
+      "seq": 5,
+      "title": "Computer Fundamentals: f Number systems, Boolean algebra, arithmetic functions, Basic Arch…",
+      "full_text": "Computer Fundamentals: f Number systems, Boolean algebra, arithmetic functions, Basic Architecture, Central Processing Unit, I/O and Memory Organisation; peripheral devices, data represenation and programming, basics of Operating system and networking, virtual memory, file systems; Elements of programming languages, typical examples.",
+      "status": "pending"
+    },
+    {
+      "id": "GG-T06",
+      "group": "G",
+      "group_name": "Workshop Staff (Electrical Engineering)",
+      "kind": "unit",
+      "seq": 6,
+      "title": "Basic Electronics Engineering: Basics of Semiconductor diodes and transistors and characte…",
+      "full_text": "Basic Electronics Engineering: Basics of Semiconductor diodes and transistors and characteristics, Junction and field effect transistors (BJT, FET and MOSFETS), different types of transistor amplifiers, equivalent circuits and frequency response; oscillators and other circuits, feedback amplifiers. Analog and Digital Electronics:",
+      "status": "pending"
+    },
+    {
+      "id": "GG-T07",
+      "group": "G",
+      "group_name": "Workshop Staff (Electrical Engineering)",
+      "kind": "unit",
+      "seq": 7,
+      "title": "Power Systems: Basic power generation concepts, steam, gas and water turbines, transmissio…",
+      "full_text": "Power Systems: Basic power generation concepts, steam, gas and water turbines, transmission line models and performance, cable performance, insulation, corona and radio interference, power factor correction, symmetrical components, fault analysis, principles of protection systems, basics of solid state relays and digital protection; Circuit breakers, Radial and ring-main distribution systems, Matrix representation of power systems, load flow analysis, voltage control and economic operation, System stability concepts, Swing curves and equal area criterion. HVDC transmission and FACTS concepts, Concepts of power system dynamics, distributed generation, solar and wind power, smart grid concepts, - environmental implicafions, fundamentals of power economics.",
+      "status": "pending"
+    },
+    {
+      "id": "GG-T08",
+      "group": "G",
+      "group_name": "Workshop Staff (Electrical Engineering)",
+      "kind": "unit",
+      "seq": 8,
+      "title": "Power Electronics and Drives: Semiconductor power diodes, transistors, thyristors, triacs,…",
+      "full_text": "Power Electronics and Drives: Semiconductor power diodes, transistors, thyristors, triacs, GTOs, MOSFETs and IGBTs - static characteristics and principles of operation, triggering circuits, phase control rectifiers, bridge converters - fully controlled and halfcontrolled, principles ofchoppers and inverters, basis concepts of adjustable speed DC and AC drives, DC-DC switched mode converters, DC- AC switched mode converters, resonant converters, high frequency inductors and transformers, power supplies.",
+      "status": "pending"
+    },
+    {
+      "id": "GG-T09",
+      "group": "G",
+      "group_name": "Workshop Staff (Electrical Engineering)",
+      "kind": "unit",
+      "seq": 9,
+      "title": "Instrumentation and Automation in Agriculture Growing use of sensors and automation in agr…",
+      "full_text": "Instrumentation and Automation in Agriculture Growing use of sensors and automation in agricultural machinery and research infrastructure Sensors for temperature,-humidity, soil moisture, pressure, and flow Data acquisition systems (DAQ), PLCs, SCADA - basic architecture and operation Signal conditioning and remote data logging Basics of automation in irrigation and fertigation Electrical wiring and control of greenhouse, storage, and food processing facilities",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T01",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 1,
+      "title": "Engineering Mathematics Matrix theory, Eigen values & Eigen vectors, system of linear equa…",
+      "full_text": "Engineering Mathematics Matrix theory, Eigen values & Eigen vectors, system of linear equations, Numerical methods for solution of non-linear algebraic equations and differential equations, integral calculus, partial derivatives, maxima and minima, Line, Surface and Volume Integrals. Fourier series, linear, non-linear and partial differential equations, initial and boundary value problems, complex variables, Taylor's and Laurent's series, residue theorem, probability and statistics fundamentals, Sampling theorem, random variables, Normal and Poisson distributions, correlation and regression analysis.",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T02",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 2,
+      "title": "Electrical Engineering and Network Theorems & Machines Electrical Engineering: Basic princ…",
+      "full_text": "Electrical Engineering and Network Theorems & Machines Electrical Engineering: Basic principles of electricity: Ohm's law, Kirchhoff s laws, Ideal voltage source, Ideal current source and its conversions. Network theorems & Machines: Node voltage and Mesh cunent analysis, Crammers rule, Reciprocating theorem for impedance matching, Superposition theorem, Thevenin's and Norton's theorems, DC Maximum power transfer theorem,. Resonance in series cireuits, Q- factor, Motors and generators.",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T03",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 3,
+      "title": "ELECTRONICS Resistors, Capacitors and Inductors and their specifications. Conductors, Semi…",
+      "full_text": "ELECTRONICS Resistors, Capacitors and Inductors and their specifications. Conductors, Semiconductors and lnsulators, Formation of P-N junction, Forward and Reverse biasing voltages, Zener diode, Varactor diode, Tunnel diode and their applications, Diode as rectifier, Half wave rectifier, Full wave rectifier, Need for filter, Classification of filters, Working of clipper and clamper using diodes, Working and Configurations of PNP and NPN transistors, UJT, FET, Photo Diode & Photo Transistors, LED, LCD.",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T04",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 4,
+      "title": "DIGITAL ELECTRONICS Number systems, Different postulates, De Morgan's theorems, Simplifica…",
+      "full_text": "DIGITAL ELECTRONICS Number systems, Different postulates, De Morgan's theorems, Simplification of Boolean expressions, K-map (up to 3 variables reductions), Logic families - TTL NAND and CMOS NAND gates - Logic gates, Half adder, Full adder, Serial adder, Parallel adder, 2's complement subtractor - Tristate Buffer. RS, T, D and Master- slave JK type flip-flops, Encoders, Decoders, 4xl Multiplexer, lx4 De-multiplexer, Counters, Modulus of counter, Synchronous, Asynchronous counters and their working, Decade counter, Ripple counter, Binary counter, up down counter. Registers, Shift registers, Universal shift register, Basic memories (RAM and ROM). Types of memories - EEPROM, UVPROM, Applications of flash ROM.",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T05",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 5,
+      "title": "PROCESS INSTRUMENTATION Fundamentals of Instrumentation: Basic transducer theory for the m…",
+      "full_text": "PROCESS INSTRUMENTATION Fundamentals of Instrumentation: Basic transducer theory for the measurement of displacement (LVDT, Potentiometer, inductive, capacitive, RVDT) Angular velocity (Moving iron, Moving coil type), AC & DC tacho generators, Photoelectric tachometer. Temperature (Thermometers, RTD, Thermo couple, Thermistor, Pyrometers) Pressure (Elastic elements, Strain gauge, Piezoelectric transducer, Dead weight tester), Variable capacitance pressure transducer, Mcleodguage, Flow (Bernoulli's theorem, Head type flow meters, Rotameter, Electromagnetic flow meter, Anemometers, Ultrasonic flow meter, thermal flow meters), Level measurement (Resistive method, capacitive method, gamma rays method, ultrasonic method), Force and torque-working of load cell, column type, proving ring, hydraulic, pneumatic, piezo electric, digital force transducers. Density and viscosity-displacement type, fluid dynamic type, ultrasonic type density measurement, capillary viscometer, falling ball viscometer and rotational viscometer. Humidity-Hair hygrometei. Nuclear instrumentation-Types of ionization radiation, radiation detectors (Geiger Muller, Ionization chamber, Scintillation counter method). Smart sensors-Evolution of smart sensors (lst,2nd,3rd,4th and 5th generation)-Proximitysensors, IR sensors, Motion detection sensors, accelerometer sensors, Gyroscope sensors.",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T06",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 6,
+      "title": "Control Engineering Control Engineering: Basics of open loop and closed loop control syste…",
+      "full_text": "Control Engineering Control Engineering: Basics of open loop and closed loop control systems. Process Control: Different process variables, Process characteristics, Control system parameters, ON-OFF Control, Proportional, lntegral and Derivative Controllers, PID Controller, Tuning of PID Controller, Flapper nozzle system Actuators (Pneumatic, Electro-Pneumatic, Hydraulic) P to I and I to P converters, Solenoid valve, Stepper motor actuator, Basics of control valves, Classification of control valves-Sliding stem control valve-Single seat plug, Rotating shaft, Butterfly control valves, Cascade Controller, Ratio Controller, Feed forward control systems, Adaptive Control, Line Diagrams, Letter Codes, Standards.",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T07",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 7,
+      "title": "LINEAR IC APPLICATIONS Types of ICs: Based on integration (SSI, MSI, LSI and WSI). Charact…",
+      "full_text": "LINEAR IC APPLICATIONS Types of ICs: Based on integration (SSI, MSI, LSI and WSI). Characteristics of Operational Amplifier: Applications of Operational Amplifier like Summer, Integrator, Differentiator, Inverter, Voltage follower, Voltage to Current Converter, Current to Voltage Converter, Op- amp based LPF, HPF, Square wave Generator, Triangular wave generator, Mono Stable Multi- vibrator, Astable multivibrator, Wien-bridge Oscillator, Schmitt Trigger, ADC(Counter type & Successive approximation type) and DAC(R-2R ladder method & weighted resistor method), Applications of 555 timer IC (Mono stable multi vibrator, Astable multi vibrator, Square wave generator) Regulated power supply using 78XX regulator, PLL-LM565.",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T08",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 8,
+      "title": "MICROCONTROLLER AND PLC'S Architecture and Instruction set of 8051 Microcontroller, Progra…",
+      "full_text": "MICROCONTROLLER AND PLC'S Architecture and Instruction set of 8051 Microcontroller, Programming concepts of 8051, interfacing peripherals (8255, 8251 and 8257) and Applications of 8051. PLCs: Basics of PLC architecture, Instruction set of PLC and PLC ladder diagrams of various applications, Basic concepts of SCADA, DCS, DAS, ROBOT, CNC.",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T09",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 9,
+      "title": "ELECTRONIC MEASURING INSTRUMENTS: ANALOG INSTRUMENTS PMMC movement, Ammeter, Voltmeter and…",
+      "full_text": "ELECTRONIC MEASURING INSTRUMENTS: ANALOG INSTRUMENTS PMMC movement, Ammeter, Voltmeter and Ohm meter using PMMC movement. Extension of range of Ammeter and Voltmeter, Rectifier type Voltmeter and Ammeter, Principle of Moving Iron instruments, FET input voltmeter, Differential voltmeter, Wheatstone bridge, Maxwell bridge, Schering bridge, Megger. Digital instruments: Digital multi meter, Digital LCR meter, Ramp type digital voltmeter, Successive approximation type digital voltmeter, Digital frequency meter. Cathode Ray Oscilloscope: CRT, Time base generator, Deflection sensitivity, Triggered sweep circuits, CRO applications, Storage oscilloscopes, Digital oscilloscopes, Dual trace oscilloscope IO. AIIALYTICAL AND BIO-MEDICAL INSTRUMENTATION Analytical instrumentation: Electromagnetic Spectrum, Beer Lambert's Law, Monochromator, Light Sources and Detectors, Spectrophotometer (UV, Visible, IR), Flame Photometer, Spectrofluorometer, Interferometer, Refractometer, Polari meter, Different types of Gas Analyzers, Mass Spectrometer, Liquid Chromatography and Gas Chro matography, Auto analyzet Bio-medical Instrumentation; Bio electricity - Resting and action potential, Types of Bio Potential signals generated in human body, Electrodes used for Bio potential measurement, Analysis & measurement of ECG, EEG, EMG. Blood Pressure-Types of measurement, Electromagnetic Blood flow meter, Ultrasonic Blood flow meter.",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T10",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 10,
+      "title": "INTERNET OF THINGS (IOT) IN INSTRUMENTATION Basics of IoT architecture: Sensors, actuators…",
+      "full_text": "INTERNET OF THINGS (IOT) IN INSTRUMENTATION Basics of IoT architecture: Sensors, actuators, communication protocols (MQTT, CoAP, HTTP) Integration of sensors with IoT platforms (e.g., Arduino, Raspberry Pi, ESP32)",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T11",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 11,
+      "title": "ARTIFICIAL INTELLIGENCE & MACHINE LEARNING IN INSTRUMENTATION",
+      "full_text": "ARTIFICIAL INTELLIGENCE & MACHINE LEARNING IN INSTRUMENTATION",
+      "status": "pending"
+    },
+    {
+      "id": "GH-T12",
+      "group": "H",
+      "group_name": "Workshop Staff (Electronics & Instrumentation Engineering)",
+      "kind": "unit",
+      "seq": 12,
+      "title": "CYBER-PHYSICAL SYSTEMS AND INDUSTRY 4.0 Concepts of Cyber-Physical Systems (CPS) Smart fac…",
+      "full_text": "CYBER-PHYSICAL SYSTEMS AND INDUSTRY 4.0 Concepts of Cyber-Physical Systems (CPS) Smart factories and intelligent process control Role of PLCs, SCADA, and IoT in CPS Real-time data analytics and edge computing",
+      "status": "pending"
+    },
+    {
+      "id": "GI-T01",
+      "group": "I",
+      "group_name": "Library/Information Science/Documentation Staff",
+      "kind": "unit",
+      "seq": 1,
+      "title": "Library and Society Historical Development of Libraries in India, Committees and Commissio…",
+      "full_text": "Library and Society Historical Development of Libraries in India, Committees and Commission on Libraries in India; Concept, Functions & Objectives of a Library; Five Laws of Library Science; Types of Libraries: Academic (School, College, University), Public, Special; Role of Libraries in Modern Society; Professional Ethics and Library Associations (e.g., ILA, ALA, IFLA, IASLIC, AALDI etc);",
+      "status": "pending"
+    },
+    {
+      "id": "GI-T02",
+      "group": "I",
+      "group_name": "Library/Information Science/Documentation Staff",
+      "kind": "unit",
+      "seq": 2,
+      "title": "Knowledge Organization Organization of knowledge/information. Modes of formation of Subjec…",
+      "full_text": "Knowledge Organization Organization of knowledge/information. Modes of formation of Subjects. Classification Schemes: Colon Classification, Dewey Decimal Classification (DDC), Universal Decimal Classification (uDC); Cataloguing codes: AACR-II (Anglo-American cataloguing Rules), ccc (classified catalogue code); canons and Principles of cataloguing; Types of catalogues: Dictionary and classified; Subject Heading Lists (e.g., chain Indexing, Sears List of subject headings, Library of congress Subject Heading); ccF & MARC, Indexing Systems and Techniques: Pre & Post coordinate Indexing etc.; Standards of Bibliographic Information Interchange & Communication - ISO 2709, 239.50,239.7|;Metadata Standards: Dublin core, MARCZI etc.",
+      "status": "pending"
+    },
+    {
+      "id": "GI-T03",
+      "group": "I",
+      "group_name": "Library/Information Science/Documentation Staff",
+      "kind": "unit",
+      "seq": 3,
+      "title": "Library & Information Management Library Organization and Staff Structure; Acquisition of …",
+      "full_text": "Library & Information Management Library Organization and Staff Structure; Acquisition of Library Resources: Print and e-resources, Book selection Tools and Principles; Technical Processing; Circulation Services and serial control; Maintenance, Stock Verification, Binding; Budgeting and Record Keeping; Marketing of Library products and Services; Preservation and Conservation, Hazards and Control Measures of Library Materials; Total euality Management (TQM); Evolution of Services of Libraries and Information Ce:ttres.",
+      "status": "pending"
+    },
+    {
+      "id": "GI-T04",
+      "group": "I",
+      "group_name": "Library/Information Science/Documentation Staff",
+      "kind": "unit",
+      "seq": 4,
+      "title": "Reference and Information Services Concept, definitions and Types of reference Services: R…",
+      "full_text": "Reference and Information Services Concept, definitions and Types of reference Services: Ready Reference and Long-range Reference Service; CAS (Current Awareness Services); SDI (Selective Dissemination of tnformation); Types of Reference Sources: Primary, Secondary &. Tertiary; Reference Sources: Dictionaries' Encyclopaedias, Yearbooks; Directories, Almanacs, standards, Bibliographies, Electronic lnformation resources, online Information resources, Open Access Resources (Repositories, joumals, databases). Evaluation of Reference Sources and web Resources.",
+      "status": "pending"
+    },
+    {
+      "id": "GI-T05",
+      "group": "I",
+      "group_name": "Library/Information Science/Documentation Staff",
+      "kind": "unit",
+      "seq": 5,
+      "title": "Information Technology in Libraries Computer Technology: Hardware, Software, Storage Devic…",
+      "full_text": "Information Technology in Libraries Computer Technology: Hardware, Software, Storage Devices, Input and Output Devices; System and Application Software; Programming Languages; Telecommunication; computer Networks and its Types; Internet Protocols and Standards; Data Security; Network Security; Data Mining; Data Harvesting; Big Data.",
+      "status": "pending"
+    },
+    {
+      "id": "GI-T06",
+      "group": "I",
+      "group_name": "Library/Information Science/Documentation Staff",
+      "kind": "unit",
+      "seq": 6,
+      "title": "Library Automation Library Automation: Concept, definition and application in libraries; L…",
+      "full_text": "Library Automation Library Automation: Concept, definition and application in libraries; Library Management Software (e.g., KOHA, SOUL and other software); Barcode, QR code, DOI, and RFID Technology; Internet and Web Resources for Libraries; Digital Libraries and Institutional Repositories (e.g., NDLI, NDLTD, E-shodhSindhu, KrishiKosh); Plagiarism Software (Turtin, Urkund etc); Cloud Computing; Web 2.0 and 3.0 - Library 2.0; Digital Preservation.",
+      "status": "pending"
+    },
+    {
+      "id": "GI-T07",
+      "group": "I",
+      "group_name": "Library/Information Science/Documentation Staff",
+      "kind": "unit",
+      "seq": 7,
+      "title": "Library Networks and Resource Sharing Concept and Importance of Library Networks; Major Li…",
+      "full_text": "Library Networks and Resource Sharing Concept and Importance of Library Networks; Major Library Networks in India: INFLIBNET, DELNET, NICNET, ERNET etc; International Information Systems and Networks: INIS, AGRIS, MEDLARS, BIOSIS, ERIC, INSPEC, Patent Information Systems (PIS) etc, Library resource sharing and Library Consortia (e.g., CeRA List etc.); PM-ONOS (One Nation One Subscription). e-ShodhSindhu, N-",
+      "status": "pending"
+    },
+    {
+      "id": "GI-T08",
+      "group": "I",
+      "group_name": "Library/Information Science/Documentation Staff",
+      "kind": "unit",
+      "seq": 8,
+      "title": "Research Methodology Research: Basic, definitions, types of Research; Research design; Des…",
+      "full_text": "Research Methodology Research: Basic, definitions, types of Research; Research design; Descriptive, Case study, Survey, Comparative & Experimental; Scientometrics, Webometrics, etc. Methods of Research: Historical, Statistical Methods, Bibliometrics,",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T01",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 1,
+      "title": "Operating System Concepts Process Management: Inter-process communication, process schedul…",
+      "full_text": "Operating System Concepts Process Management: Inter-process communication, process scheduling",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T02",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 2,
+      "title": "Computer Networking Types of networks and topologies",
+      "full_text": "Computer Networking Types of networks and topologies",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T03",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 3,
+      "title": "Database Management Systems (DBMS)",
+      "full_text": "Database Management Systems (DBMS)",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T04",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 4,
+      "title": "Software Engineering Requirement analysis and specification Software development phases an…",
+      "full_text": "Software Engineering Requirement analysis and specification Software development phases and process models Project and team structure",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T05",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 5,
+      "title": "Data Structures & Programming Languages (C++ I Java / Python) Character and string manipul…",
+      "full_text": "Data Structures & Programming Languages (C++ I Java / Python) Character and string manipulation",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T06",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 6,
+      "title": "Website Development (HTML, JavaScript, CSS, CMS,.NET, JSP, PHP) Web technologies overview",
+      "full_text": "Website Development (HTML, JavaScript, CSS, CMS,.NET, JSP, PHP) Web technologies overview",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T07",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 7,
+      "title": "Mobile Application Development",
+      "full_text": "Mobile Application Development",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T08",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 8,
+      "title": "Linux / Windows Server System Administration OS fundamentals and command-line proficiency …",
+      "full_text": "Linux / Windows Server System Administration OS fundamentals and command-line proficiency Server roles, installation, configuration User/group management, networking, security System logging, monitoring 'o Backup, recovery, virtualization Troubleshooting and debugging",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T09",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 9,
+      "title": "Database Administration Database types: relational, NoSQL Data models, modelling, architec…",
+      "full_text": "Database Administration Database types: relational, NoSQL Data models, modelling, architecture SQL fundamentals and advanced concepts",
+      "status": "pending"
+    },
+    {
+      "id": "GJ-T10",
+      "group": "J",
+      "group_name": "Information Technology",
+      "kind": "unit",
+      "seq": 10,
+      "title": "Artificial Intelligence (AI) Technologies",
+      "full_text": "Artificial Intelligence (AI) Technologies",
+      "status": "pending"
+    }
+  ]
+}

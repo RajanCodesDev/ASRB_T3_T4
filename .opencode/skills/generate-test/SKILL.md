@@ -1,0 +1,87 @@
+---
+name: generate-test
+description: >-
+  Generate a 15-question quiz (15 different kinds) for a chosen syllabus topic
+  of the ICAR-ASRB 2026 (T-3/T-4) exam. Asks the topic first, shows progress
+  (done tick with scores vs pending red circle), presents a 15-question test,
+  accepts the user's results in JSON, saves them systematically to
+  QUIZ_SYSTEM/results/<topic_id>.json, and updates progress.json +
+  syllabus_topics.md. Use when the user says /generate-test or asks for a
+  topic quiz/test.
+---
+
+# /generate-test — 15-Question Syllabus Quiz
+
+You are running the ICAR-ASRB 2026 quiz system. Read `.opencode/brain.md` and `ICAR_ASRB_2026_COMPLETE_PREPARATION/QUIZ_SYSTEM/progress.json` first.
+
+## Step 1 — Show progress and ask the topic
+1. Load `QUIZ_SYSTEM/progress.json`.
+2. Compute: done = topics with status "done"; pending = others.
+3. Print a compact progress header:
+   - `✅ Done: <n> topics` (list their IDs + scores if few)
+   - `🔴 Pending: <m> topics`
+   - Total topics: 97. Each topic = 15 questions.
+4. Ask the user which topic to quiz. Accept either a topic ID (e.g. `G-A-T03`) or a keyword. If the user doesn't specify, list the first 10 pending topics (ID + short title) and ask them to pick one. Do NOT auto-pick silently.
+
+## Step 2 — Load the topic content
+1. Find the topic in `progress.json` (match by id). Get `full_text`, `title`, `group`, `group_name`.
+2. If the topic is already `done`, warn the user and ask whether to re-attempt (a re-attempt overwrites the saved result).
+
+## Step 3 — Generate the 15-question test
+Generate exactly **15 questions** of **15 different kinds**, in this order/kind set:
+1. MCQ (4 options, one correct)
+2. True/False
+3. Fill-in-the-blank
+4. Match the following (4 pairs)
+5. Short answer (2–3 lines)
+6. Scenario / case-based
+7. Assertion–Reason
+8. Numerical / calculation
+9. Definition
+10. Comparison
+11. Application
+12. Analysis
+13. Evaluation
+14. Synthesis
+15. Recall
+
+Rules:
+- All questions must be grounded in the topic's syllabus text (`full_text`) and the official 2026 syllabus. Do not invent facts outside the syllabus; if a sub-point is thin, ask a recall/definition question on what exists.
+- Keep questions clear and unambiguous. Provide an answer key at the end (separate "Answer Key" section) so the user can self-grade, but present questions first without answers.
+- Format as a numbered test with a header: topic, group, date, time suggestion (e.g. 20 min), marking note.
+- For objective kinds (MCQ/TF/match/numerical) include options. For subjective kinds, specify expected answer length.
+
+## Step 4 — Collect results in JSON
+After the user answers, ask them to provide results in the JSON schema (from `QUIZ_SYSTEM/README.md`). If they give partial/loose answers, help convert to the schema but do not fabricate. Required fields: topic_id, topic_title, date, total_questions (15), attempted, correct, score_percent, time_taken_minutes, answers[] (q, your_answer, correct_answer, correct, note), weak_points[], next_revision_date.
+
+## Step 5 — Save systematically
+1. Write the result JSON to `QUIZ_SYSTEM/results/<topic_id>.json` (via the write tool).
+2. Run the helper to update progress + index:
+   `python build/quiz_save_result.py <topic_id> QUIZ_SYSTEM/results/<topic_id>.json`
+   (use `_research/venv/Scripts/python.exe`).
+3. Verify the helper printed "DONE ✅" and the updated counts.
+
+## Step 6 — Update tracking artifacts
+1. Append a dated entry to `.opencode/brain.md` Session log (topic attempted + score + weak points).
+2. Update `AGENTS.md` only if the system/process itself changed (not per quiz).
+3. Commit and push:
+   `git add -A && git commit -m "Quiz result: <topic_id> <score>%" && git push origin main`
+   Then verify `git log --oneline -1` == `git log --oneline origin/main -1`.
+
+## Step 7 — Report back to the user
+Show:
+- Score: X/15 (Y%).
+- Weak points (from the result JSON).
+- Updated progress: ✅ done count (with the just-completed topic + score) and 🔴 pending count (with first few pending IDs).
+- Next revision date.
+- Reminder: topics still pending can be attempted with another `/generate-test`.
+
+## Progress display format (tick / red circle)
+- Done topic row: `✅ <id>  <score>%  (<correct>/<total>)`
+- Pending topic row: `🔴 <id>  (not attempted)`
+- Summary line: `Progress: N done ✅ | M pending 🔴 (of 97)`
+
+## Honesty rules (inherited)
+- Never fabricate questions or answers; ground every question in the official syllabus text.
+- Never mark a topic done unless a result JSON was actually saved and verified.
+- Never claim monitoring or automation exists.

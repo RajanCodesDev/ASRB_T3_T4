@@ -44,7 +44,17 @@ Do not leave uncommitted changes at the end of a response. Do not claim work is 
 ## 6. If asked to add automatic monitoring
 Create a real recurring check first (automation tool), then claim it is active. Until then, state clearly that no monitoring exists and point to `Update_History.xlsx` ("Monitoring Status").
 
-## 7. Answering style
+## 6b. Quiz system (15-question syllabus quizzes)
+A quiz system lives in `ICAR_ASRB_2026_COMPLETE_PREPARATION/QUIZ_SYSTEM/`:
+- `syllabus_topics.md` — 97 topics (preliminary blocks + numbered units, Groups A–J), each gets 15 questions of 15 different kinds. Status: ✅ done (with score) / 🔴 pending.
+- `progress.json` — machine-readable progress (topic id, group, title, status, score, date, result_file, weak_points).
+- `results/` — one JSON result file per attempted topic (`<topic_id>.json`), schema in `QUIZ_SYSTEM/README.md`.
+- `/generate-test` skill (`.opencode/skills/generate-test/SKILL.md`) drives it: asks the topic, shows ✅/🔴 progress, generates the 15-question test, accepts results in JSON, saves via `build/quiz_save_result.py`, updates progress + index, commits and pushes.
+- Helper: `build/quiz_save_result.py <topic_id> <result_json_path>` updates `progress.json` and `syllabus_topics.md` (replaces 🔴 with ✅ + score).
+- Each topic = 15 questions; a topic is marked ✅ only after a result JSON is saved and verified. Pending topics stay 🔴.
+- When running a quiz, follow the skill steps; ground every question in the official syllabus text; never fabricate.
+
+## 7. Answering style:
 - Be clear and concise; use clear file paths.
 - Do not reproduce `<background-result>` XML or internal tool noise in user-facing output.
 - Distinguish confirmed facts from tentative/unannounced/historical.
