@@ -10,6 +10,12 @@ Last updated: 20 December 2026 (research cut-off) — pushed commit `3932183`.
 - Objective: complete, verified, offline preparation repository for the **ICAR-ASRB Centralized Combined Examination 2026** covering BOTH Technical Assistant (T-3, ICAR Institutes) and Senior Technical Assistant (T-4, KVKs of ICAR).
 - Research cut-off / as-on date: **20 December 2026**. All "as on" statements use this date.
 
+## 1b. User's chosen path (recorded 2026-12-22)
+- Functional group chosen: **J — Information Technology** (valid for both T-3 and T-4).
+- Posts applied: **Senior Technical Assistant (T-4) and Technical Assistant (T-3)** (both posts; single group J, combined application fee).
+- Current focus: **Paper 1 (Preliminary)** preparation. Paper 2 (Mains, group J) will be taken up later.
+- Quiz system: 4 Paper-1 subject topics added (P1-GK, P1-ENG, P1-QA, P1-AGRI) plus 97 functional-group/Mains topics. Progress: GA-P01 done (83.33%); 100 pending total (101 topics now).
+
 ## 2. Where we are (status)
 - Repository build COMPLETE and validated: 216 files, 90 PDFs, 9 Excel workbooks, 0 validation problems.
 - ZIP created: `ICAR_ASRB_2026_COMPLETE_PREPARATION.zip` (33.67 MB), integrity check passed.
@@ -101,5 +107,6 @@ Last updated: 20 December 2026 (research cut-off) — pushed commit `3932183`.
 - 2026-12-21: User invoked /generate-test and chose topic GA-P01. Presented the existing 15-question JSON test (QUIZ_SYSTEM/tests/GA-P01.json). Awaiting user's answers/results in JSON to save and mark ✅.
 - 2026-12-21: User reported "difficulty Invalid option: expected one of easy|medium|hard". Fixed top-level test `difficulty` from "mixed" to "medium" in GA-P01.json and gen_sample_quiz_json.py; updated skill to require a valid difficulty. Committed and pushed.
 - 2026-12-22: User submitted ExamForge result export for GA-P01: 13/15 (83.33%), 2 wrong (q1 ecosystem tools, q15 climate conventions). Saved result JSON to QUIZ_SYSTEM/results/GA-P01.json, ran quiz_save_result.py -> GA-P01 marked ✅, progress 1 done / 96 pending. Fixed helper's Unicode print crash (ASCII-safe output). Committed and pushed.
+- 2026-12-22: User stated they are preparing for Paper 1 (Preliminary) now; functional group J (Information Technology); applied for both T-4 and T-3. Added 4 Paper-1 subject topics (P1-GK, P1-ENG, P1-QA, P1-AGRI) to progress.json and syllabus_topics.md (101 topics total). Updated brain (1b) and AGENTS.md (6b). Paper 2 (Mains) topics remain pending for later. Committed and pushed.
 - 2026-12-22: User invoked /generate-test again and chose GA-P02. Presented the 15-question JSON test (QUIZ_SYSTEM/tests/GA-P02.json). Awaiting user's results in JSON.
 - 2026-12-21: User provided a standard JSON test schema and asked for 15 questions in that format + brain update to always use it. Generated `QUIZ_SYSTEM/tests/GA-P01.json` (15 mixed-kind questions on topic GA-P01). Updated skill (Step 3), QUIZ_SYSTEM/README.md, AGENTS.md (6b) to mandate JSON output and save to tests/. Committed and pushed.

@@ -46,7 +46,8 @@ Create a real recurring check first (automation tool), then claim it is active. 
 
 ## 6b. Quiz system (15-question syllabus quizzes)
 A quiz system lives in `ICAR_ASRB_2026_COMPLETE_PREPARATION/QUIZ_SYSTEM/`:
-- `syllabus_topics.md` — 97 topics (preliminary blocks + numbered units, Groups A–J), each gets 15 questions of 15 different kinds. Status: ✅ done (with score) / 🔴 pending.
+- `syllabus_topics.md` — 101 topics: 4 Paper-1 (Preliminary) subject topics (P1-GK, P1-ENG, P1-QA, P1-AGRI) + 97 functional-group/Mains topics (Groups A–J), each gets 15 questions of 15 different kinds. Status: ✅ done (with score) / 🔴 pending.
+- User's path: functional group J (Information Technology), applied for both T-3 and T-4; currently preparing Paper 1 (Preliminary). Paper 2 (Mains) later.
 - `progress.json` — machine-readable progress (topic id, group, title, status, score, date, result_file, weak_points).
 - `results/` — one JSON result file per attempted topic (`<topic_id>.json`), schema in `QUIZ_SYSTEM/README.md`.
 - `/generate-test` skill (`.opencode/skills/generate-test/SKILL.md`) drives it: asks the topic, shows ✅/🔴 progress, generates the 15-question test, accepts results in JSON, saves via `build/quiz_save_result.py`, updates progress + index, commits and pushes.

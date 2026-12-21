@@ -23,10 +23,50 @@
       "done": "✅ (tick)",
       "pending": "🔴 (red circle)"
     },
-    "total_topics": 97,
+    "total_topics": 101,
     "created": "2026-12-21"
   },
   "topics": [
+    {
+      "id": "P1-AGRI",
+      "group": "P1",
+      "group_name": "Preliminary (Paper 1) - Common to T-3 and T-4",
+      "kind": "preliminary-subject",
+      "seq": 4,
+      "title": "General Agriculture - basics of agriculture and allied fields at general awareness level.",
+      "full_text": "General Agriculture: basics of agronomy, crops and cropping systems, soil science and soil fertility, plant breeding and genetics basics, plant pathology and entomology basics, horticulture, animal husbandry, fisheries, forestry and agroforestry, agricultural economics and extension, agricultural engineering and farm machinery, post-harvest technology, environment and ecology, current agricultural schemes and institutions (ICAR, KVK, etc.).",
+      "status": "pending"
+    },
+    {
+      "id": "P1-QA",
+      "group": "P1",
+      "group_name": "Preliminary (Paper 1) - Common to T-3 and T-4",
+      "kind": "preliminary-subject",
+      "seq": 3,
+      "title": "Quantitative Aptitude - arithmetic, algebra, geometry, trigonometry, statistics and data interpretation.",
+      "full_text": "Quantitative Aptitude: number system, simplification, HCF and LCM; percentage, ratio and proportion, averages, mixtures and allegations; profit and loss, discount, simple and compound interest; time and work, time, speed and distance, trains, boats and streams, pipes and cisterns; mensuration (2D and 3D), geometry, trigonometry; algebra; statistics, probability and data interpretation (tables, graphs, charts).",
+      "status": "pending"
+    },
+    {
+      "id": "P1-ENG",
+      "group": "P1",
+      "group_name": "Preliminary (Paper 1) - Common to T-3 and T-4",
+      "kind": "preliminary-subject",
+      "seq": 2,
+      "title": "General English - grammar, vocabulary, comprehension and usage at the level expected of a graduate.",
+      "full_text": "General English: grammar (tenses, articles, prepositions, voice, narration, subject-verb agreement, error spotting, sentence improvement); vocabulary (synonyms, antonyms, one-word substitution, idioms and phrases, spelling); comprehension passages; sentence completion and rearrangement; common usage and collocations.",
+      "status": "pending"
+    },
+    {
+      "id": "P1-GK",
+      "group": "P1",
+      "group_name": "Preliminary (Paper 1) - Common to T-3 and T-4",
+      "kind": "preliminary-subject",
+      "seq": 1,
+      "title": "General Knowledge - current events (national and international), history, geography, polity, economy, scientific discoveries and inventions, arts, culture, sports, governance, etc.",
+      "full_text": "General Knowledge: current events of national and international importance; history of India and Indian national movement; Indian and world geography - physical, social, economic; Indian polity and governance - constitution, political system, panchayati raj, public policy, rights issues; economic and social development - sustainable development, poverty, inclusion, demographics, social sector initiatives; general issues on environmental ecology, biodiversity and climate change; general science and scientific developments and inventions; arts, culture, literature, sports and awards; important organisations, institutions and their mandates.",
+      "status": "pending"
+    },
     {
       "id": "GA-P01",
       "group": "A",

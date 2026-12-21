@@ -2,6 +2,15 @@
 
 > Each topic gets **15 quiz questions** of different kinds (see `kinds` in `progress.json`). Status: ✅ done (with score) / 🔴 pending. Update via the `/generate-test` skill.
 
+## Paper 1 (Preliminary) — Common to T-3 and T-4 (4 subjects)
+
+| # | Topic ID | Kind | Status | Title (syllabus scope) |
+|---|---|---|---|---|
+| 1 | `P1-GK` | preliminary-subject | 🔴 | General Knowledge - current events (national and international), history, geography, polity, economy, scientific discoveries and inventions, arts, culture, sports, governance, etc. |
+| 2 | `P1-ENG` | preliminary-subject | 🔴 | General English - grammar, vocabulary, comprehension and usage at the level expected of a graduate. |
+| 3 | `P1-QA` | preliminary-subject | 🔴 | Quantitative Aptitude - arithmetic, algebra, geometry, trigonometry, statistics and data interpretation. |
+| 4 | `P1-AGRI` | preliminary-subject | 🔴 | General Agriculture - basics of agriculture and allied fields at general awareness level. |
+
 ## Group A — Field/Farm Technician & Laboratory Technician (Agriculture)
 
 | # | Topic ID | Kind | Status | Title (opening text of the syllabus block) |
