@@ -1,0 +1,122 @@
+{
+  "topic_id": "GA-P01",
+  "topic_title": "Ecology and its relevance to man, natural resources, sustainable management and conservation",
+  "date": "2026-12-21",
+  "total_questions": 15,
+  "attempted": 15,
+  "correct": 13,
+  "score_percent": 83.33,
+  "time_taken_minutes": 5.7,
+  "answers": [
+    {
+      "q": 1,
+      "your_answer": "a",
+      "correct_answer": "b",
+      "correct": false,
+      "note": "confused Remote Sensing with an implement"
+    },
+    {
+      "q": 2,
+      "your_answer": "a",
+      "correct_answer": "a",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 3,
+      "your_answer": "b",
+      "correct_answer": "b",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 4,
+      "your_answer": "a",
+      "correct_answer": "a",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 5,
+      "your_answer": "b",
+      "correct_answer": "b",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 6,
+      "your_answer": "b",
+      "correct_answer": "b",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 7,
+      "your_answer": "b",
+      "correct_answer": "b",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 8,
+      "your_answer": "c",
+      "correct_answer": "c",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 9,
+      "your_answer": "b",
+      "correct_answer": "b",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 10,
+      "your_answer": "a",
+      "correct_answer": "a",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 11,
+      "your_answer": "b",
+      "correct_answer": "b",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 12,
+      "your_answer": "b",
+      "correct_answer": "b",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 13,
+      "your_answer": "a",
+      "correct_answer": "a",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 14,
+      "your_answer": "b",
+      "correct_answer": "b",
+      "correct": true,
+      "note": ""
+    },
+    {
+      "q": 15,
+      "your_answer": "c",
+      "correct_answer": "a",
+      "correct": false,
+      "note": "confused climate conventions with NATO/ASEAN"
+    }
+  ],
+  "weak_points": [
+    "Ecosystem analysis tools: confused Remote Sensing with farm implements like Harrow (q1).",
+    "Climate change conventions: confused with unrelated bodies (NATO/ASEAN) instead of UNFCCC/Paris Agreement/Kyoto Protocol (q15)."
+  ],
+  "next_revision_date": "2026-12-29"
+}

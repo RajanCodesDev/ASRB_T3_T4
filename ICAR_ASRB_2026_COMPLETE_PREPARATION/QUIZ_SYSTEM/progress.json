@@ -35,7 +35,16 @@
       "seq": 1,
       "title": "Ecology and its relevance to man, natural resources, their sustainable management and cons…",
       "full_text": "Ecology and its relevance to man, natural resources, their sustainable management and conservation. Physical and social environment as factors of crop distribution and production. Agro ecology; cropping pattern as indicators of environments. Environmental pollution and associated hazards to crops, animals and humans. Climate change-International conventions and global initiatives. Greenhouse effect and global warming. Advance tools for ecosystem analysis-Remote Sensing (RS) and Geographic Information Systems (GIS), Drones in Agriculture.",
-      "status": "pending"
+      "status": "done",
+      "score_percent": 83.33,
+      "correct": 13,
+      "total": 15,
+      "date": "2026-12-21",
+      "result_file": "results/GA-P01.json",
+      "weak_points": [
+        "Ecosystem analysis tools: confused Remote Sensing with farm implements like Harrow (q1).",
+        "Climate change conventions: confused with unrelated bodies (NATO/ASEAN) instead of UNFCCC/Paris Agreement/Kyoto Protocol (q15)."
+      ]
     },
     {
       "id": "GA-P02",

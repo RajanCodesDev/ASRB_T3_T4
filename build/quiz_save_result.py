@@ -22,15 +22,12 @@ def main():
         res = json.load(sys.stdin)
 
     os.makedirs(RESULTS, exist_ok=True)
-    # validate
     assert res.get('topic_id') == tid, 'topic_id mismatch: %s vs %s' % (res.get('topic_id'), tid)
     assert res.get('total_questions') == 15, 'total_questions must be 15'
 
-    # save result file
     rpath = os.path.join(RESULTS, tid + '.json')
     io.open(rpath, 'w', encoding='utf-8').write(json.dumps(res, indent=2, ensure_ascii=False))
 
-    # update progress.json
     with io.open(PROG, encoding='utf-8') as f:
         prog = json.load(f)
     found = False
@@ -49,28 +46,24 @@ def main():
         print('ERROR: topic %s not found in progress.json' % tid); sys.exit(1)
     io.open(PROG, 'w', encoding='utf-8').write(json.dumps(prog, indent=2, ensure_ascii=False))
 
-    # update syllabus_topics.md row: replace 🔴 with ✅ and append score
     with io.open(TOPICS_MD, encoding='utf-8') as f:
         md = f.read()
     score = res.get('score_percent')
     correct = res.get('correct')
     total = res.get('total_questions')
-    # find the row containing this topic id and replace the status cell
     lines = md.split('\n')
     out = []
     for line in lines:
         if ('`%s`' % tid) in line and '|' in line:
-            # replace standalone 🔴 with ✅ score
-            line = line.replace(' | 🔴 | ', ' | ✅ %.0f%% (%d/%d) | ' % (score, correct, total))
+            line = line.replace(' | \U0001f534 | ', ' | \u2705 %.0f%% (%d/%d) | ' % (score, correct, total))
         out.append(line)
     io.open(TOPICS_MD, 'w', encoding='utf-8').write('\n'.join(out))
 
-    # summary
     done = [t for t in prog['topics'] if t['status'] == 'done']
     pending = [t for t in prog['topics'] if t['status'] != 'done']
     print('Saved result: %s' % rpath)
-    print('Topic %s -> DONE ✅  score %.1f%% (%d/%d)' % (tid, score, correct, total))
-    print('Progress: %d done ✅  |  %d pending 🔴  (of %d total)' % (len(done), len(pending), len(prog['topics'])))
+    print('Topic %s -> DONE [OK]  score %.1f%% (%d/%d)' % (tid, score, correct, total))
+    print('Progress: %d done [OK]  |  %d pending [LEFT]  (of %d total)' % (len(done), len(pending), len(prog['topics'])))
     if pending:
         print('Next pending topics (first 5):', ', '.join(t['id'] for t in pending[:5]))
 

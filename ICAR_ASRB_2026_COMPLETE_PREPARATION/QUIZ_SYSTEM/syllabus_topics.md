@@ -6,7 +6,7 @@
 
 | # | Topic ID | Kind | Status | Title (opening text of the syllabus block) |
 |---|---|---|---|---|
-| 1 | `GA-P01` | preliminary | 🔴 | Ecology and its relevance to man, natural resources, their sustainable management and cons… |
+| 1 | `GA-P01` | preliminary | ✅ 83% (13/15) | Ecology and its relevance to man, natural resources, their sustainable management and cons… |
 | 2 | `GA-P02` | preliminary | 🔴 | Cropping patterns in different agro-climatic zones of the country. Impact of high-yielding… |
 | 3 | `GA-P03` | preliminary | 🔴 | Agroforestry involving sustainable land use by integrating trees with crops/livestock, inc… |
 | 4 | `GA-P04` | preliminary | 🔴 | Forest products. Agroforestry and value addition. Conservation of forest flora and fauna. … |
