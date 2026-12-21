@@ -45,6 +45,16 @@ Generate exactly **15 questions** of **15 different kinds**, in this order/kind 
 14. Synthesis
 15. Recall
 
+**Difficulty distribution (MANDATORY, ratio 7:4:3):**
+- **7 Hard, 4 Medium, 3 Easy** per 15-question test.
+- Hard = two-step reasoning or discrimination between close concepts, with at least one plausible distractor; not solvable by eliminating three obviously wrong options.
+- Medium = single-step application of a concept/formula, or recall of a less common fact.
+- Easy = direct recall of a standard fact/definition.
+- For a larger pool of N questions, keep ratio 7:4:3 (Hard=round(7N/15), Medium=round(4N/15), Easy=remainder).
+- The test-level `difficulty` field must be one of "easy"/"medium"/"hard" (use "medium" for a mixed paper) — never "mixed".
+
+**Trap-heavy style (MANDATORY):** every test must include trap questions from `07_PYQ_ANALYSIS/Traps_And_Hard_Questions_Analysis_2016.md` section 3: at least 1 NOT/EXCEPT item, near-similar options, unit/conversion traps, superlative traps (largest/oldest/first/longest), assertion-reason with "both true but R is NOT the correct explanation", a scenario where the obvious first answer is wrong, a numerical with an extra step/swapped quantity, a matching with one swapped pair, and a recall of a specific term whose distractors are the adjacent term. For hard questions, `explanation` must state why the correct option is right AND why the plausible distractor is wrong.
+
 **Output format is fixed JSON** (the user's required test schema). Build a JSON object with these top-level fields:
 `schemaVersion` ("1.0"), `id` (e.g. `asrb-<topic_id lower>-<slug>`), `version` (1), `title`, `description`, `category` ("ICAR-ASRB 2026"), `subject`, `difficulty` (one of "easy"/"medium"/"hard" — use "medium" for mixed-difficulty tests), `durationSeconds` (900), `passingMarks` (10), `totalMarks` (15), `negativeMarking` ({"enabled": true, "marks": 0.25}), `shuffleQuestions` (false), `shuffleOptions` (false), `scoring` ({"mode":"all_or_nothing","wrongOptionPenalty":0.25}), `language` ("en"), `tags` (array), `sections` (array with one section containing `questions`).
 

@@ -54,6 +54,7 @@ A quiz system lives in `ICAR_ASRB_2026_COMPLETE_PREPARATION/QUIZ_SYSTEM/`:
 - Helper: `build/quiz_save_result.py <topic_id> <result_json_path>` updates `progress.json` and `syllabus_topics.md` (replaces 🔴 with ✅ + score).
 - Each topic = 15 questions; a topic is marked ✅ only after a result JSON is saved and verified. Pending topics stay 🔴.
 - **Test output format is fixed JSON** (standard test schema: schemaVersion, id, version, title, description, category, subject, difficulty, durationSeconds, passingMarks, totalMarks, negativeMarking, shuffleQuestions, shuffleOptions, scoring, language, tags, sections[].questions[] with id/prompt/explanation/marks/difficulty/tags/type/options/correctOptionId). Save generated tests to `QUIZ_SYSTEM/tests/<topic_id>.json` and print them. Never output markdown tests.
+- **Difficulty ratio (MANDATORY): 7 Hard, 4 Medium, 3 Easy per 15 questions** (ratio 7:4:3; scale for larger pools). Trap-heavy style per `07_PYQ_ANALYSIS/Traps_And_Hard_Questions_Analysis_2016.md` (NOT/EXCEPT, near-similar options, unit traps, superlatives, AR with non-explanation, scenario traps, numerical extra step, matching swapped pair, adjacent-term recall). Hard questions need a plausible distractor and two-step reasoning.
 - When running a quiz, follow the skill steps; ground every question in the official syllabus text; never fabricate.
 
 ## 7. Answering style:
