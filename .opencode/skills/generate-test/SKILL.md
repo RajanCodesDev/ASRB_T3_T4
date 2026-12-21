@@ -46,7 +46,7 @@ Generate exactly **15 questions** of **15 different kinds**, in this order/kind 
 15. Recall
 
 **Output format is fixed JSON** (the user's required test schema). Build a JSON object with these top-level fields:
-`schemaVersion` ("1.0"), `id` (e.g. `asrb-<topic_id lower>-<slug>`), `version` (1), `title`, `description`, `category` ("ICAR-ASRB 2026"), `subject`, `difficulty` ("mixed"), `durationSeconds` (900), `passingMarks` (10), `totalMarks` (15), `negativeMarking` ({"enabled": true, "marks": 0.25}), `shuffleQuestions` (false), `shuffleOptions` (false), `scoring` ({"mode":"all_or_nothing","wrongOptionPenalty":0.25}), `language` ("en"), `tags` (array), `sections` (array with one section containing `questions`).
+`schemaVersion` ("1.0"), `id` (e.g. `asrb-<topic_id lower>-<slug>`), `version` (1), `title`, `description`, `category` ("ICAR-ASRB 2026"), `subject`, `difficulty` (one of "easy"/"medium"/"hard" — use "medium" for mixed-difficulty tests), `durationSeconds` (900), `passingMarks` (10), `totalMarks` (15), `negativeMarking` ({"enabled": true, "marks": 0.25}), `shuffleQuestions` (false), `shuffleOptions` (false), `scoring` ({"mode":"all_or_nothing","wrongOptionPenalty":0.25}), `language` ("en"), `tags` (array), `sections` (array with one section containing `questions`).
 
 Each question object: `id` (q1..q15), `prompt`, `explanation`, `marks` (1), `difficulty`, `tags` (array), `type` ("single_choice"), `options` (array of {id, text}), `correctOptionId`.
 

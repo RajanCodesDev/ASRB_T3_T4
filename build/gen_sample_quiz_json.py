@@ -34,7 +34,7 @@ test = {
  "description":"15-question quiz on syllabus topic GA-P01 (Group A preliminary block 1): Ecology and its relevance to man, natural resources, sustainable management and conservation.",
  "category":"ICAR-ASRB 2026",
  "subject":"General Agriculture (Preliminary) / Ecology",
- "difficulty":"mixed",
+ "difficulty":"medium",
  "durationSeconds":900,
  "passingMarks":10,
  "totalMarks":15,
