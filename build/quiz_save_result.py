@@ -23,7 +23,8 @@ def main():
 
     os.makedirs(RESULTS, exist_ok=True)
     assert res.get('topic_id') == tid, 'topic_id mismatch: %s vs %s' % (res.get('topic_id'), tid)
-    assert res.get('total_questions') == 15, 'total_questions must be 15'
+    tq = res.get('total_questions')
+    assert isinstance(tq, int) and tq > 0, 'total_questions must be a positive integer'
 
     rpath = os.path.join(RESULTS, tid + '.json')
     io.open(rpath, 'w', encoding='utf-8').write(json.dumps(res, indent=2, ensure_ascii=False))

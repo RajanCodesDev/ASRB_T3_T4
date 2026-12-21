@@ -1,0 +1,811 @@
+{
+  "schemaVersion": "1.0",
+  "id": "asrb-p1-agri-general",
+  "version": 1,
+  "title": "Quiz: P1-AGRI - General Agriculture (ICAR-ASRB 2026 Prelims)",
+  "description": "25-question quiz on Paper-1 General Agriculture section. Difficulty: 12 Hard / 7 Medium / 6 Easy (ratio 7:4:3 scaled). Trap-heavy.",
+  "category": "ICAR-ASRB 2026",
+  "subject": "General Agriculture (Preliminary)",
+  "difficulty": "medium",
+  "durationSeconds": 1500,
+  "passingMarks": 17,
+  "totalMarks": 25,
+  "negativeMarking": {
+    "enabled": true,
+    "marks": 0.25
+  },
+  "shuffleQuestions": false,
+  "shuffleOptions": false,
+  "scoring": {
+    "mode": "all_or_nothing",
+    "wrongOptionPenalty": 0.25
+  },
+  "language": "en",
+  "tags": [
+    "icar-asrb-2026",
+    "paper-1",
+    "general-agriculture",
+    "preliminary"
+  ],
+  "sections": [
+    {
+      "id": "general-agriculture",
+      "title": "General Agriculture",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Which of the following is the largest gland in the human body?",
+          "explanation": "The liver is the largest gland and largest internal organ. Distractor pancreas is also a gland but smaller.",
+          "marks": 1,
+          "difficulty": "easy",
+          "tags": [
+            "recall",
+            "biology"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pancreas"
+            },
+            {
+              "id": "b",
+              "text": "Liver"
+            },
+            {
+              "id": "c",
+              "text": "Thyroid"
+            },
+            {
+              "id": "d",
+              "text": "Pituitary"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q2",
+          "prompt": "True or False: Sugarcane is a kharif crop in most parts of India.",
+          "explanation": "Sugarcane is a long-duration annual crop grown in tropical/subtropical India; it is not strictly a kharif crop. The statement is False.",
+          "marks": 1,
+          "difficulty": "easy",
+          "tags": [
+            "crops",
+            "classification"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "True"
+            },
+            {
+              "id": "b",
+              "text": "False"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q3",
+          "prompt": "Fill in the blank: The unit of measurement of land area commonly used in India is ______.",
+          "explanation": "Hectare is the common unit; acre is also used but hectare is the SI-derived standard in Indian agriculture.",
+          "marks": 1,
+          "difficulty": "easy",
+          "tags": [
+            "units"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Acre"
+            },
+            {
+              "id": "b",
+              "text": "Hectare"
+            },
+            {
+              "id": "c",
+              "text": "Bigha"
+            },
+            {
+              "id": "d",
+              "text": "Cent"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q4",
+          "prompt": "Which institution is the apex body for agricultural research in India?",
+          "explanation": "ICAR (Indian Council of Agricultural Research) is the apex body; IARI is a research institute under ICAR.",
+          "marks": 1,
+          "difficulty": "easy",
+          "tags": [
+            "institutions"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "IARI"
+            },
+            {
+              "id": "b",
+              "text": "ICAR"
+            },
+            {
+              "id": "c",
+              "text": "ASRB"
+            },
+            {
+              "id": "d",
+              "text": "NABARD"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q5",
+          "prompt": "Which of the following is a rabi pulse crop?",
+          "explanation": "Chickpea (gram) is a rabi pulse; pigeonpea is kharif.",
+          "marks": 1,
+          "difficulty": "easy",
+          "tags": [
+            "crops",
+            "pulses"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Pigeonpea (tur)"
+            },
+            {
+              "id": "b",
+              "text": "Chickpea (gram)"
+            },
+            {
+              "id": "c",
+              "text": "Green gram"
+            },
+            {
+              "id": "d",
+              "text": "Black gram"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q6",
+          "prompt": "Recall: The Green Revolution in India is primarily associated with which crops?",
+          "explanation": "High-yielding varieties of wheat and rice drove the Green Revolution. Distractor cotton/jute were not the focus.",
+          "marks": 1,
+          "difficulty": "easy",
+          "tags": [
+            "history",
+            "green-revolution"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cotton and jute"
+            },
+            {
+              "id": "b",
+              "text": "Wheat and rice"
+            },
+            {
+              "id": "c",
+              "text": "Tea and coffee"
+            },
+            {
+              "id": "d",
+              "text": "Groundnut and mustard"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q7",
+          "prompt": "Which of the following is NOT a micronutrient for plants?",
+          "explanation": "Zinc, iron, boron, manganese, copper, molybdenum, chlorine are micronutrients; calcium is a secondary macronutrient, not a micronutrient.",
+          "marks": 1,
+          "difficulty": "medium",
+          "tags": [
+            "nutrients",
+            "not-except"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Zinc"
+            },
+            {
+              "id": "b",
+              "text": "Iron"
+            },
+            {
+              "id": "c",
+              "text": "Calcium"
+            },
+            {
+              "id": "d",
+              "text": "Boron"
+            }
+          ],
+          "correctOptionId": "c"
+        },
+        {
+          "id": "q8",
+          "prompt": "Assertion (A): Black soils are ideal for cotton. Reason (R): They have high moisture-holding capacity and are rich in calcium carbonate, magnesia and potash. Which is correct?",
+          "explanation": "Both A and R are true and R correctly explains A (high moisture + Ca/Mg/K make black soils ideal for cotton).",
+          "marks": 1,
+          "difficulty": "medium",
+          "tags": [
+            "soils",
+            "assertion-reason"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Both A and R true, R explains A"
+            },
+            {
+              "id": "b",
+              "text": "Both true but R does not explain A"
+            },
+            {
+              "id": "c",
+              "text": "A true, R false"
+            },
+            {
+              "id": "d",
+              "text": "A false, R true"
+            }
+          ],
+          "correctOptionId": "a"
+        },
+        {
+          "id": "q9",
+          "prompt": "Match the following: (1) Khaira disease (2) Chlorosis of older leaves (3) DAP (4) MOP. Correct pairing? (i) zinc deficiency (ii) nitrogen deficiency (iii) 46% P2O5 (iv) potassium source",
+          "explanation": "Khaira = zinc deficiency; chlorosis of older leaves = nitrogen deficiency (mobile nutrient); DAP = 46% P2O5; MOP = potassium source.",
+          "marks": 1,
+          "difficulty": "medium",
+          "tags": [
+            "matching",
+            "nutrients"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "1-i, 2-ii, 3-iii, 4-iv"
+            },
+            {
+              "id": "b",
+              "text": "1-ii, 2-i, 3-iv, 4-iii"
+            },
+            {
+              "id": "c",
+              "text": "1-iii, 2-iv, 3-i, 4-ii"
+            },
+            {
+              "id": "d",
+              "text": "1-iv, 2-iii, 3-ii, 4-i"
+            }
+          ],
+          "correctOptionId": "a"
+        },
+        {
+          "id": "q10",
+          "prompt": "Numerical: A farmer applies 50 kg N/ha through urea (46% N). How much urea is needed per hectare?",
+          "explanation": "Urea needed = 50/0.46 = 108.7 kg/ha. Trap: using 46 as 0.46 without dividing; 50*0.46=23 is wrong.",
+          "marks": 1,
+          "difficulty": "medium",
+          "tags": [
+            "numerical",
+            "fertilizer"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "23 kg/ha"
+            },
+            {
+              "id": "b",
+              "text": "50 kg/ha"
+            },
+            {
+              "id": "c",
+              "text": "108.7 kg/ha"
+            },
+            {
+              "id": "d",
+              "text": "230 kg/ha"
+            }
+          ],
+          "correctOptionId": "c"
+        },
+        {
+          "id": "q11",
+          "prompt": "Which of the following is a C4 plant?",
+          "explanation": "Maize, sugarcane and sorghum are C4; wheat, rice and soybean are C3. Trap: sugarcane is also C4 but not in options as correct single; maize is the C4 here.",
+          "marks": 1,
+          "difficulty": "medium",
+          "tags": [
+            "photosynthesis",
+            "c4"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Wheat"
+            },
+            {
+              "id": "b",
+              "text": "Rice"
+            },
+            {
+              "id": "c",
+              "text": "Maize"
+            },
+            {
+              "id": "d",
+              "text": "Soybean"
+            }
+          ],
+          "correctOptionId": "c"
+        },
+        {
+          "id": "q12",
+          "prompt": "Application: A soil test shows pH 8.5. Which amendment is most appropriate?",
+          "explanation": "pH 8.5 is moderately alkaline; gypsum is used for sodic/alkaline soils to replace sodium with calcium. Lime would worsen alkalinity (trap).",
+          "marks": 1,
+          "difficulty": "medium",
+          "tags": [
+            "soil",
+            "amendment"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lime (calcium carbonate)"
+            },
+            {
+              "id": "b",
+              "text": "Gypsum (calcium sulphate)"
+            },
+            {
+              "id": "c",
+              "text": "Urea"
+            },
+            {
+              "id": "d",
+              "text": "No amendment needed"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q13",
+          "prompt": "Comparison: Which best distinguishes kharif from rabi crops?",
+          "explanation": "Kharif crops are sown with the south-west monsoon (June-July) and harvested in autumn; rabi crops are sown in winter and harvested in spring. Trap: some crops (maize) can be both, but the defining distinction is sowing season.",
+          "marks": 1,
+          "difficulty": "medium",
+          "tags": [
+            "crops",
+            "seasons"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kharif = winter sown; Rabi = monsoon sown"
+            },
+            {
+              "id": "b",
+              "text": "Kharif = monsoon sown (June-July); Rabi = winter sown (Oct-Dec)"
+            },
+            {
+              "id": "c",
+              "text": "Kharif = only cereals; Rabi = only pulses"
+            },
+            {
+              "id": "d",
+              "text": "No difference"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q14",
+          "prompt": "Which of the following is NOT a Fundamental Right under the Indian Constitution?",
+          "explanation": "Right to property was removed from Fundamental Rights by the 44th Amendment (1978) and made a constitutional (legal) right under Article 300A. Trap: 'Right to equality' and 'Right to freedom' ARE Fundamental Rights; 'Right to vote' is a statutory right. (Note: in the 2016 paper Q10 was similarly ambiguous and the key accepted two options.)",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "polity",
+            "not-except",
+            "trap"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Right to equality"
+            },
+            {
+              "id": "b",
+              "text": "Right to property"
+            },
+            {
+              "id": "c",
+              "text": "Right to freedom"
+            },
+            {
+              "id": "d",
+              "text": "Right to vote"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q15",
+          "prompt": "Assertion (A): Chlorosis appears first on older leaves in nitrogen deficiency. Reason (R): Nitrogen is a mobile nutrient translocated from older to younger leaves. Which is correct?",
+          "explanation": "Both A and R are true and R correctly explains A (nitrogen is mobile, so deficiency shows on older leaves first). Trap: in immobile nutrients (Ca, Fe) deficiency shows on young leaves first.",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "nutrients",
+            "assertion-reason"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Both A and R true, R explains A"
+            },
+            {
+              "id": "b",
+              "text": "Both true but R does not explain A"
+            },
+            {
+              "id": "c",
+              "text": "A true, R false"
+            },
+            {
+              "id": "d",
+              "text": "A false, R true"
+            }
+          ],
+          "correctOptionId": "a"
+        },
+        {
+          "id": "q16",
+          "prompt": "Scenario: A farmer in an alkaline soil (pH 8.5) applies lime to raise pH further. What is the most likely consequence?",
+          "explanation": "Lime raises pH; applying it to already alkaline soil worsens alkalinity, reducing availability of Fe, Zn, Mn. Trap: lime is for acidic soils, not alkaline ones.",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "soil",
+            "scenario",
+            "trap"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Improved micronutrient availability"
+            },
+            {
+              "id": "b",
+              "text": "Worsened alkalinity and micronutrient lock-up"
+            },
+            {
+              "id": "c",
+              "text": "No change"
+            },
+            {
+              "id": "d",
+              "text": "Increased nitrogen fixation"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q17",
+          "prompt": "Numerical: A pump irrigates 2 ha in 4 hours at 5 L/s. If the area doubles to 4 ha with the same pump, time required is:",
+          "explanation": "Same pump, double area => double time = 8 hours. Trap: assuming flow rate doubles or using inverse proportion incorrectly.",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "numerical",
+            "irrigation",
+            "trap"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "2 hours"
+            },
+            {
+              "id": "b",
+              "text": "4 hours"
+            },
+            {
+              "id": "c",
+              "text": "8 hours"
+            },
+            {
+              "id": "d",
+              "text": "16 hours"
+            }
+          ],
+          "correctOptionId": "c"
+        },
+        {
+          "id": "q18",
+          "prompt": "Match the following (one pair is swapped): (1) Rhizobium (2) Azotobacter (3) Azolla (4) Mycorrhiza. Pairing: (i) free-living N-fixer in soil (ii) symbiotic N-fixer in legume nodules (iii) fern-cyanobacteria symbiosis (iv) phosphorus uptake enhancer. Which option is fully correct?",
+          "explanation": "Rhizobium = symbiotic in legume nodules (ii); Azotobacter = free-living soil N-fixer (i); Azolla = fern-cyanobacteria (iii); Mycorrhiza = P uptake (iv). Trap: option b swaps Rhizobium and Azotobacter.",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "matching",
+            "biofertilizer",
+            "trap"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "1-ii, 2-i, 3-iii, 4-iv"
+            },
+            {
+              "id": "b",
+              "text": "1-i, 2-ii, 3-iii, 4-iv"
+            },
+            {
+              "id": "c",
+              "text": "1-iii, 2-iv, 3-i, 4-ii"
+            },
+            {
+              "id": "d",
+              "text": "1-iv, 2-iii, 3-ii, 4-i"
+            }
+          ],
+          "correctOptionId": "a"
+        },
+        {
+          "id": "q19",
+          "prompt": "Which of the following is the largest State of India by area?",
+          "explanation": "Rajasthan (~3.42 lakh sq km) is largest by area; Uttar Pradesh is largest by population (trap).",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "geography",
+            "superlative",
+            "trap"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Madhya Pradesh"
+            },
+            {
+              "id": "b",
+              "text": "Rajasthan"
+            },
+            {
+              "id": "c",
+              "text": "Maharashtra"
+            },
+            {
+              "id": "d",
+              "text": "Uttar Pradesh"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q20",
+          "prompt": "Evaluation: A farmer has limited water and wants maximum return. Which strategy is best?",
+          "explanation": "Drip irrigation delivers water to the root zone and typically saves 40-70% water, improving water-use efficiency. Trap: flood irrigation wastes water; sprinkler is intermediate.",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "irrigation",
+            "evaluation"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Flood irrigation (cheap but wasteful)"
+            },
+            {
+              "id": "b",
+              "text": "Drip irrigation (root-zone delivery, 40-70% water saving)"
+            },
+            {
+              "id": "c",
+              "text": "No irrigation"
+            },
+            {
+              "id": "d",
+              "text": "Over-irrigation"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q21",
+          "prompt": "Synthesis: Design a sustainable cropping system for a water-limited zone using short-duration varieties.",
+          "explanation": "Use short-duration drought-tolerant varieties in a multiple-cropping sequence with water-efficient practices (e.g., millets/pulses) and drip irrigation. Trap: repeating water-intensive rice is unsustainable.",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "synthesis",
+            "water"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Grow water-intensive rice repeatedly"
+            },
+            {
+              "id": "b",
+              "text": "Use short-duration drought-tolerant varieties in a multiple-cropping sequence with water-efficient practices"
+            },
+            {
+              "id": "c",
+              "text": "Leave land fallow always"
+            },
+            {
+              "id": "d",
+              "text": "Use only chemical fertilisers"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q22",
+          "prompt": "Recall: Which pathogen causes red rot of sugarcane?",
+          "explanation": "Red rot of sugarcane is caused by Colletotrichum falcatum. Trap: Puccinia graminis tritici causes wheat stem rust (adjacent distractor).",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "pathology",
+            "recall",
+            "trap"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Puccinia graminis tritici"
+            },
+            {
+              "id": "b",
+              "text": "Colletotrichum falcatum"
+            },
+            {
+              "id": "c",
+              "text": "Xanthomonas oryzae"
+            },
+            {
+              "id": "d",
+              "text": "Magnaporthe oryzae"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q23",
+          "prompt": "Analysis: Why does chlorosis of older leaves first indicate nitrogen deficiency?",
+          "explanation": "Nitrogen is mobile and translocated from older to younger leaves, so deficiency appears on older leaves first. Trap: immobile nutrients (Ca, Fe) show on young leaves first.",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "analysis",
+            "nutrients"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Because nitrogen is immobile"
+            },
+            {
+              "id": "b",
+              "text": "Because nitrogen is mobile and translocates to young leaves"
+            },
+            {
+              "id": "c",
+              "text": "Because older leaves get more light"
+            },
+            {
+              "id": "d",
+              "text": "Because roots absorb nitrogen last"
+            }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "q24",
+          "prompt": "NOT/EXCEPT: Which of the following is NOT a micronutrient for plants?",
+          "explanation": "Zinc, iron, boron, manganese, copper, molybdenum, chlorine are micronutrients; calcium is a secondary macronutrient. Trap: calcium is often confused as a micronutrient.",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "nutrients",
+            "not-except",
+            "trap"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Zinc"
+            },
+            {
+              "id": "b",
+              "text": "Iron"
+            },
+            {
+              "id": "c",
+              "text": "Calcium"
+            },
+            {
+              "id": "d",
+              "text": "Boron"
+            }
+          ],
+          "correctOptionId": "c"
+        },
+        {
+          "id": "q25",
+          "prompt": "Which of the following is the leading State in tea production?",
+          "explanation": "Assam is the largest tea-producing State, followed by West Bengal. Trap: Kerala is known for spices/coffee, not tea leadership.",
+          "marks": 1,
+          "difficulty": "hard",
+          "tags": [
+            "geography",
+            "superlative",
+            "trap"
+          ],
+          "type": "single_choice",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kerala"
+            },
+            {
+              "id": "b",
+              "text": "Assam"
+            },
+            {
+              "id": "c",
+              "text": "Karnataka"
+            },
+            {
+              "id": "d",
+              "text": "Tamil Nadu"
+            }
+          ],
+          "correctOptionId": "b"
+        }
+      ]
+    }
+  ]
+}
