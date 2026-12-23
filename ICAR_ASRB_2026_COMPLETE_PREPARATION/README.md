@@ -48,22 +48,22 @@
 
 | Folder | Files | What is inside |
 |---|---:|---|
-| `01_OFFICIAL_NOTIFICATIONS/` | 9 | Official notification (two copies), the 17.12.2026 and 18.12.2026 notices, README notes on corrigendum and separate notifications |
+| `01_OFFICIAL_NOTIFICATIONS/` | 10 | Official notification (two copies), the 17.12.2026 and 18.12.2026 notices, README notes on corrigendum and separate notifications |
 | `02_EXAM_DATES_AND_TIMINGS/` | 8 | Schedule status of every date/timing item; exam-day instructions from the notification; admit-card and T-3/T-4 schedule status notes |
-| `03_OFFICIAL_SYLLABUS/` | 12 | Official English/Hindi syllabus PDFs; T-3 and T-4 complete syllabus compilations; common Preliminary and functional-group compilations; cleaned and structured copies |
+| `03_OFFICIAL_SYLLABUS/` | 13 | Official English/Hindi syllabus PDFs; T-3 and T-4 complete syllabus compilations; common Preliminary and functional-group compilations; cleaned and structured copies |
 | `04_EXAM_PATTERN_AND_MARKING/` | 7 | Detailed T-3 and T-4 pattern and marking documents and the T-3 vs T-4 comparison |
 | `05_PREVIOUS_YEAR_QUESTION_PAPERS/` | 12 | Historical 2016 T-3 booklet scan (unofficial host, A-equivalent), AgriDots third-party reconstruction (classification D, NOT official), 2016 ASRB notice; README notes for empty T-3/T-4 subfolders |
 | `06_OFFICIAL_ANSWER_KEYS/` | 5 | Historical 2016 T-3 Part-I answer key scan (Q1-85, unofficial host, B-equivalent); no T-4 key exists |
-| `07_PYQ_ANALYSIS/` | 14 | Analysis of the 2016 official-scan paper only: question map CSV, subject and topic frequency, repeated concepts, Top-100 priority topics, difficulty observations |
+| `07_PYQ_ANALYSIS/` | 16 | Analysis of the 2016 official-scan paper only: question map CSV, subject and topic frequency, repeated concepts, Top-100 priority topics, difficulty observations |
 | `08_STUDY_MATERIAL/` | 51 | Original AI-assisted notes: General Knowledge, General English, Quantitative Aptitude, General Agriculture, T-3 technical (A-J), T-4 technical (A, B, C, D, J), revision notes |
 | `09_PRACTICE_QUESTIONS/` | 52 | Original AI-generated practice: 200 Prelims MCQs, explanations, 2 full-length Prelims mocks, 105 T-3 Mains sectional questions (A-J), 55 T-4 Mains sectional questions (A, B, C, D, J) |
 | `10_30_DAY_STUDY_PLAN/` | 15 | Master 30-day plan, printable daily timetable, daily checklist, T-3 and T-4 technical tracks, revision/error-analysis plan, exam-day strategy |
 | `11_TRACKERS_AND_DASHBOARD/` | 6 | 10-sheet main performance tracker + Study_Tracker, Mock_Test_Tracker, Syllabus_Completion, PYQ_Tracker (live formulas, blank for your data) |
-| `12_SOURCE_REGISTER/` | 9 | Verified_Sources, Download_Register, Missing_Documents, Update_History workbooks and Evidence snapshots |
+| `12_SOURCE_REGISTER/` | 12 | Verified_Sources, Download_Register, Missing_Documents, Update_History workbooks and Evidence snapshots |
 | `13_FINAL_REPORT/` | 14 | Complete Exam Guide, T-3 Exam Guide, T-4 Exam Guide, Exam Comparison, Preparation Roadmap, Research Gaps, Validation Report |
 | Root | 3 | `README.md`, `Repository_Inventory.csv`, `Validation_Report.txt` (inside 13) |
 
-**Totals:** 216 files, 34.24 MB. Every file is listed with its SHA-256 in `Repository_Inventory.csv`.
+**Totals:** 231 files, 36.09 MB. Every file is listed with its SHA-256 in `Repository_Inventory.csv`.
 
 ## 5. What is original, what is official, what is historical
 

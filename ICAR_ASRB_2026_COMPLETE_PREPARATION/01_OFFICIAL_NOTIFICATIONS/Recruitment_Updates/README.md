@@ -10,3 +10,6 @@
 | 20.12.2026 | Repository research cut-off | Last checked | No exam-date, admit-card, city-intimation, shift, answer-key or result notice for T-3/T-4 on asrb.gov.in. |
 
 Earlier official documents are retained in their original form; nothing has been overwritten.
+
+| 23.12.2026 | Addendum notice: ASRB_2026_Addendum_Educational_Qualification_Application_Extension_2026-12-23.pdf (SRC-14) | DOWNLOADED - UNVERIFIED (scanned, body not yet read) | NEW notice on the ASRB home page: amendment of educational qualification and extension of the online application last date for the T-3/T-4 Centralized Combined Examination-2026. Single scanned page, no text layer; high-res PNG in 12_SOURCE_REGISTER/Evidence/. Body must be read visually before updating eligibility/application-date facts. Does NOT appear to be a syllabus update. |
+

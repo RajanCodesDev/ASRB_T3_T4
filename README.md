@@ -32,7 +32,7 @@ See `ICAR_ASRB_2026_COMPLETE_PREPARATION/README.md` for the full folder map. Sum
 
 ## Key facts (as on 20 December 2026)
 
-- Notification: F. No. 2(2)/2025-Exam dated 11.11.2026 (single combined notification; no separate T-3/T-4 notification; no corrigendum).
+- Notification: F. No. 2(2)/2025-Exam dated 11.11.2026 (single combined notification; no separate T-3/T-4 notification; no corrigendum as on 20.12.2026, but a **new Addendum Notice dated 23.12.2026** appeared on the ASRB home page — amendment of educational qualification + extension of online application last date. Downloaded as SRC-14, scanned, body not yet read; treat as unverified. See `Missing_Documents.xlsx` MIS-20).
 - Application window: 18.11.2026 to 31.12.2026, 11:59 PM (extended by notice dated 17.12.2026).
 - Syllabus: ICAR OM dated 28.09.2026, common to T-3 and T-4.
 - Vacancies (tentative): T-3 1,254 (all 10 groups A–J); T-4 139 (only A, B, C, D, J). Pay Level 5 (T-3) / Level 6 (T-4).

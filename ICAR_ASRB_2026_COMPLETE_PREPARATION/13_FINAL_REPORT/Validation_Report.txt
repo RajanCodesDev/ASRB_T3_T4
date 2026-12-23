@@ -2,26 +2,26 @@ VALIDATION REPORT - ICAR_ASRB_2026_COMPLETE_PREPARATION
 Generated: 20 December 2026 (research cut-off)
 
 SUMMARY
-  Total files: 216
-  Total size: 34.24 MB
-  PDF files: 90 (all opened with PyMuPDF: PASS)
+  Total files: 231
+  Total size: 36.09 MB
+  PDF files: 93 (all opened with PyMuPDF: PASS)
   XLSX workbooks: 9 (all opened with openpyxl: PASS)
   Zero-byte / non-PDF-masquerade issues: 0
-  Problems: 0 | Warnings: 3
+  Problems: 0 | Warnings: 4
 
 FILES PER TOP-LEVEL FOLDER
-  01_OFFICIAL_NOTIFICATIONS              9
+  01_OFFICIAL_NOTIFICATIONS              10
   02_EXAM_DATES_AND_TIMINGS              8
-  03_OFFICIAL_SYLLABUS                   12
+  03_OFFICIAL_SYLLABUS                   13
   04_EXAM_PATTERN_AND_MARKING            7
   05_PREVIOUS_YEAR_QUESTION_PAPERS       12
   06_OFFICIAL_ANSWER_KEYS                5
-  07_PYQ_ANALYSIS                        14
+  07_PYQ_ANALYSIS                        16
   08_STUDY_MATERIAL                      51
   09_PRACTICE_QUESTIONS                  52
   10_30_DAY_STUDY_PLAN                   15
   11_TRACKERS_AND_DASHBOARD              6
-  12_SOURCE_REGISTER                     9
+  12_SOURCE_REGISTER                     12
   13_FINAL_REPORT                        14
   (root files)                           0
 
@@ -37,22 +37,24 @@ XLSX WORKBOOKS AND SHEETS
   11_TRACKERS_AND_DASHBOARD/Syllabus_Completion.xlsx
      sheets (3): T-3 Syllabus[101 rows]; T-4 Syllabus[54 rows]; Group Summary[17 rows]
   12_SOURCE_REGISTER/Download_Register.xlsx
-     sheets (3): Download Attempts[19 rows]; Downloaded Files[19 rows]; Generated Deliverables[220 rows]
+     sheets (3): Download Attempts[20 rows]; Downloaded Files[24 rows]; Generated Deliverables[235 rows]
   12_SOURCE_REGISTER/Missing_Documents.xlsx
-     sheets (2): Missing Documents[23 rows]; What IS available[15 rows]
+     sheets (2): Missing Documents[24 rows]; What IS available[16 rows]
   12_SOURCE_REGISTER/Update_History.xlsx
      sheets (2): Update History[17 rows]; Monitoring Status[10 rows]
   12_SOURCE_REGISTER/Verified_Sources.xlsx
-     sheets (4): Verified Sources[17 rows]; Status Labels[13 rows]; Ambiguities[10 rows]; Verification Method[12 rows]
+     sheets (4): Verified Sources[18 rows]; Status Labels[13 rows]; Ambiguities[10 rows]; Verification Method[12 rows]
 
 PDF FILES (path | pages | bytes)
   OK  01_OFFICIAL_NOTIFICATIONS/Combined_Notification/ASRB_2026_Notification_2026-11-11.pdf                      34 pages    1373672 bytes
   OK  01_OFFICIAL_NOTIFICATIONS/Combined_Notification/ASRB_2026_Notification_2026-11-11_HomePageCopy_with_Cover.pdf  35 pages    1994839 bytes
+  OK  01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Addendum_Educational_Qualification_Application_Extension_2026-12-23.pdf   1 pages     189779 bytes
   OK  01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Notice_Application_Extension_2026-12-17.pdf         1 pages      94664 bytes
   OK  01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Notice_Fisheries_Eligibility_2026-12-18.pdf         1 pages     826930 bytes
   OK  02_EXAM_DATES_AND_TIMINGS/ASRB_2026_Schedule_Status_T3_T4_2026-12-20.pdf                                    2 pages       8486 bytes
   OK  02_EXAM_DATES_AND_TIMINGS/Exam_Day_Instructions/ASRB_2026_Exam_Day_Instructions_From_Notification.pdf       2 pages       7998 bytes
   OK  03_OFFICIAL_SYLLABUS/Common_Preliminary/Common_Preliminary_Syllabus.pdf                                     2 pages       6465 bytes
+  OK  03_OFFICIAL_SYLLABUS/Common_Preliminary/Prelims_Subjects_Pattern_And_Syllabus.pdf                           5 pages      17855 bytes
   OK  03_OFFICIAL_SYLLABUS/English_Syllabus/T3T4_Syllabus_Official_English_2026.pdf                              35 pages    6069033 bytes
   OK  03_OFFICIAL_SYLLABUS/Functional_Groups/Functional_Group_Syllabus.pdf                                       22 pages      71876 bytes
   OK  03_OFFICIAL_SYLLABUS/Hindi_Syllabus/T3T4_Syllabus_Official_Hindi_2026.pdf                                  47 pages    1696846 bytes
@@ -73,6 +75,7 @@ PDF FILES (path | pages | bytes)
   OK  07_PYQ_ANALYSIS/Repeated_Questions/Repeated_Concepts_2016.pdf                                               2 pages       7707 bytes
   OK  07_PYQ_ANALYSIS/Topic_Frequency/Subject_Wise_Distribution_2016.pdf                                          3 pages      11331 bytes
   OK  07_PYQ_ANALYSIS/Topic_Frequency/Topic_Wise_Frequency_2016.pdf                                               7 pages      23106 bytes
+  OK  07_PYQ_ANALYSIS/Traps_And_Hard_Questions_Analysis_2016.pdf                                                  2 pages       9221 bytes
   OK  08_STUDY_MATERIAL/General_Agriculture/General_Agriculture_Notes.pdf                                         7 pages      31236 bytes
   OK  08_STUDY_MATERIAL/General_English/General_English_Notes.pdf                                                 3 pages      13856 bytes
   OK  08_STUDY_MATERIAL/General_Knowledge/General_Knowledge_Notes.pdf                                             4 pages      17863 bytes
@@ -141,6 +144,7 @@ PROBLEMS
   None.
 
 WARNINGS / NOTES
+  [NOTE] Low text on first pages (may be a scan): 01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Addendum_Educational_Qualification_Application_Extension_2026-12-23.pdf
   [NOTE] Low text on first pages (may be a scan): 01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Notice_Application_Extension_2026-12-17.pdf
   [NOTE] Low text on first pages (may be a scan): 05_PREVIOUS_YEAR_QUESTION_PAPERS/Related_ICAR_Examinations/ASRB_2016_Notice_T3_Common_Written_Exam_2016-06-02.pdf
   [NOTE] Low text on first pages (may be a scan): 06_OFFICIAL_ANSWER_KEYS/T3/ASRB_Official_Answer_Key_2016_T3_PartI_Scan_UnofficialHost.pdf

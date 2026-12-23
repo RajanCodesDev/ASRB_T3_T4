@@ -10,6 +10,7 @@ The syllabus is **common to T-3 and T-4**. It was notified by ICAR OM F. No. TS-
 | `T3/T3_Complete_Syllabus.pdf` | Generated compilation | Cover + scheme + common Preliminary syllabus + all ten T-3 group syllabi (A-J), extracted from the official PDF |
 | `T4/T4_Complete_Syllabus.pdf` | Generated compilation | Cover + scheme + common Preliminary syllabus + the five T-4 group syllabi (A, B, C, D, J) |
 | `Common_Preliminary/Common_Preliminary_Syllabus.pdf` | Generated compilation | The common Paper-I (Preliminary) scheme and syllabus |
+| `Common_Preliminary/Prelims_Subjects_Pattern_And_Syllabus.pdf` | Generated study guide (AI-assisted layout) | Exam pattern, time, questions and preparation-ready subject breakdown for Prelims Paper-I (all 4 sections) |
 | `Functional_Groups/Functional_Group_Syllabus.pdf` | Generated compilation | Paper-II syllabus for the functional groups A-J |
 | `English_Syllabus/T3T4_Syllabus_Cleaned_Searchable_2026.md` | Generated, derived | Cleaned, searchable text of the syllabus; `Functional_Groups/Functional_Group_Syllabus_Cleaned_Searchable.md` is a copy |
 | `English_Syllabus/T3T4_Syllabus_Structured_2026.json` | Generated, derived | Structured syllabus (groups, preliminary paragraphs, units) used to build the syllabus tracker rows |

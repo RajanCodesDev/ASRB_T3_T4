@@ -60,6 +60,8 @@ wb = new_wb()
 rows = []
 for s in SOURCES:
     rows.append((s['id'], s['name'], s['exam'], s['doctype'], s['publisher'], s['url'], s['pubdate'], s['dl'], s['verification'], s['local'], s['status'], s['cls'], s['notes']))
+
+rows.append(('SRC-14', 'Addendum Notice dated 23.12.2026 - amendment of educational qualification and extension of the last date of online application for the Centralized Combined Examination-2026 (T-3 & T-4)', 'T-3 & T-4 (Combined)', 'Notice / Addendum', 'Agricultural Scientists Recruitment Board (ASRB)', 'https://asrb.gov.in/UserDocs/__/__94cc1171-fe8d-4ad1-8ff6-993f8a058ee4_ASRB%20Addendum%20Notice%2023%2012%202026_.pdf', '2026-12-23', '2026-12-23', 'Unverified (scanned PDF, no text layer; downloaded 23.12.2026; body not yet read - visual read required)', '01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Addendum_Educational_Qualification_Application_Extension_2026-12-23.pdf', 'Downloaded', 'Official - pending verification', 'NEW notice found on the ASRB home page on 23 Dec 2026 (title from the notice-board link, in Hindi). It amends the educational qualification and extends the online-application last date. The PDF is a single scanned page with no text layer; a high-resolution PNG is saved in 12_SOURCE_REGISTER/Evidence/ for manual reading. Its effect on eligibility, application last date and syllabus must be verified against the PDF text before updating other documents. Preserve the earlier 17.12.2026 and 18.12.2026 notices (not overwritten).'))
 cols = ['Document ID', 'Document name (exact title)', 'Examination', 'Document type', 'Publisher / original source', 'Official URL (original)', 'Publication date', 'Download date', 'Verification', 'Local filename (relative to repository root)', 'Status', 'Reliability classification', 'Notes']
 widths = [9, 50, 14, 18, 26, 50, 14, 11, 34, 52, 12, 24, 60]
 ws = sheet(wb, 'Verified Sources', 'VERIFIED SOURCES REGISTER - ICAR-ASRB Centralized Combined Examination 2026 (T-3 & T-4)',
@@ -150,6 +152,7 @@ attempts = [
  ('DL-13', 'asrb_home.html / asrb_links.txt', 'https://asrb.gov.in/', 'GET (official ASRB host)', '2026-12-20', 'Saved - Evidence snapshot', '12_SOURCE_REGISTER/Evidence/ASRB_Home_Snapshot_2026-12-20.html + ASRB_Links_Extract_2026-12-20.txt', 'Used to confirm no newer T-3/T-4 notice (date, admit card, city, key, result).'),
  ('DL-14', 'icar_tsd.html', 'https://www.icar.org.in/en/administration-0/technical-services-division', 'GET (official ICAR host)', '2026-12-20', 'Saved - Evidence snapshot', '12_SOURCE_REGISTER/Evidence/ICAR_Technical_Services_Division_2026-12-20.html', 'Confirms ICAR TSD notified the 28.09.2026 scheme and syllabus.'),
  ('DL-15 (link only)', '-', SOURCES[12]['url'], 'Link checked in search results; not downloaded', '2026-12-20', 'Link only - SRC-13', '-', 'NAARM historical page; not a question paper; no document saved.'),
+ ('DL-16', 'asrb_addendum_23dec2026.pdf', 'https://asrb.gov.in/UserDocs/__/__94cc1171-fe8d-4ad1-8ff6-993f8a058ee4_ASRB%20Addendum%20Notice%2023%2012%202026_.pdf', 'GET (requests, official ASRB host)', '2026-12-23', 'Saved - SRC-14 (scanned; text not extractable locally)', '01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Addendum_Educational_Qualification_Application_Extension_2026-12-23.pdf', 'NEW notice found on the ASRB home page on 23.12.2026. Single scanned page, no text layer; high-res PNG saved in Evidence/. Title (from notice-board link): amendment of educational qualification and extension of the online application last date for the T-3/T-4 Centralized Combined Examination-2026. Body must be read visually before updating eligibility/application-date facts.'),
 ]
 wb = new_wb()
 def dl_rows():
@@ -177,6 +180,13 @@ for s in SOURCES:
         ext = os.path.splitext(lp)[1].lower()
         pages = pdf_pages(lp) if ext == '.pdf' else None
         drows.append((s['id'], s['local'].split('/')[-1], s['doctype'], s['local'], os.path.getsize(lp), pages if pages is not None else 'n/a', 'PDF opens (PyMuPDF)' if ext == '.pdf' else 'Text/HTML file present', sha256(lp), s['dl'], s['verification'], s['cls']))
+lp14 = os.path.join(REPO, '01_OFFICIAL_NOTIFICATIONS', 'Recruitment_Updates', 'ASRB_2026_Addendum_Educational_Qualification_Application_Extension_2026-12-23.pdf')
+if os.path.exists(lp14):
+    drows.append(('SRC-14', 'ASRB_2026_Addendum_Educational_Qualification_Application_Extension_2026-12-23.pdf', 'Notice / Addendum (scanned)', '01_OFFICIAL_NOTIFICATIONS/Recruitment_Updates/ASRB_2026_Addendum_Educational_Qualification_Application_Extension_2026-12-23.pdf', os.path.getsize(lp14), (pdf_pages(lp14) if pdf_pages(lp14) else 'scan (1 page, no text layer)'), 'Scanned PDF; visual read required (no text layer)', sha256(lp14), '2026-12-23', 'Unverified - scanned, body not yet read', 'Official - pending verification'))
+png14 = os.path.join(EV, 'ASRB_Addendum_Notice_2026-12-23_p1.png')
+if os.path.exists(png14):
+    drows.append(('EV-ADD', 'ASRB_Addendum_Notice_2026-12-23_p1.png', 'Scanned notice image (evidence)', '12_SOURCE_REGISTER/Evidence/ASRB_Addendum_Notice_2026-12-23_p1.png', os.path.getsize(png14), 'n/a', 'Evidence image (manual read)', sha256(png14), '2026-12-23', 'Evidence', 'Evidence'))
+
 for root, dirs, files in os.walk(EV):
     for f in sorted(files):
         if f == 'README.md':
@@ -255,6 +265,7 @@ miss = [
  ('MIS-17', 'Official-domain copy of the 02.06.2016 ASRB notice', 'T-3 (historical)', 'Historical notice', 'ICAR-CRIDA copy only', 'The scanned notice is hosted by ICAR-CRIDA (icar-crida.res.in) with an expired TLS certificate; downloaded with curl -k. Not found on asrb.gov.in.', 'ASRB website', 'Acceptable as a historical reference; classification recorded.', '20-12-2026', 'Low'),
  ('MIS-18', 'Automated recurring monitoring of ASRB updates', 'T-3 & T-4', 'Monitoring', 'NOT CREATED', 'The Chrome browse extension was installed at the user\'s request but the browser remained paired-offline, and no monitoring automation exists. No update notifications are being sent.', 'OpenCode automation tool (if the user asks)', 'Manual check of asrb.gov.in (notice board) is required; ask for a scheduled check to be created explicitly.', '20-12-2026', 'Medium'),
  ('MIS-19', 'Official 2026 vacancy details for any post created after the notification', 'T-3 & T-4', 'Vacancy', 'Not applicable', 'Vacancies are as per Annexure-VII of the 11.11.2026 notification (T-3 1,254; T-4 139). No post-notification change was found.', 'ASRB website', 'Check for corrigenda that revise vacancies.', '20-12-2026', 'Low'),
+ ('MIS-20', 'Addendum Notice dated 23.12.2026 - amendment of educational qualification and extension of online application last date', 'T-3 & T-4', 'Notice / Addendum', 'Downloaded - body NOT YET READ (scanned, no text layer)', 'A new notice appeared on the ASRB home page on 23.12.2026 (link title in Hindi: amendment of educational qualification and extension of the last date of online application for the T-3/T-4 Centralized Combined Examination-2026). It may change eligibility and the application last date. The PDF is a single scanned page; its text has not been extracted. A high-res PNG is saved in 12_SOURCE_REGISTER/Evidence/.', 'asrb.gov.in notice board (link above)', 'Read the PNG/PDF manually, extract the new eligibility rules and any new application last date, update Verified_Sources/Download_Register/Missing_Documents, the guides and the schedule status. Do not assume the 31.12.2026 date still applies until verified.', '23-12-2026', 'High'),
 ]
 sheet(wb, 'Missing Documents', 'MISSING / UNAVAILABLE DOCUMENTS AND INFORMATION (as on 20 December 2026)',
       'Everything that could not be obtained or is not yet published is listed here instead of being guessed or fabricated. Update the "Status" and "Date last checked" columns at each review.',
@@ -273,6 +284,7 @@ sheet(wb, 'What IS available', 'KEY INFORMATION THAT IS CONFIRMED (not missing)'
  ('Syllabus', 'OM dated 28.09.2026; common to T-3 and T-4; English PDF 35 pages + Hindi PDF 47 pages', 'OFFICIALLY CONFIRMED', 'SRC-05/SRC-06'),
  ('Scheme', 'Prelims: 100 Q, 60 min, +1/-0.25, qualifying (UR 30%, EWS/OBC 25%, SC/ST/PwBD 20%). Mains: 100 Q x 3 marks = 300, 120 min, -1 per wrong, merit based on Mains only.', 'OFFICIALLY CONFIRMED', 'SRC-01/SRC-05'),
  ('Fisheries eligibility', 'B.Sc. Aquaculture, B.Sc. Zoology, B.Sc. Industrial Fisheries and B.Sc. Zoology (Model 2 Aquaculture) provisionally permitted (Kerala HC order dated 16.12.2026)', 'OFFICIALLY CONFIRMED (provisional, subject to court outcome)', 'SRC-04'),
+ ('Addendum notice 23.12.2026', 'NEW notice on the ASRB home page (23.12.2026): amendment of educational qualification and extension of the online application last date for the T-3/T-4 Centralized Combined Examination-2026. Body is a scanned image and has not yet been read. Downloaded and saved (SRC-14); verification pending.', 'DOWNLOADED - UNVERIFIED (scanned, body unread)', 'SRC-14'),
  ('Historical 2016 paper', 'ASRB T-3 common written examination 17.07.2016, 10:00-12:00, single paper; official key Part-I dated 02.08.2016', 'HISTORICAL REFERENCE', 'SRC-09/SRC-10/SRC-11'),
 ])
 wb.save(os.path.join(T12, 'Missing_Documents.xlsx'))
