@@ -45,7 +45,8 @@ STY['note'] = ParagraphStyle('note', fontName=FONT, fontSize=8.8, leading=12, te
 STY['callout'] = ParagraphStyle('callout', fontName=FONT, fontSize=9.2, leading=12.6, textColor=colors.HexColor('#0E2A47'), backColor=LIGHT, borderColor=colors.HexColor('#9FB6CF'), borderWidth=0.6, borderPadding=6, spaceBefore=4, spaceAfter=8)
 STY['quote'] = ParagraphStyle('quote', parent=STY['p'], textColor=GREY, leftIndent=10, borderPadding=0)
 
-def footer_factory(title):
+def footer_factory(title, top_note=None):
+    note = top_note or 'ICAR-ASRB Centralized Combined Examination 2026 (T-3 & T-4) | Research status as on 20 December 2026'
     def on_page(canv, doc):
         canv.saveState()
         w, h = A4
@@ -56,18 +57,18 @@ def footer_factory(title):
         canv.drawString(16 * mm, 9 * mm, short)
         canv.drawRightString(w - 16 * mm, 9 * mm, 'Page %d' % doc.page)
         canv.setFont(FONT, 7.2)
-        canv.drawString(16 * mm, h - 10 * mm, 'ICAR-ASRB Centralized Combined Examination 2026 (T-3 & T-4) | Research status as on 20 December 2026')
+        canv.drawString(16 * mm, h - 10 * mm, note)
         canv.setStrokeColor(BORDER); canv.line(16 * mm, h - 11.5 * mm, w - 16 * mm, h - 11.5 * mm)
         canv.restoreState()
     return on_page
 
-def build_pdf(path, title, blocks, subtitle=None, cover=True):
+def build_pdf(path, title, blocks, subtitle=None, cover=True, top_note=None):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     doc = BaseDocTemplate(path, pagesize=A4, leftMargin=16 * mm, rightMargin=16 * mm, topMargin=17 * mm, bottomMargin=17 * mm,
                           title=title, author='ICAR-ASRB 2026 Preparation Repository (offline research compilation)',
                           subject='Centralized Combined Examination 2026 - Technical Assistant (T-3) and Senior Technical Assistant (T-4)')
     frame = Frame(doc.leftMargin, doc.bottomMargin, doc.width, doc.height, id='normal')
-    doc.addPageTemplates([PageTemplate(id='main', frames=[frame], onPage=footer_factory(title))])
+    doc.addPageTemplates([PageTemplate(id='main', frames=[frame], onPage=footer_factory(title, top_note))])
     story = []
     if cover:
         story.append(Paragraph(inline(title), STY['title']))

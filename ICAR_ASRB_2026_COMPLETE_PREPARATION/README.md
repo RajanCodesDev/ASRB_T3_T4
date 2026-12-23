@@ -61,9 +61,10 @@
 | `11_TRACKERS_AND_DASHBOARD/` | 6 | 10-sheet main performance tracker + Study_Tracker, Mock_Test_Tracker, Syllabus_Completion, PYQ_Tracker (live formulas, blank for your data) |
 | `12_SOURCE_REGISTER/` | 12 | Verified_Sources, Download_Register, Missing_Documents, Update_History workbooks and Evidence snapshots |
 | `13_FINAL_REPORT/` | 14 | Complete Exam Guide, T-3 Exam Guide, T-4 Exam Guide, Exam Comparison, Preparation Roadmap, Research Gaps, Validation Report |
+| `14_PRELIMS_REVISION_DIGEST/` | 3 | Dated Prelims revision PDFs built from shared quiz results: error review + around-the-topic focus zones (Agriculture, GK, English, QA) + self-test + syllabus-linked GK/Agriculture reading with official source IDs; source JSON per date in source/; same-date updates appended at the end of that date PDF |
 | Root | 3 | `README.md`, `Repository_Inventory.csv`, `Validation_Report.txt` (inside 13) |
 
-**Totals:** 233 files, 36.16 MB. Every file is listed with its SHA-256 in `Repository_Inventory.csv`.
+**Totals:** 236 files, 36.30 MB. Every file is listed with its SHA-256 in `Repository_Inventory.csv`.
 
 ## 5. What is original, what is official, what is historical
 

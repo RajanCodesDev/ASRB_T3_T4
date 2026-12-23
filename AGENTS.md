@@ -58,6 +58,16 @@ A quiz system lives in `ICAR_ASRB_2026_COMPLETE_PREPARATION/QUIZ_SYSTEM/`:
 - **Difficulty ratio (MANDATORY): 7 Hard, 4 Medium, 3 Easy per 15 questions** (ratio 7:4:3; scale for larger pools). Trap-heavy style per `07_PYQ_ANALYSIS/Traps_And_Hard_Questions_Analysis_2016.md` (NOT/EXCEPT, near-similar options, unit traps, superlatives, AR with non-explanation, scenario traps, numerical extra step, matching swapped pair, adjacent-term recall). Hard questions need a plausible distractor and two-step reasoning.
 - When running a quiz, follow the skill steps; ground every question in the official syllabus text; never fabricate.
 
+## 6c. Prelims Revision Digest (dated revision PDFs from shared quiz results)
+Lives in `ICAR_ASRB_2026_COMPLETE_PREPARATION/14_PRELIMS_REVISION_DIGEST/` (name is "Prelims Revision Digest", **not** "daily newsletter"):
+- Files: `Prelims_Revision_Digest_<YYYY-MM-DD>.pdf`, `source/<YYYY-MM-DD>.json` (all entries for that date, in order), `README.md`. Generator: `_research\venv\Scripts\python.exe build\gen_prelims_digest.py <YYYY-MM-DD>` (uses `docgen.build_pdf`; block grammar in the digest README).
+- Trigger: whenever the user shares a quiz result (ExamForge daily 60-Q export or similar) or asks for revision material. Build: error map from the shared result (wrong + blank questions only), Focus Zones for the weak topics **and the topics around them** (same fact/formula family likely asked next), vocabulary/grammar/formula cards, a self-test with answer key, and a "syllabus-linked reading" section of GK + Agriculture news items **verified against official PIB (Release ID + date), ICAR, RBI or ISRO/DoS releases** listed with sources. Only official Paper-I syllabus scope; exam-logistics news stays in the official folders.
+- **Same date as an existing PDF** → append a new object to `entries` in that date's source JSON and rerun the generator: the same PDF is rebuilt with earlier pages kept in order and the new material placed at the END as `APPENDED UPDATE n`. Never delete/reorder earlier entries.
+- **New date** → new source JSON + new PDF (new `file_stem`); never overwrite an earlier date's PDF.
+- After each build: append/refresh rows in `12_SOURCE_REGISTER/Download_Register.xlsx` → "Generated Deliverables" (path relative to the prep folder; update size if the same-date PDF changed), update `.opencode/brain.md`, run `build/validate.py --zip`, then `git add -A`, commit, `git push origin main` and verify remote == local. Reply with the GitHub **folder** link (not the PDF link): `https://github.com/RajanCodesDev/ASRB_T3_T4/tree/main/ICAR_ASRB_2026_COMPLETE_PREPARATION/14_PRELIMS_REVISION_DIGEST`.
+- Do **not** rerun `build/gen_registers.py` for this (it would overwrite manual register edits such as the SRC-14/23.12.2026 addendum and later inventory rows) — edit the workbook directly with openpyxl.
+- Every digest is **original AI-assisted revision material**, not an official ASRB/ICAR publication; no fabricated facts, dates or PYQs. It does not change the 101-topic quiz status (`progress.json`).
+
 ## 7. Answering style:
 - Be clear and concise; use clear file paths.
 - Do not reproduce `<background-result>` XML or internal tool noise in user-facing output.

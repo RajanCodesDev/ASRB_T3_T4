@@ -104,7 +104,7 @@ if missing_in_inv:
 
 # Evidence path in Verified_Sources (SRC-07/SRC-08 use local under Evidence)
 # expected folder structure
-EXPECT_DIRS = ['01_OFFICIAL_NOTIFICATIONS', '02_EXAM_DATES_AND_TIMINGS', '03_OFFICIAL_SYLLABUS', '04_EXAM_PATTERN_AND_MARKING', '05_PREVIOUS_YEAR_QUESTION_PAPERS', '06_OFFICIAL_ANSWER_KEYS', '07_PYQ_ANALYSIS', '08_STUDY_MATERIAL', '09_PRACTICE_QUESTIONS', '10_30_DAY_STUDY_PLAN', '11_TRACKERS_AND_DASHBOARD', '12_SOURCE_REGISTER', '13_FINAL_REPORT']
+EXPECT_DIRS = ['01_OFFICIAL_NOTIFICATIONS', '02_EXAM_DATES_AND_TIMINGS', '03_OFFICIAL_SYLLABUS', '04_EXAM_PATTERN_AND_MARKING', '05_PREVIOUS_YEAR_QUESTION_PAPERS', '06_OFFICIAL_ANSWER_KEYS', '07_PYQ_ANALYSIS', '08_STUDY_MATERIAL', '09_PRACTICE_QUESTIONS', '10_30_DAY_STUDY_PLAN', '11_TRACKERS_AND_DASHBOARD', '12_SOURCE_REGISTER', '13_FINAL_REPORT', '14_PRELIMS_REVISION_DIGEST']
 for d in EXPECT_DIRS:
     if not os.path.isdir(os.path.join(REPO, d)):
         problems.append('MISSING TOP FOLDER: ' + d)
@@ -246,6 +246,7 @@ DESCS = [
  ('11_TRACKERS_AND_DASHBOARD', '10-sheet main performance tracker + Study_Tracker, Mock_Test_Tracker, Syllabus_Completion, PYQ_Tracker (live formulas, blank for your data)'),
  ('12_SOURCE_REGISTER', 'Verified_Sources, Download_Register, Missing_Documents, Update_History workbooks and Evidence snapshots'),
  ('13_FINAL_REPORT', 'Complete Exam Guide, T-3 Exam Guide, T-4 Exam Guide, Exam Comparison, Preparation Roadmap, Research Gaps, Validation Report'),
+ ('14_PRELIMS_REVISION_DIGEST', 'Dated Prelims revision PDFs built from shared quiz results: error review + around-the-topic focus zones (Agriculture, GK, English, QA) + self-test + syllabus-linked GK/Agriculture reading with official source IDs; source JSON per date in source/; same-date updates appended at the end of that date PDF'),
 ]
 for d, desc in DESCS:
     readme += '| `%s/` | %d | %s |\n' % (d, counts.get(d, 0), desc)

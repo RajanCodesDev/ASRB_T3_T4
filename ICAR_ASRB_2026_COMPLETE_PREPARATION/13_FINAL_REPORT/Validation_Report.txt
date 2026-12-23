@@ -2,9 +2,9 @@ VALIDATION REPORT - ICAR_ASRB_2026_COMPLETE_PREPARATION
 Generated: 20 December 2026 (research cut-off)
 
 SUMMARY
-  Total files: 233
-  Total size: 36.16 MB
-  PDF files: 93 (all opened with PyMuPDF: PASS)
+  Total files: 236
+  Total size: 36.30 MB
+  PDF files: 94 (all opened with PyMuPDF: PASS)
   XLSX workbooks: 9 (all opened with openpyxl: PASS)
   Zero-byte / non-PDF-masquerade issues: 0
   Problems: 0 | Warnings: 4
@@ -23,6 +23,7 @@ FILES PER TOP-LEVEL FOLDER
   11_TRACKERS_AND_DASHBOARD              6
   12_SOURCE_REGISTER                     12
   13_FINAL_REPORT                        14
+  14_PRELIMS_REVISION_DIGEST             3
   (root files)                           0
 
 XLSX WORKBOOKS AND SHEETS
@@ -37,7 +38,7 @@ XLSX WORKBOOKS AND SHEETS
   11_TRACKERS_AND_DASHBOARD/Syllabus_Completion.xlsx
      sheets (3): T-3 Syllabus[101 rows]; T-4 Syllabus[54 rows]; Group Summary[17 rows]
   12_SOURCE_REGISTER/Download_Register.xlsx
-     sheets (3): Download Attempts[20 rows]; Downloaded Files[24 rows]; Generated Deliverables[237 rows]
+     sheets (3): Download Attempts[20 rows]; Downloaded Files[24 rows]; Generated Deliverables[240 rows]
   12_SOURCE_REGISTER/Missing_Documents.xlsx
      sheets (2): Missing Documents[24 rows]; What IS available[16 rows]
   12_SOURCE_REGISTER/Update_History.xlsx
@@ -139,6 +140,7 @@ PDF FILES (path | pages | bytes)
   OK  13_FINAL_REPORT/Research_Gaps.pdf                                                                           4 pages      15495 bytes
   OK  13_FINAL_REPORT/T3_Exam_Guide.pdf                                                                           6 pages      20373 bytes
   OK  13_FINAL_REPORT/T4_Exam_Guide.pdf                                                                           5 pages      19641 bytes
+  OK  14_PRELIMS_REVISION_DIGEST/Prelims_Revision_Digest_2026-12-24.pdf                                          17 pages      74101 bytes
 
 PROBLEMS
   None.
