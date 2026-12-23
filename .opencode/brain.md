@@ -2,7 +2,7 @@
 
 > Living context file. Any agent working in this repo MUST read this file first and UPDATE it at the end of every response (append a dated entry under "Session log" and refresh any stale facts). Keep it committed and pushed to git.
 
-Last updated: 20 December 2026 (research cut-off) — pushed commit `3932183`.
+Last updated: 23 December 2026 (research cut-off 20 December 2026).
 
 ## 1. Project identity
 - Repo: https://github.com/RajanCodesDev/ASRB_T3_T4 (branch `main`)
@@ -17,7 +17,7 @@ Last updated: 20 December 2026 (research cut-off) — pushed commit `3932183`.
 - Quiz system: 4 Paper-1 subject topics added (P1-GK, P1-ENG, P1-QA, P1-AGRI) plus 97 functional-group/Mains topics. Progress: GA-P01 done (83.33%); 100 pending total (101 topics now).
 
 ## 2. Where we are (status)
-- Repository build COMPLETE and validated: 216 files, 90 PDFs, 9 Excel workbooks, 0 validation problems.
+- Repository build COMPLETE and validated (original build: 216 files, 90 PDFs, 9 Excel workbooks, 0 validation problems). Current prep tree after quiz-system and guide additions: 231 files, 93 PDFs, 9 Excel workbooks.
 - ZIP created: `ICAR_ASRB_2026_COMPLETE_PREPARATION.zip` (33.67 MB), integrity check passed.
 - Git: committed and pushed to `origin/main` (latest `3932183`). `.gitignore` excludes `_research/venv/`.
 - Root `README.md` indexes the whole project. Preparation repo has its own `README.md`.
@@ -117,3 +117,4 @@ Last updated: 20 December 2026 (research cut-off) — pushed commit `3932183`.
 - 2026-12-21: User provided a standard JSON test schema and asked for 15 questions in that format + brain update to always use it. Generated `QUIZ_SYSTEM/tests/GA-P01.json` (15 mixed-kind questions on topic GA-P01). Updated skill (Step 3), QUIZ_SYSTEM/README.md, AGENTS.md (6b) to mandate JSON output and save to tests/. Committed and pushed.
 - 2026-12-22: User asked for the syllabus of English and GK in Prelims and Mains (IT/CSE). Answered from the official 28.09.2026 syllabus: General Knowledge and General English are **Prelims-only** (Paper-I, 25 Q each); Mains Paper-II for Group J (Information Technology) contains only IT/CSE domain topics (10 units) and no separate English or GK section. No files changed except this brain entry; committed and pushed.
 - 2026-12-23: User asked for the Prelims syllabus of General Agriculture and Quantitative Aptitude. Answered from official syllabus PDF pages 4–5: Quant topics (arithmetic, algebra, geometry/mensuration, trigonometry, data interpretation) and General Agriculture blocks (agro-ecosystems/crops, animal science/fisheries, farm machinery/ICT/agri-business, ICAR/KVK/institutions, agriculture laws/bodies, international organisations). No files changed except this brain entry; committed and pushed.
+- 2026-12-23: User asked for Prelims subjects, time, questions and the topics to prepare inside each subject, in a PDF. Generated `ICAR_ASRB_2026_COMPLETE_PREPARATION/03_OFFICIAL_SYLLABUS/Common_Preliminary/Prelims_Subjects_Pattern_And_Syllabus.pdf` (5 pages) via `build/gen_prelims_guide_pdf.py`; added it to `03_OFFICIAL_SYLLABUS/README.md`. Covers pattern (100 Q, 100 marks, 60 min, 25 Q per section, +1/−0.25), qualifying marks, 1:15 shortlisting, and preparation breakdown for GK, English, Quant and General Agriculture. Committed and pushed.
