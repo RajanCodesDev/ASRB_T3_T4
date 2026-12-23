@@ -2,7 +2,7 @@
 
 > Living context file. Any agent working in this repo MUST read this file first and UPDATE it at the end of every response (append a dated entry under "Session log" and refresh any stale facts). Keep it committed and pushed to git.
 
-Last updated: 23 December 2026 (research cut-off 20 December 2026).
+Last updated: 24 December 2026 (research cut-off 20 December 2026).
 
 ## 1. Project identity
 - Repo: https://github.com/RajanCodesDev/ASRB_T3_T4 (branch `main`)
@@ -14,11 +14,11 @@ Last updated: 23 December 2026 (research cut-off 20 December 2026).
 - Functional group chosen: **J — Information Technology** (valid for both T-3 and T-4).
 - Posts applied: **Senior Technical Assistant (T-4) and Technical Assistant (T-3)** (both posts; single group J, combined application fee).
 - Current focus: **Paper 1 (Preliminary)** preparation. Paper 2 (Mains, group J) will be taken up later.
-- Quiz system: 4 Paper-1 subject topics added (P1-GK, P1-ENG, P1-QA, P1-AGRI) plus 97 functional-group/Mains topics. Progress: GA-P01 done (83.33%); 100 pending total (101 topics now).
+- Quiz system: 4 Paper-1 subject topics added (P1-GK, P1-ENG, P1-QA, P1-AGRI) plus 97 functional-group/Mains topics. Progress: GA-P01 done (83.33%); 100 pending total (101 topics now). Full-subject daily quiz exports are archived separately in `QUIZ_SYSTEM/daily_quiz_results/` and do NOT change topic progress (one 60-Q daily quiz result saved: 2026-12-24, 33/60 = 55%).
 
 ## 2. Where we are (status)
-- Repository build COMPLETE and validated (original build: 216 files, 90 PDFs, 9 Excel workbooks, 0 validation problems). Current prep tree after quiz-system and guide additions: 231 files, 93 PDFs, 9 Excel workbooks.
-- ZIP created: `ICAR_ASRB_2026_COMPLETE_PREPARATION.zip` (33.67 MB), integrity check passed.
+- Repository build COMPLETE and validated (original build: 216 files, 90 PDFs, 9 Excel workbooks, 0 validation problems). Current prep tree after quiz-system, guide and daily-quiz archive additions: 233 files, 93 PDFs, 9 Excel workbooks (0 validation problems).
+- ZIP created: `ICAR_ASRB_2026_COMPLETE_PREPARATION.zip` (233 entries, ~35.4 MB), integrity check passed.
 - Git: committed and pushed to `origin/main` (latest `3932183`). `.gitignore` excludes `_research/venv/`.
 - Root `README.md` indexes the whole project. Preparation repo has its own `README.md`.
 - No recurring monitoring automation exists (Chrome browse extension installed but paired-offline). Do NOT claim monitoring is active.
@@ -118,3 +118,4 @@ Last updated: 23 December 2026 (research cut-off 20 December 2026).
 - 2026-12-22: User asked for the syllabus of English and GK in Prelims and Mains (IT/CSE). Answered from the official 28.09.2026 syllabus: General Knowledge and General English are **Prelims-only** (Paper-I, 25 Q each); Mains Paper-II for Group J (Information Technology) contains only IT/CSE domain topics (10 units) and no separate English or GK section. No files changed except this brain entry; committed and pushed.
 - 2026-12-23: User asked for the Prelims syllabus of General Agriculture and Quantitative Aptitude. Answered from official syllabus PDF pages 4–5: Quant topics (arithmetic, algebra, geometry/mensuration, trigonometry, data interpretation) and General Agriculture blocks (agro-ecosystems/crops, animal science/fisheries, farm machinery/ICT/agri-business, ICAR/KVK/institutions, agriculture laws/bodies, international organisations). No files changed except this brain entry; committed and pushed.
 - 2026-12-23: User asked for Prelims subjects, time, questions and the topics to prepare inside each subject, in a PDF. Generated `ICAR_ASRB_2026_COMPLETE_PREPARATION/03_OFFICIAL_SYLLABUS/Common_Preliminary/Prelims_Subjects_Pattern_And_Syllabus.pdf` (5 pages) via `build/gen_prelims_guide_pdf.py`; added it to `03_OFFICIAL_SYLLABUS/README.md`. Covers pattern (100 Q, 100 marks, 60 min, 25 Q per section, +1/−0.25), qualifying marks, 1:15 shortlisting, and preparation breakdown for GK, English, Quant and General Agriculture. Committed and pushed.
+- 2026-12-24: User submitted ExamForge export for "ASRB Prelims Daily Quiz - December 24, 2026" (60 Q, 4 sections × 15). Scored 33/60 (55%), accuracy 65.52%, 38 correct / 20 wrong / 2 unanswered, 54 min 14 s. Section marks: QA 10.5/15 (70%), English 8.75/15 (58.33%), General Agriculture 7.5/15 (50%), GK 6.25/15 (41.67%). Saved raw export + analysis to `QUIZ_SYSTEM/daily_quiz_results/2026-12-24_asrb_prelims_daily_quiz.json` and `..._analysis.md`; added folder note to QUIZ_SYSTEM/README.md and AGENTS.md (6b); appended inventory rows to Download_Register.xlsx ("Generated Deliverables"); re-validated (233 files, 0 problems) and re-zipped (233 entries). Topic progress unchanged (1 done / 100 pending). Weak clusters: GA institutions/HQs/regulators (ICRISAT/IRRI/NAARM/NBA/DPPQ&S), GK static + 2026 CA (Articles, Keoladeo, Raidak, Vallabhacharya, alkaline cell), English vocab + advanced grammar (collective noun, inversion, sentence completion), QA last four (time-work, cone CSA, trig, heights). Committed and pushed.

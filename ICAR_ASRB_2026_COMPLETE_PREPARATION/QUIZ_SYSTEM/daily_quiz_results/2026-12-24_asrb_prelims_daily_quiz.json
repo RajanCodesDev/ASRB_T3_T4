@@ -1,0 +1,2419 @@
+{
+  "exportSchemaVersion": "1.0",
+  "exportType": "examforge-result",
+  "exportedAt": "2026-12-23T20:24:10.414Z",
+  "application": {
+    "name": "ExamForge",
+    "version": "1.2.2"
+  },
+  "user": {
+    "username": "shivendra"
+  },
+  "test": {
+    "id": "daily-quiz-2026-12-24-asrb-prelims",
+    "title": "ASRB Prelims Daily Quiz - December 24, 2026",
+    "version": 1,
+    "subject": "Daily Quiz",
+    "totalQuestions": 60,
+    "maximumMarks": 60,
+    "durationSeconds": 2160
+  },
+  "attempt": {
+    "id": "8fe919d7-f2b1-4165-8c59-d04dfdb756a2",
+    "status": "submitted",
+    "startedAt": "2026-12-23T19:03:05.943Z",
+    "submittedAt": "2026-12-23T20:23:48.337Z",
+    "timeTakenSeconds": 3254,
+    "score": 33,
+    "maximumMarks": 60,
+    "percentage": 55,
+    "accuracy": 65.52,
+    "correctCount": 38,
+    "incorrectCount": 20,
+    "unansweredCount": 2
+  },
+  "sectionResults": [
+    {
+      "sectionId": "english",
+      "sectionTitle": "English",
+      "questionCount": 15,
+      "correctCount": 10,
+      "incorrectCount": 5,
+      "unansweredCount": 0,
+      "marksEarned": 8.75,
+      "maximumMarks": 15,
+      "percentage": 58.33
+    },
+    {
+      "sectionId": "general-agriculture",
+      "sectionTitle": "General Agriculture",
+      "questionCount": 15,
+      "correctCount": 9,
+      "incorrectCount": 6,
+      "unansweredCount": 0,
+      "marksEarned": 7.5,
+      "maximumMarks": 15,
+      "percentage": 50
+    },
+    {
+      "sectionId": "general-knowledge",
+      "sectionTitle": "General Knowledge",
+      "questionCount": 15,
+      "correctCount": 8,
+      "incorrectCount": 7,
+      "unansweredCount": 0,
+      "marksEarned": 6.25,
+      "maximumMarks": 15,
+      "percentage": 41.67
+    },
+    {
+      "sectionId": "quantitative-aptitude",
+      "sectionTitle": "Quantitative Aptitude",
+      "questionCount": 15,
+      "correctCount": 11,
+      "incorrectCount": 2,
+      "unansweredCount": 2,
+      "marksEarned": 10.5,
+      "maximumMarks": 15,
+      "percentage": 70
+    }
+  ],
+  "questionResults": [
+    {
+      "position": 0,
+      "questionId": "gk-01",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which Indian private space startup successfully launched the Vikram-I orbital rocket from Sriharikota in July 2026, becoming the first private Indian company to reach orbit from Indian soil?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Agnikul Cosmos"
+        },
+        {
+          "id": "b",
+          "text": "Skyroot Aerospace"
+        },
+        {
+          "id": "c",
+          "text": "Pixxel Space"
+        },
+        {
+          "id": "d",
+          "text": "Bellatrix Aerospace"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "In July 2026, Skyroot Aerospace launched Vikram-I from Sriharikota with ISRO and IN-SPACe support, deploying SCOPE and Grahaa payloads into Low Earth Orbit.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Current Affairs - Space (2026)"
+      ]
+    },
+    {
+      "position": 1,
+      "questionId": "gk-02",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Launched aboard GSLV-F17 in September 2026, which satellite became India's first Earth observation imaging satellite designed to operate from a geosynchronous orbit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "EOS-05"
+        },
+        {
+          "id": "b",
+          "text": "EOS-06"
+        },
+        {
+          "id": "c",
+          "text": "NVS-03"
+        },
+        {
+          "id": "d",
+          "text": "Resourcesat-3"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "ISRO launched EOS-05 on GSLV-F17 on 4 September 2026 to provide continuous Earth observation imaging from geosynchronous orbit.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Current Affairs - ISRO (2026)"
+      ]
+    },
+    {
+      "position": 2,
+      "questionId": "gk-03",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Operationalised in December 2026 after its GSLV-F18 launch, which navigation satellite helped restore India's NavIC PNT services with four operational satellites?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NVS-01"
+        },
+        {
+          "id": "b",
+          "text": "IRNSS-1H"
+        },
+        {
+          "id": "c",
+          "text": "NVS-03"
+        },
+        {
+          "id": "d",
+          "text": "GSAT-24"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "GSLV-F18 placed NVS-03 into orbit on 30 October 2026; once operationalised on 3 December 2026, it restored NavIC services with four operational satellites.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Current Affairs - Navigation (2026)"
+      ]
+    },
+    {
+      "position": 3,
+      "questionId": "gk-04",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which team defeated Sri Lanka by 72 runs in Dubai in September 2026 to clinch the 2026 Women's Twenty20 Asia Cup title?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pakistan"
+        },
+        {
+          "id": "b",
+          "text": "Bangladesh"
+        },
+        {
+          "id": "c",
+          "text": "Thailand"
+        },
+        {
+          "id": "d",
+          "text": "India"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "India defeated Sri Lanka by 72 runs in the final on 13 September 2026 at Dubai International Cricket Stadium to win the Women's T20 Asia Cup.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "easy",
+      "tags": [
+        "Current Affairs - Sports (2026)"
+      ]
+    },
+    {
+      "position": 4,
+      "questionId": "gk-05",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which opponent did India defeat 2-1 in the final on 17 November 2026 to win the 2026 SAFF Championship?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pakistan"
+        },
+        {
+          "id": "b",
+          "text": "Maldives"
+        },
+        {
+          "id": "c",
+          "text": "Bhutan"
+        },
+        {
+          "id": "d",
+          "text": "Nepal"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "India beat Bhutan 2-1 in the semi-final and defeated Pakistan 2-1 in the final on 17 November 2026 to win the SAFF Championship.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Current Affairs - Sports (2026)"
+      ]
+    },
+    {
+      "position": 5,
+      "questionId": "gk-06",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which Indian state hosts the Keoladeo National Park, a renowned migratory bird sanctuary listed as a UNESCO World Heritage Site?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gujarat"
+        },
+        {
+          "id": "b",
+          "text": "Rajasthan"
+        },
+        {
+          "id": "c",
+          "text": "Uttar Pradesh"
+        },
+        {
+          "id": "d",
+          "text": "Madhya Pradesh"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Keoladeo National Park (formerly Bharatpur Bird Sanctuary) lies in Rajasthan and was one of India's first two Ramsar sites in 1981.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "easy",
+      "tags": [
+        "Geography - Protected Areas"
+      ]
+    },
+    {
+      "position": 6,
+      "questionId": "gk-07",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Under which Article of the Constitution of India is the Comptroller and Auditor General (CAG) of India appointed?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Article 148"
+        },
+        {
+          "id": "b",
+          "text": "Article 124"
+        },
+        {
+          "id": "c",
+          "text": "Article 280"
+        },
+        {
+          "id": "d",
+          "text": "Article 324"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Article 148 establishes the independent office of the CAG. Article 280 covers the Finance Commission and Article 324 covers the Election Commission.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Indian Polity - Constitutional Bodies"
+      ]
+    },
+    {
+      "position": 7,
+      "questionId": "gk-08",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "In ancient Indian history, the Iron Pillar of Mehrauli near Delhi is most closely associated with which Gupta ruler?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Samudragupta"
+        },
+        {
+          "id": "b",
+          "text": "Skandagupta"
+        },
+        {
+          "id": "c",
+          "text": "Chandragupta II"
+        },
+        {
+          "id": "d",
+          "text": "Kumaragupta I"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "The rust-resistant Iron Pillar bears an inscription referring to a ruler named Chandra, widely identified by historians as Chandragupta II (Vikramaditya).",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Ancient Indian History"
+      ]
+    },
+    {
+      "position": 8,
+      "questionId": "gk-09",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which river flows through Bhutan as the Wang Chhu before entering West Bengal and joining the Brahmaputra basin in Bangladesh?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Teesta"
+        },
+        {
+          "id": "b",
+          "text": "Manas"
+        },
+        {
+          "id": "c",
+          "text": "Sankosh"
+        },
+        {
+          "id": "d",
+          "text": "Raidak"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "The Raidak river originates in the Bhutanese Himalayas where it is called the Wang Chhu, flowing through West Bengal toward the Jamuna-Brahmaputra system.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Geography - India and Neighbours"
+      ]
+    },
+    {
+      "position": 9,
+      "questionId": "gk-10",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which indicator measures the share of working-age population that is either employed or actively looking for work?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dependency ratio"
+        },
+        {
+          "id": "b",
+          "text": "Labour Force Participation Rate"
+        },
+        {
+          "id": "c",
+          "text": "Gross Enrolment Ratio"
+        },
+        {
+          "id": "d",
+          "text": "Capital-Output Ratio"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Labour Force Participation Rate (LFPR) equals the labour force (employed plus unemployed seeking work) divided by the working-age population.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Economic Science - Labour"
+      ]
+    },
+    {
+      "position": 10,
+      "questionId": "gk-11",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which element is used in the cathode or active material of standard alkaline dry cells alongside zinc as the anode?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Copper oxide"
+        },
+        {
+          "id": "b",
+          "text": "Lead peroxide"
+        },
+        {
+          "id": "c",
+          "text": "Manganese dioxide"
+        },
+        {
+          "id": "d",
+          "text": "Silver nitrate"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "In a standard alkaline battery, zinc serves as the anode and manganese dioxide (MnO2) serves as the cathode in an alkaline electrolyte.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Everyday Science - Chemistry"
+      ]
+    },
+    {
+      "position": 11,
+      "questionId": "gk-12",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which treaty signed in 1996 between India and Nepal focuses on the integrated development of the Mahakali (Sharda) river basin?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gandak Agreement"
+        },
+        {
+          "id": "b",
+          "text": "Kosi Treaty"
+        },
+        {
+          "id": "c",
+          "text": "Farakka Treaty"
+        },
+        {
+          "id": "d",
+          "text": "Mahakali Treaty"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "The Mahakali Treaty (1996) governs equitable water sharing and hydropower projects such as Pancheshwar along the border river Mahakali.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "India and Neighbouring Countries"
+      ]
+    },
+    {
+      "position": 12,
+      "questionId": "gk-13",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "What phenomenon causes a straw partly submerged in a glass of water to appear bent at the water surface?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Refraction of light"
+        },
+        {
+          "id": "b",
+          "text": "Interference of light"
+        },
+        {
+          "id": "c",
+          "text": "Diffraction of light"
+        },
+        {
+          "id": "d",
+          "text": "Polarisation of light"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Light rays bend as they pass from water into air due to a change in refractive index and speed, making the submerged portion appear shifted.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Everyday Science - Physics"
+      ]
+    },
+    {
+      "position": 13,
+      "questionId": "gk-14",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which medieval Bhakti reformer founded the Pushtimarg tradition centred on devotion to Krishna in western and northern India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ramanuja"
+        },
+        {
+          "id": "b",
+          "text": "Vallabhacharya"
+        },
+        {
+          "id": "c",
+          "text": "Basavanna"
+        },
+        {
+          "id": "d",
+          "text": "Namdev"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Vallabhacharya (1479-1531) established Pushtimarg and expounded the philosophy of Shuddhadvaita (pure non-dualism).",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Indian History and Culture"
+      ]
+    },
+    {
+      "position": 14,
+      "questionId": "gk-15",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which greenhouse gas has a higher global warming potential per molecule over a 100-year horizon than carbon dioxide despite having a much shorter atmospheric lifetime?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Argon"
+        },
+        {
+          "id": "b",
+          "text": "Nitrogen"
+        },
+        {
+          "id": "c",
+          "text": "Methane"
+        },
+        {
+          "id": "d",
+          "text": "Oxygen"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Methane traps significantly more infrared heat per molecule than carbon dioxide over 100 years, though it persists in the atmosphere for roughly a decade.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Environment - Climate Science"
+      ]
+    },
+    {
+      "position": 15,
+      "questionId": "eng-01",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Choose the word closest in meaning to LACONIC.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Verbose"
+        },
+        {
+          "id": "b",
+          "text": "Terse"
+        },
+        {
+          "id": "c",
+          "text": "Melodious"
+        },
+        {
+          "id": "d",
+          "text": "Anxious"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Laconic means using very few words to express an idea, making terse its closest synonym.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Vocabulary - Synonyms"
+      ]
+    },
+    {
+      "position": 16,
+      "questionId": "eng-02",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Choose the word most opposite in meaning to MITIGATE.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aggravate"
+        },
+        {
+          "id": "b",
+          "text": "Alleviate"
+        },
+        {
+          "id": "c",
+          "text": "Soften"
+        },
+        {
+          "id": "d",
+          "text": "Moderate"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Mitigate means to make less severe or painful, whereas aggravate means to make a problem worse.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Vocabulary - Antonyms"
+      ]
+    },
+    {
+      "position": 17,
+      "questionId": "eng-03",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Select the one-word substitute for: a remedy believed to cure all diseases or solve all difficulties.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Antidote"
+        },
+        {
+          "id": "b",
+          "text": "Placebo"
+        },
+        {
+          "id": "c",
+          "text": "Panacea"
+        },
+        {
+          "id": "d",
+          "text": "Elixir"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "A panacea is a supposed cure-all for every illness or problem. An antidote specifically counteracts a poison.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Vocabulary - One-Word Substitution"
+      ]
+    },
+    {
+      "position": 18,
+      "questionId": "eng-04",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Which option shows the correct spelling of the noun meaning a formal agreement or peaceful settlement?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conscensus"
+        },
+        {
+          "id": "b",
+          "text": "Concensus"
+        },
+        {
+          "id": "c",
+          "text": "Consencus"
+        },
+        {
+          "id": "d",
+          "text": "Consensus"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Consensus is spelt c-o-n-s-e-n-s-u-s, with an s before the u and no c after the first n.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "easy",
+      "tags": [
+        "Spelling"
+      ]
+    },
+    {
+      "position": 19,
+      "questionId": "eng-05",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "What does the idiom 'to hit the nail on the head' mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To describe a situation or cause with exact accuracy"
+        },
+        {
+          "id": "b",
+          "text": "To cause unnecessary damage during repairs"
+        },
+        {
+          "id": "c",
+          "text": "To miss an opportunity by hesitating"
+        },
+        {
+          "id": "d",
+          "text": "To speak loudly in a crowded hall"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "To hit the nail on the head means to identify or express the exact point or truth about something.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Idioms and Phrases"
+      ]
+    },
+    {
+      "position": 20,
+      "questionId": "eng-06",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Select the grammatically correct sentence involving collective noun agreement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The jury were unanimous in its final verdict."
+        },
+        {
+          "id": "b",
+          "text": "The jury was unanimous in its final verdict."
+        },
+        {
+          "id": "c",
+          "text": "The jury was unanimous in their final verdict."
+        },
+        {
+          "id": "d",
+          "text": "The jury have been unanimous in its final verdict."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "When a collective noun such as jury acts as a single united body, it takes a singular verb (was) and singular pronoun (its).",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Grammar - Collective Nouns"
+      ]
+    },
+    {
+      "position": 21,
+      "questionId": "eng-07",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Choose the correct word to fill the blank: The new irrigation canal will _____ water distribution across three drought-prone districts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "impede"
+        },
+        {
+          "id": "b",
+          "text": "obscure"
+        },
+        {
+          "id": "c",
+          "text": "facilitate"
+        },
+        {
+          "id": "d",
+          "text": "retard"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Facilitate means to make an action or process easier, which fits a positive infrastructure improvement.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Vocabulary in Context"
+      ]
+    },
+    {
+      "position": 22,
+      "questionId": "eng-08",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Choose the sentence that correctly differentiates between 'affect' and 'effect'.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Delayed monsoon onset can effect crop yields and have a lasting affect on rural incomes."
+        },
+        {
+          "id": "b",
+          "text": "Delayed monsoon onset can effect crop yields and have a lasting effect on rural incomes."
+        },
+        {
+          "id": "c",
+          "text": "Delayed monsoon onset can affect crop yields and have a lasting affect on rural incomes."
+        },
+        {
+          "id": "d",
+          "text": "Delayed monsoon onset can affect crop yields and have a lasting effect on rural incomes."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Affect is normally used as a verb (to influence), while effect is normally used as a noun (a result).",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Grammar - Confusable Words"
+      ]
+    },
+    {
+      "position": 23,
+      "questionId": "eng-09",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Fill in the blanks: Because the auditor's objections were _____, the board dismissed them as _____ distractions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "frivolous, unwarranted"
+        },
+        {
+          "id": "b",
+          "text": "cogent, trivial"
+        },
+        {
+          "id": "c",
+          "text": "substantive, baseless"
+        },
+        {
+          "id": "d",
+          "text": "grave, harmless"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Frivolous (lacking seriousness or merit) logically pairs with unwarranted (unjustified) when objections are dismissed.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Sentence Completion"
+      ]
+    },
+    {
+      "position": 24,
+      "questionId": "eng-10",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Read the excerpt: Although digital soil health cards improve fertiliser precision, adoption remains uneven where smallholders lack access to local advisory services. Which inference is best supported?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Digital cards fail to measure any soil nutrients accurately."
+        },
+        {
+          "id": "b",
+          "text": "Extension support strongly influences whether digital tools are adopted."
+        },
+        {
+          "id": "c",
+          "text": "Smallholders always reject modern agricultural inputs."
+        },
+        {
+          "id": "d",
+          "text": "Advisory services replace the need for soil testing altogether."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "The excerpt links uneven adoption directly to limited access to local advisory services.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Reading Comprehension"
+      ]
+    },
+    {
+      "position": 25,
+      "questionId": "eng-11",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Identify the sentence that uses 'scarcely' with correct correlative conjunction and inversion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Scarcely had the briefing begun than the power failed."
+        },
+        {
+          "id": "b",
+          "text": "Scarcely the briefing had begun when the power failed."
+        },
+        {
+          "id": "c",
+          "text": "Scarcely had the briefing begun when the power failed."
+        },
+        {
+          "id": "d",
+          "text": "Scarcely had begun the briefing then the power failed."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Scarcely (like hardly) triggers inversion and pairs with when, never with than (which pairs with no sooner).",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Grammar - Inversion"
+      ]
+    },
+    {
+      "position": 26,
+      "questionId": "eng-12",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "What does the phrase 'to keep one's powder dry' mean idiomatically?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To avoid discussing politics indoors"
+        },
+        {
+          "id": "b",
+          "text": "To finish chores ahead of schedule"
+        },
+        {
+          "id": "c",
+          "text": "To celebrate victory too early"
+        },
+        {
+          "id": "d",
+          "text": "To remain cautious and prepared for future action"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Keeping gunpowder dry ensured soldiers could fight when needed; idiomatically it means staying calm and ready for action.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Idioms and Usage"
+      ]
+    },
+    {
+      "position": 27,
+      "questionId": "eng-13",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Select the correctly punctuated sentence using a semicolon.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The rainfall forecast remained uncertain; however, sowing preparations continued on schedule."
+        },
+        {
+          "id": "b",
+          "text": "The rainfall forecast remained uncertain, however; sowing preparations continued on schedule."
+        },
+        {
+          "id": "c",
+          "text": "The rainfall forecast remained uncertain; however sowing preparations continued; on schedule."
+        },
+        {
+          "id": "d",
+          "text": "The rainfall forecast; remained uncertain, however sowing preparations continued on schedule."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "A semicolon precedes a conjunctive adverb (however) linking two independent clauses, followed by a comma.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Grammar - Punctuation"
+      ]
+    },
+    {
+      "position": 28,
+      "questionId": "eng-14",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Choose the active voice equivalent of: The revised protocol was ratified unanimously by the governing council.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The governing council has ratified the revised protocol unanimously."
+        },
+        {
+          "id": "b",
+          "text": "The governing council ratified the revised protocol unanimously."
+        },
+        {
+          "id": "c",
+          "text": "The governing council was ratifying the revised protocol unanimously."
+        },
+        {
+          "id": "d",
+          "text": "The governing council ratifies the revised protocol unanimously."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Simple past passive (was ratified) converts directly to simple past active (ratified).",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Grammar - Active and Passive Voice"
+      ]
+    },
+    {
+      "position": 29,
+      "questionId": "eng-15",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Arrange the segments into a coherent sentence: (P) by reducing post-harvest losses (Q) modern cold-chain infrastructure (R) improves farmer price realisation (S) especially for perishable horticulture.",
+      "options": [
+        {
+          "id": "a",
+          "text": "P-Q-R-S"
+        },
+        {
+          "id": "b",
+          "text": "Q-S-P-R"
+        },
+        {
+          "id": "c",
+          "text": "Q-R-P-S"
+        },
+        {
+          "id": "d",
+          "text": "S-Q-R-P"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Subject Q (modern cold-chain infrastructure), verb phrase R (improves farmer price realisation), method P (by reducing post-harvest losses), and scope S read most logically.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Writing Skills - Sentence Rearrangement"
+      ]
+    },
+    {
+      "position": 30,
+      "questionId": "ga-01",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "In which year was the Seed Act enacted in India to regulate the quality of notified seeds offered for sale?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1966"
+        },
+        {
+          "id": "b",
+          "text": "1968"
+        },
+        {
+          "id": "c",
+          "text": "2001"
+        },
+        {
+          "id": "d",
+          "text": "2002"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "The Seed Act was enacted in 1966 (enforced in 1969) to regulate seed quality, labelling, and certification. The Insecticides Act was passed in 1968.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "easy",
+      "tags": [
+        "Agriculture Laws - Seed Act"
+      ]
+    },
+    {
+      "position": 31,
+      "questionId": "ga-02",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which international agricultural research institute headquartered in Hyderabad focuses primarily on dryland crops such as sorghum, pearl millet, chickpea, and pigeonpea?",
+      "options": [
+        {
+          "id": "a",
+          "text": "IRRI"
+        },
+        {
+          "id": "b",
+          "text": "CIMMYT"
+        },
+        {
+          "id": "c",
+          "text": "ICRISAT"
+        },
+        {
+          "id": "d",
+          "text": "CIAT"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "ICRISAT (International Crops Research Institute for the Semi-Arid Tropics) is located at Patancheru near Hyderabad, Telangana.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "easy",
+      "tags": [
+        "International Organisations - ICRISAT"
+      ]
+    },
+    {
+      "position": 32,
+      "questionId": "ga-03",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Where is the headquarters of the International Rice Research Institute (IRRI), a key partner in global rice breeding?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mexico City, Mexico"
+        },
+        {
+          "id": "b",
+          "text": "Los Banos, Philippines"
+        },
+        {
+          "id": "c",
+          "text": "Ibadan, Nigeria"
+        },
+        {
+          "id": "d",
+          "text": "Aleppo, Syria"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "IRRI is headquartered in Los Banos, Laguna, Philippines. CIMMYT is in Mexico, IITA in Nigeria, and ICARDA in the Middle East/Beirut.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "International Organisations - IRRI"
+      ]
+    },
+    {
+      "position": 33,
+      "questionId": "ga-04",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which fungal pathogen causes the devastating Late Blight disease of potato, historically linked to the Irish Potato Famine?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puccinia graminis"
+        },
+        {
+          "id": "b",
+          "text": "Magnaporthe oryzae"
+        },
+        {
+          "id": "c",
+          "text": "Colletotrichum falcatum"
+        },
+        {
+          "id": "d",
+          "text": "Phytophthora infestans"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Phytophthora infestans (an oomycete) causes late blight in potato. Colletotrichum falcatum causes red rot in sugarcane.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Crop Diseases - Potato"
+      ]
+    },
+    {
+      "position": 34,
+      "questionId": "ga-05",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Red rot, a major disease that turns internal cane tissues red with white transverse patches and emits an alcoholic odour, affects which crop?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sugarcane"
+        },
+        {
+          "id": "b",
+          "text": "Maize"
+        },
+        {
+          "id": "c",
+          "text": "Rice"
+        },
+        {
+          "id": "d",
+          "text": "Citrus"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Red rot of sugarcane is caused by Colletotrichum falcatum and is managed through resistant varieties, set treatment, and crop rotation.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Crop Diseases - Sugarcane"
+      ]
+    },
+    {
+      "position": 35,
+      "questionId": "ga-06",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which statutory legislation in India safeguards breeders' rights while also recognising farmers' rights to save, use, sow, and exchange farm-saved seed of protected varieties?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Insecticides Act, 1968"
+        },
+        {
+          "id": "b",
+          "text": "Plant Quarantine Order, 2003"
+        },
+        {
+          "id": "c",
+          "text": "Protection of Plant Varieties and Farmers' Rights Act, 2001"
+        },
+        {
+          "id": "d",
+          "text": "Biological Diversity Act, 2002"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "The PPV&FR Act, 2001 uniquely balances plant breeders' rights with explicit farmers' rights and is administered by the PPV&FR Authority.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Agriculture Laws - PPV&FR Act"
+      ]
+    },
+    {
+      "position": 36,
+      "questionId": "ga-07",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which national body headquartered in Chennai regulates access to biological resources in India and ensures fair and equitable benefit sharing under the Biological Diversity Act?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Directorate of Plant Protection, Quarantine and Storage"
+        },
+        {
+          "id": "b",
+          "text": "National Biodiversity Authority"
+        },
+        {
+          "id": "c",
+          "text": "National Bank for Agriculture and Rural Development"
+        },
+        {
+          "id": "d",
+          "text": "Central Seed Certification Board"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "The National Biodiversity Authority (NBA) was established in 2003 under the Biological Diversity Act, 2002 (amended in 2023) and is headquartered in Chennai.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Regulatory Bodies - NBA"
+      ]
+    },
+    {
+      "position": 37,
+      "questionId": "ga-08",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which ICAR institution in Hyderabad specialises in agricultural research management, policy training, and capacity building for scientists of the National Agricultural Research System?",
+      "options": [
+        {
+          "id": "a",
+          "text": "IARI"
+        },
+        {
+          "id": "b",
+          "text": "NDRI"
+        },
+        {
+          "id": "c",
+          "text": "CIFE"
+        },
+        {
+          "id": "d",
+          "text": "NAARM"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "The National Academy of Agricultural Research Management (NAARM) in Hyderabad trains newly recruited Agricultural Research Service scientists and managers.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Institutions - NAARM"
+      ]
+    },
+    {
+      "position": 38,
+      "questionId": "ga-09",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "In the context of seed production classes, which seed class is directly produced from Breeder Seed and carries a white certification tag?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Foundation Seed"
+        },
+        {
+          "id": "b",
+          "text": "Certified Seed"
+        },
+        {
+          "id": "c",
+          "text": "Nucleus Seed"
+        },
+        {
+          "id": "d",
+          "text": "Truthfully Labelled Seed"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Foundation seed is the progeny of breeder seed and is identified by a white tag. Breeder seed uses a golden yellow tag and certified seed uses an azure blue tag.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Seed Production"
+      ]
+    },
+    {
+      "position": 39,
+      "questionId": "ga-10",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "What is the primary mandate of Krishi Vigyan Kendras (KVKs) established across Indian districts under ICAR?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Issuing international phytosanitary import permits"
+        },
+        {
+          "id": "b",
+          "text": "Fixing statutory minimum support prices for cereals"
+        },
+        {
+          "id": "c",
+          "text": "Conducting on-farm testing, frontline demonstrations, and farmer skill training"
+        },
+        {
+          "id": "d",
+          "text": "Regulating pesticides under the Insecticides Act"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "KVKs function as district-level farm science centres applying agricultural technologies through on-farm testing, demonstrations, and vocational training.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Extension - KVKs"
+      ]
+    },
+    {
+      "position": 40,
+      "questionId": "ga-11",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which viral disease of papaya, transmitted mainly by aphids, causes mosaic mottling on leaves and characteristic dark green concentric ring spots on fruits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Papaya leaf curl"
+        },
+        {
+          "id": "b",
+          "text": "Papaya ringspot virus"
+        },
+        {
+          "id": "c",
+          "text": "Citrus tristeza virus"
+        },
+        {
+          "id": "d",
+          "text": "Bacterial wilt"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Papaya ringspot virus (PRSV) is spread non-persistently by aphids and leads to severe leaf distortion and yield loss in papaya orchards.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Crop Diseases - Papaya"
+      ]
+    },
+    {
+      "position": 41,
+      "questionId": "ga-12",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which regulatory body under the Ministry of Agriculture & Farmers Welfare implements the Plant Quarantine (Regulation of Import into India) Order, 2003?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Commission for Agricultural Costs and Prices"
+        },
+        {
+          "id": "b",
+          "text": "Food Safety and Standards Authority of India"
+        },
+        {
+          "id": "c",
+          "text": "National Biodiversity Authority"
+        },
+        {
+          "id": "d",
+          "text": "Directorate of Plant Protection, Quarantine and Storage"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "DPPQ&S, headquartered in Faridabad, enforces the Plant Quarantine Order, 2003 to prevent entry and spread of exotic pests and diseases.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Regulatory Bodies - DPPQ&S"
+      ]
+    },
+    {
+      "position": 42,
+      "questionId": "ga-13",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "In beekeeping, which species is the native Indian hive bee widely domesticated for honey production and pollination services?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Apis cerana indica"
+        },
+        {
+          "id": "b",
+          "text": "Bombyx mori"
+        },
+        {
+          "id": "c",
+          "text": "Kerria lacca"
+        },
+        {
+          "id": "d",
+          "text": "Trichogramma chilonis"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Apis cerana indica is the indigenous Indian honeybee. Bombyx mori is the silkworm and Kerria lacca is the lac insect.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Apiculture and Beekeeping"
+      ]
+    },
+    {
+      "position": 43,
+      "questionId": "ga-14",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which agro-forestry practice combines trees and shrubs with agricultural crops on the same land unit to diversify income and improve microclimate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monoculture"
+        },
+        {
+          "id": "b",
+          "text": "Agri-silviculture"
+        },
+        {
+          "id": "c",
+          "text": "Shifting cultivation"
+        },
+        {
+          "id": "d",
+          "text": "Zero-tillage fallow"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Agri-silviculture integrates annual agricultural crops with woody perennials (trees/shrubs), enhancing nutrient cycling and soil protection.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Agroforestry Systems"
+      ]
+    },
+    {
+      "position": 44,
+      "questionId": "ga-15",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which key change did the Biological Diversity (Amendment) Act, 2023 introduce regarding registered AYUSH practitioners and cultivated medicinal plants?",
+      "options": [
+        {
+          "id": "a",
+          "text": "It banned all domestic herbal medicine manufacturing"
+        },
+        {
+          "id": "b",
+          "text": "It abolished the National Biodiversity Authority entirely"
+        },
+        {
+          "id": "c",
+          "text": "It exempted codified traditional knowledge users and registered AYUSH practitioners from prior benefit-sharing intimation"
+        },
+        {
+          "id": "d",
+          "text": "It shifted all agricultural research from ICAR to State forests"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "The 2023 amendment simplified compliance for domestic research, cultivated medicinal plants, and registered AYUSH practitioners practising codified traditional knowledge.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Agriculture Laws - Biodiversity Amendment 2023"
+      ]
+    },
+    {
+      "position": 45,
+      "questionId": "qa-01",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "If a number is first increased by 20 percent and then decreased by 15 percent, what is the net percentage change?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 percent increase"
+        },
+        {
+          "id": "b",
+          "text": "2 percent increase"
+        },
+        {
+          "id": "c",
+          "text": "5 percent increase"
+        },
+        {
+          "id": "d",
+          "text": "2 percent decrease"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Net factor = 1.20 x 0.85 = 1.02, which corresponds to a net increase of 2 percent.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Percentage"
+      ]
+    },
+    {
+      "position": 46,
+      "questionId": "qa-02",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "If A : B = 3 : 4 and B : C = 6 : 5, what is C's share when Rs 930 is divided among A, B, and C?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rs 300"
+        },
+        {
+          "id": "b",
+          "text": "Rs 270"
+        },
+        {
+          "id": "c",
+          "text": "Rs 360"
+        },
+        {
+          "id": "d",
+          "text": "Rs 310"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Balancing B gives A:B:C = 9:12:10 (sum = 31). C's share = (10/31) x 930 = Rs 300.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Ratio and Proportion"
+      ]
+    },
+    {
+      "position": 47,
+      "questionId": "qa-03",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the value of sqrt(289) + sqrt(169) - sqrt(196)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "17 + 13 - 14 = 16.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "easy",
+      "tags": [
+        "Square Roots"
+      ]
+    },
+    {
+      "position": 48,
+      "questionId": "qa-04",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "The average of 5 numbers is 24. If one number is excluded, the average of the remaining 4 numbers becomes 22. What is the excluded number?",
+      "options": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "34"
+        },
+        {
+          "id": "d",
+          "text": "32"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Sum of 5 numbers = 120; sum of 4 numbers = 88. Excluded number = 120 - 88 = 32.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Averages"
+      ]
+    },
+    {
+      "position": 49,
+      "questionId": "qa-05",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the compound interest on Rs 10,000 for 2 years at 10 percent per annum compounded annually?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rs 2,100"
+        },
+        {
+          "id": "b",
+          "text": "Rs 2,000"
+        },
+        {
+          "id": "c",
+          "text": "Rs 2,200"
+        },
+        {
+          "id": "d",
+          "text": "Rs 1,900"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Amount = 10000 x (1.1)^2 = 12100. Compound interest = 12100 - 10000 = Rs 2,100.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Compound Interest"
+      ]
+    },
+    {
+      "position": 50,
+      "questionId": "qa-06",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "A trader marks an item at Rs 800 and offers a 20 percent discount, yet still earns a 28 percent profit. What is the cost price of the item?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rs 480"
+        },
+        {
+          "id": "b",
+          "text": "Rs 500"
+        },
+        {
+          "id": "c",
+          "text": "Rs 520"
+        },
+        {
+          "id": "d",
+          "text": "Rs 550"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Selling price = 800 x 0.80 = 640. Cost price = 640 / 1.28 = Rs 500.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Profit, Loss and Discount"
+      ]
+    },
+    {
+      "position": 51,
+      "questionId": "qa-07",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "A invests Rs 40,000 for 12 months and B invests Rs 60,000 for 8 months in a business. If total profit is Rs 36,000, what is B's share?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rs 15,000"
+        },
+        {
+          "id": "b",
+          "text": "Rs 20,000"
+        },
+        {
+          "id": "c",
+          "text": "Rs 18,000"
+        },
+        {
+          "id": "d",
+          "text": "Rs 21,600"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Investment-time ratio = (40000 x 12) : (60000 x 8) = 480000 : 480000 = 1 : 1. B receives Rs 18,000.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Partnership Business"
+      ]
+    },
+    {
+      "position": 52,
+      "questionId": "qa-08",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "A 50-litre mixture contains milk and water in the ratio 4 : 1. How many litres of water must be added to make the ratio 2 : 1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 litres"
+        },
+        {
+          "id": "b",
+          "text": "8 litres"
+        },
+        {
+          "id": "c",
+          "text": "12 litres"
+        },
+        {
+          "id": "d",
+          "text": "10 litres"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Initial milk = 40 L and water = 10 L. For milk:water = 2:1, water must be 20 L, so add 10 L.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Mixture and Alligation"
+      ]
+    },
+    {
+      "position": 53,
+      "questionId": "qa-09",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "A train 180 metres long crosses a stationary pole in 9 seconds. What is its speed in kilometres per hour?",
+      "options": [
+        {
+          "id": "a",
+          "text": "72 km/h"
+        },
+        {
+          "id": "b",
+          "text": "60 km/h"
+        },
+        {
+          "id": "c",
+          "text": "64 km/h"
+        },
+        {
+          "id": "d",
+          "text": "80 km/h"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Speed = 180 / 9 = 20 m/s. Converting to km/h: 20 x (18/5) = 72 km/h.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Time and Distance"
+      ]
+    },
+    {
+      "position": 54,
+      "questionId": "qa-10",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "A can finish a task in 12 days and B in 18 days. Working together, how many days will they take to complete the task?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6.8 days"
+        },
+        {
+          "id": "b",
+          "text": "7.2 days"
+        },
+        {
+          "id": "c",
+          "text": "7.5 days"
+        },
+        {
+          "id": "d",
+          "text": "8.0 days"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Combined rate = 1/12 + 1/18 = 5/36 per day. Time = 36/5 = 7.2 days.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Time and Work"
+      ]
+    },
+    {
+      "position": 55,
+      "questionId": "qa-11",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "If x + 1/x = 5, what is the value of x^2 + 1/x^2?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "27"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Squaring both sides gives x^2 + 2 + 1/x^2 = 25, so x^2 + 1/x^2 = 23.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "School Algebra"
+      ]
+    },
+    {
+      "position": 56,
+      "questionId": "qa-12",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "A right circular cone has base radius 7 cm and vertical height 24 cm. Taking pi = 22/7, what is its curved surface area?",
+      "options": [
+        {
+          "id": "a",
+          "text": "480 sq cm"
+        },
+        {
+          "id": "b",
+          "text": "528 sq cm"
+        },
+        {
+          "id": "c",
+          "text": "616 sq cm"
+        },
+        {
+          "id": "d",
+          "text": "550 sq cm"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Slant height l = sqrt(7^2 + 24^2) = 25 cm. Curved surface area = pi x r x l = (22/7) x 7 x 25 = 550 sq cm.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Mensuration - Cone"
+      ]
+    },
+    {
+      "position": 57,
+      "questionId": "qa-13",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the exact value of sin^2(30 degrees) + cos^2(60 degrees) + tan^2(45 degrees)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "5/4"
+        }
+      ],
+      "selectedAnswer": null,
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "sin(30)=1/2, cos(60)=1/2, tan(45)=1. Squaring and adding: 1/4 + 1/4 + 1 = 3/2.",
+      "marksAwarded": 0,
+      "maximumMarks": 1,
+      "status": "unanswered",
+      "difficulty": "hard",
+      "tags": [
+        "Trigonometry"
+      ]
+    },
+    {
+      "position": 58,
+      "questionId": "qa-14",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "The shadow of a vertical tower is 15 metres long when the sun's angle of elevation is 60 degrees. What is the height of the tower?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15 metres"
+        },
+        {
+          "id": "b",
+          "text": "15*sqrt(3) metres"
+        },
+        {
+          "id": "c",
+          "text": "5*sqrt(3) metres"
+        },
+        {
+          "id": "d",
+          "text": "30 metres"
+        }
+      ],
+      "selectedAnswer": null,
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "tan(60 degrees) = height / shadow, so height = 15 x sqrt(3) metres.",
+      "marksAwarded": 0,
+      "maximumMarks": 1,
+      "status": "unanswered",
+      "difficulty": "hard",
+      "tags": [
+        "Heights and Distances"
+      ]
+    },
+    {
+      "position": 59,
+      "questionId": "qa-15",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "In a pie chart representing 1,200 students, the sector for agricultural sciences subtends a central angle of 108 degrees. How many students are in that sector?",
+      "options": [
+        {
+          "id": "a",
+          "text": "320"
+        },
+        {
+          "id": "b",
+          "text": "340"
+        },
+        {
+          "id": "c",
+          "text": "360"
+        },
+        {
+          "id": "d",
+          "text": "400"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Fraction = 108 / 360 = 0.30. Number of students = 0.30 x 1200 = 360.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Data Interpretation - Pie Chart"
+      ]
+    }
+  ]
+}

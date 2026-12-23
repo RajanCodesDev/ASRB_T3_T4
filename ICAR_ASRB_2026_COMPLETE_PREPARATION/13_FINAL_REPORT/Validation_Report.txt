@@ -2,8 +2,8 @@ VALIDATION REPORT - ICAR_ASRB_2026_COMPLETE_PREPARATION
 Generated: 20 December 2026 (research cut-off)
 
 SUMMARY
-  Total files: 231
-  Total size: 36.09 MB
+  Total files: 233
+  Total size: 36.16 MB
   PDF files: 93 (all opened with PyMuPDF: PASS)
   XLSX workbooks: 9 (all opened with openpyxl: PASS)
   Zero-byte / non-PDF-masquerade issues: 0
@@ -37,7 +37,7 @@ XLSX WORKBOOKS AND SHEETS
   11_TRACKERS_AND_DASHBOARD/Syllabus_Completion.xlsx
      sheets (3): T-3 Syllabus[101 rows]; T-4 Syllabus[54 rows]; Group Summary[17 rows]
   12_SOURCE_REGISTER/Download_Register.xlsx
-     sheets (3): Download Attempts[20 rows]; Downloaded Files[24 rows]; Generated Deliverables[235 rows]
+     sheets (3): Download Attempts[20 rows]; Downloaded Files[24 rows]; Generated Deliverables[237 rows]
   12_SOURCE_REGISTER/Missing_Documents.xlsx
      sheets (2): Missing Documents[24 rows]; What IS available[16 rows]
   12_SOURCE_REGISTER/Update_History.xlsx

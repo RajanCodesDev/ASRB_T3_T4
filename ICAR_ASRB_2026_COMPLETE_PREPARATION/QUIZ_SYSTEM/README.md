@@ -34,6 +34,7 @@ A systematic quiz system over the **entire official syllabus** (ICAR OM dated 28
 - `progress.json` — machine-readable progress (topics, status, scores).
 - `tests/` — generated 15-question quizzes in the standard JSON test schema (`<topic_id>.json`), one per topic attempt. This is the format every generated test must use.
 - `results/` — one result JSON file per attempted topic (`<topic_id>.json`), schema below.
+- `daily_quiz_results/` — full-subject daily quiz exports (60 Q, 4 sections) and analyses; these are **not** topic tests and do not change `progress.json` status.
 - `README.md` — this file.
 
 ## Status legend

@@ -63,7 +63,7 @@
 | `13_FINAL_REPORT/` | 14 | Complete Exam Guide, T-3 Exam Guide, T-4 Exam Guide, Exam Comparison, Preparation Roadmap, Research Gaps, Validation Report |
 | Root | 3 | `README.md`, `Repository_Inventory.csv`, `Validation_Report.txt` (inside 13) |
 
-**Totals:** 231 files, 36.09 MB. Every file is listed with its SHA-256 in `Repository_Inventory.csv`.
+**Totals:** 233 files, 36.16 MB. Every file is listed with its SHA-256 in `Repository_Inventory.csv`.
 
 ## 5. What is original, what is official, what is historical
 
