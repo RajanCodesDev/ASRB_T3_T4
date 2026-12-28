@@ -21,6 +21,7 @@ Generator: `build/gen_prelims_digest.py <YYYY-MM-DD>` (uses `build/docgen.py` `b
 | Date | PDF | Pages | Built from |
 |---|---|---|---|
 | 2026-12-24 | `Prelims_Revision_Digest_2026-12-24.pdf` | 17 | ASRB Prelims Daily Quiz, 60 Q (33/60, 55%) shared 24 Dec 2026; archived at `QUIZ_SYSTEM/daily_quiz_results/2026-12-24_asrb_prelims_daily_quiz.json` |
+| 2026-12-25 | `Prelims_Revision_Digest_2026-12-25.pdf` | 18 | ASRB Prelims Daily Quiz (60 Q, 37/60, 31.25/60 = 52.08%) of 25 Dec 2026, shared 28 Dec 2026; archived at `QUIZ_SYSTEM/daily_quiz_results/2026-12-25_asrb_prelims_daily_quiz.json` |
 
 ### What is inside the 24 Dec 2026 edition
 1. Today's error map (section scores, accuracy, negative-marking cost, leaks)
@@ -31,6 +32,17 @@ Generator: `build/gen_prelims_digest.py <YYYY-MM-DD>` (uses `build/docgen.py` `b
 6. Syllabus-linked reading - GK and Agriculture (9 verified items, 4-23 Dec 2026: ICAR-CTCRI Kisan Diwas, National Farmers' Day 2026, Ghoongroo pig genome, CMFRI climate value chains, AgriStack, Department of Space Year-End Review 2026, RBI MPC Dec 2026, Project Cheetah, Kimberley Process Plenary 2026)
 7. Self-test - 15 questions with answer key
 8. Sources (PIB Release IDs / RBI statement / quiz export / official notification), status labels, update rules
+
+### What is inside the 25 Dec 2026 edition
+1. Today's error map (4 sections, 31.25/60 = 52.08%, 23 wrong, 5.75 marks lost to negative marking, difficulty accuracy)
+2. Topic-wise error list - all 23 misses with your answer, correct answer and one-line fix
+3. Focus Zone A - General Agriculture (Phalaris minor weed mimicry, Indian Major Carps, CACP/MSP/CCEA/FCI, around-the-syllabus quick recall)
+4. Focus Zone B - General Knowledge (Harappan script and sites, boundary parallels, Mughal rulers, Lorenz/Gini and other curves, verified 2026 current affairs from the quiz)
+5. Focus Zone C - General English (benign/frugal/extempore/emigrate-immigrate, one-word substitutions, "no sooner ... than" inversion, grammar warm-up, practice set + key)
+6. Focus Zone D - Quantitative Aptitude (formula card for all 8 QA misses: mean proportional, alligation, CI-SI, surds, regular polygon, hemisphere TSA, cuboid diagonal, complementary trigonometry) + **Quant weekend plan for Saturday 2 and Sunday 3 January 2027** (5-hour timetable, 12-question drill with full solutions, 90-minute minimum plan)
+7. Syllabus-linked reading - GK and Agriculture (8 verified items from PIB releases, 22-28 Dec 2026: ICAR 2026 at a Glance, ICAR animal/fisheries science, Fisheries Year-End 2026, MNRE Year-End 2026, MeitY Year-End 2026, Mines Year-End 2026, Science & Technology Year-End 2026, Higher Education Year-End 2026)
+8. Self-test - 15 questions with answer key covering the 23 misses and the weekend QA plan
+9. Sources (PIB Release IDs, official Nobel pages, EU Council/MEA releases, quiz export, official notification), status labels, update rules
 
 ## Update workflow (do this whenever a quiz result or reading item is shared)
 

@@ -1,0 +1,2423 @@
+{
+  "exportSchemaVersion": "1.0",
+  "exportType": "examforge-result",
+  "exportedAt": "2026-12-28T19:32:11.739Z",
+  "application": {
+    "name": "ExamForge",
+    "version": "1.2.2"
+  },
+  "user": {
+    "username": "shivendra"
+  },
+  "test": {
+    "id": "daily-quiz-2026-12-25-asrb-prelims",
+    "title": "ASRB Prelims Daily Quiz - December 25, 2026",
+    "version": 1,
+    "subject": "Daily Quiz",
+    "totalQuestions": 60,
+    "maximumMarks": 60,
+    "durationSeconds": 2160
+  },
+  "attempt": {
+    "id": "ee1fddd2-b98b-427e-82b5-150549908385",
+    "status": "submitted",
+    "startedAt": "2026-12-27T19:14:04.736Z",
+    "submittedAt": "2026-12-27T19:49:51.694Z",
+    "timeTakenSeconds": 2140,
+    "score": 31.25,
+    "maximumMarks": 60,
+    "percentage": 52.08,
+    "accuracy": 61.67,
+    "correctCount": 37,
+    "incorrectCount": 23,
+    "unansweredCount": 0
+  },
+  "sectionResults": [
+    {
+      "sectionId": "english",
+      "sectionTitle": "English",
+      "questionCount": 15,
+      "correctCount": 10,
+      "incorrectCount": 5,
+      "unansweredCount": 0,
+      "marksEarned": 8.75,
+      "maximumMarks": 15,
+      "percentage": 58.33
+    },
+    {
+      "sectionId": "general-agriculture",
+      "sectionTitle": "General Agriculture",
+      "questionCount": 15,
+      "correctCount": 12,
+      "incorrectCount": 3,
+      "unansweredCount": 0,
+      "marksEarned": 11.25,
+      "maximumMarks": 15,
+      "percentage": 75
+    },
+    {
+      "sectionId": "general-knowledge",
+      "sectionTitle": "General Knowledge",
+      "questionCount": 15,
+      "correctCount": 8,
+      "incorrectCount": 7,
+      "unansweredCount": 0,
+      "marksEarned": 6.25,
+      "maximumMarks": 15,
+      "percentage": 41.67
+    },
+    {
+      "sectionId": "quantitative-aptitude",
+      "sectionTitle": "Quantitative Aptitude",
+      "questionCount": 15,
+      "correctCount": 7,
+      "incorrectCount": 8,
+      "unansweredCount": 0,
+      "marksEarned": 5,
+      "maximumMarks": 15,
+      "percentage": 33.33
+    }
+  ],
+  "questionResults": [
+    {
+      "position": 0,
+      "questionId": "gk-01",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "In which city did India and the European Union sign the India-EU Free Trade Agreement on 16 December 2026?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Paris"
+        },
+        {
+          "id": "b",
+          "text": "Brussels"
+        },
+        {
+          "id": "c",
+          "text": "Berlin"
+        },
+        {
+          "id": "d",
+          "text": "Geneva"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "India and the European Union signed the Free Trade Agreement on 16 December 2026 in Brussels, Belgium.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Current Affairs - Trade (2026)"
+      ]
+    },
+    {
+      "position": 1,
+      "questionId": "gk-02",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Who won the 2026 Nobel Prize in Physics for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy astrophysical neutrinos?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Francis Halzen"
+        },
+        {
+          "id": "b",
+          "text": "Anton Zeilinger"
+        },
+        {
+          "id": "c",
+          "text": "John Hopfield"
+        },
+        {
+          "id": "d",
+          "text": "Alain Aspect"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Francis Halzen received the 2026 Nobel Prize in Physics for his work on the IceCube Neutrino Observatory at the South Pole.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Current Affairs - Science (2026)"
+      ]
+    },
+    {
+      "position": 2,
+      "questionId": "gk-03",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Who was awarded the 2026 Nobel Peace Prize for efforts to promote peace and international law?",
+      "options": [
+        {
+          "id": "a",
+          "text": "António Guterres"
+        },
+        {
+          "id": "b",
+          "text": "Maria Ressa"
+        },
+        {
+          "id": "c",
+          "text": "Navanethem Navi Pillay"
+        },
+        {
+          "id": "d",
+          "text": "Abiy Ahmed"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "South African jurist Navanethem 'Navi' Pillay won the 2026 Nobel Peace Prize for promoting peace and international law.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Current Affairs - Peace (2026)"
+      ]
+    },
+    {
+      "position": 3,
+      "questionId": "gk-04",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Where was the maiden BIMSTEC Maritime Security Exercise hosted by India between 30 October and 3 November 2026?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kochi"
+        },
+        {
+          "id": "b",
+          "text": "Visakhapatnam"
+        },
+        {
+          "id": "c",
+          "text": "Karwar"
+        },
+        {
+          "id": "d",
+          "text": "Sri Vijaya Puram"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "India hosted the first BIMSTEC Maritime Security Exercise at Sri Vijaya Puram in the Andaman and Nicobar Islands.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Current Affairs - Defence (2026)"
+      ]
+    },
+    {
+      "position": 4,
+      "questionId": "gk-05",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "The 2026 Nobel Prize in Physiology or Medicine was awarded to Karl Deisseroth, Peter Hegemann, and Georg Nagel for discoveries concerning which breakthrough field?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Optogenetics and light-gated ion channels"
+        },
+        {
+          "id": "b",
+          "text": "CRISPR gene editing"
+        },
+        {
+          "id": "c",
+          "text": "mRNA vaccine modification"
+        },
+        {
+          "id": "d",
+          "text": "MicroRNA gene regulation"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "The trio won the 2026 Medicine Nobel for discovering light-gated ion channels and developing optogenetics.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Current Affairs - Medicine (2026)"
+      ]
+    },
+    {
+      "position": 5,
+      "questionId": "gk-06",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which desert is the largest hot desert in the world, stretching across northern Africa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gobi Desert"
+        },
+        {
+          "id": "b",
+          "text": "Sahara Desert"
+        },
+        {
+          "id": "c",
+          "text": "Kalahari Desert"
+        },
+        {
+          "id": "d",
+          "text": "Thar Desert"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "The Sahara Desert in North Africa is the largest hot desert on Earth, while the Antarctic Polar Desert is the largest overall.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "easy",
+      "tags": [
+        "Geography - World Physical"
+      ]
+    },
+    {
+      "position": 6,
+      "questionId": "gk-07",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which metal remains liquid at standard room temperature and atmospheric pressure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gallium"
+        },
+        {
+          "id": "b",
+          "text": "Lead"
+        },
+        {
+          "id": "c",
+          "text": "Mercury"
+        },
+        {
+          "id": "d",
+          "text": "Bismuth"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Mercury (Hg) has a melting point of about minus 38.8 degrees Celsius, making it liquid at room temperature.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "easy",
+      "tags": [
+        "Everyday Science - Chemistry"
+      ]
+    },
+    {
+      "position": 7,
+      "questionId": "gk-08",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which Indian river is the only major river that flows northward into the Ganga from the Vindhya-Malwa region via the Betwa and Ken tributaries alongside itself?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Godavari"
+        },
+        {
+          "id": "b",
+          "text": "Narmada"
+        },
+        {
+          "id": "c",
+          "text": "Tapi"
+        },
+        {
+          "id": "d",
+          "text": "Yamuna"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "The Yamuna receives southern peninsular tributaries like Chambal, Betwa, and Ken, whereas Narmada and Tapi flow west into the Arabian Sea.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Geography - Indian Rivers"
+      ]
+    },
+    {
+      "position": 8,
+      "questionId": "gk-09",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which body under the Indian Constitution resolves disputes relating to the election of the President and Vice President of India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supreme Court of India"
+        },
+        {
+          "id": "b",
+          "text": "Election Commission of India"
+        },
+        {
+          "id": "c",
+          "text": "Lok Sabha Secretariat"
+        },
+        {
+          "id": "d",
+          "text": "High Court of Delhi"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Under Article 71 of the Constitution, all doubts and disputes connected with Presidential or Vice-Presidential elections are decided exclusively by the Supreme Court.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Indian Polity - Judiciary"
+      ]
+    },
+    {
+      "position": 9,
+      "questionId": "gk-10",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "The Harappan inscription script remains undeciphered; in which direction was it predominantly written on seals?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Left to right"
+        },
+        {
+          "id": "b",
+          "text": "Right to left"
+        },
+        {
+          "id": "c",
+          "text": "Top to bottom in columns"
+        },
+        {
+          "id": "d",
+          "text": "Diagonal spiral"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Analysis of crowded left margins on Harappan seals indicates the script was mostly written from right to left (sometimes boustrophedon on longer lines).",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Ancient Indian History"
+      ]
+    },
+    {
+      "position": 10,
+      "questionId": "gk-11",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which international border line separates North Korea and South Korea?",
+      "options": [
+        {
+          "id": "a",
+          "text": "17th Parallel"
+        },
+        {
+          "id": "b",
+          "text": "24th Parallel"
+        },
+        {
+          "id": "c",
+          "text": "38th Parallel"
+        },
+        {
+          "id": "d",
+          "text": "49th Parallel"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "The 38th Parallel north forms the historical boundary between North and South Korea. The 49th Parallel separates much of the US and Canada.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Geography - International Boundaries"
+      ]
+    },
+    {
+      "position": 11,
+      "questionId": "gk-12",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "In economics, what does the Lorenz Curve graphically represent?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inflation versus unemployment trade-off"
+        },
+        {
+          "id": "b",
+          "text": "Tax rate versus revenue collected"
+        },
+        {
+          "id": "c",
+          "text": "Supply versus demand equilibrium"
+        },
+        {
+          "id": "d",
+          "text": "Income or wealth inequality within a population"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "The Lorenz curve plots cumulative share of income against cumulative share of population and is used to derive the Gini coefficient.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Indian Economy - Welfare Economics"
+      ]
+    },
+    {
+      "position": 12,
+      "questionId": "gk-13",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which Mughal emperor commissioned the construction of Fatehpur Sikri and established the Ibadat Khana for interfaith philosophical discussions?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Akbar"
+        },
+        {
+          "id": "b",
+          "text": "Humayun"
+        },
+        {
+          "id": "c",
+          "text": "Jahangir"
+        },
+        {
+          "id": "d",
+          "text": "Shah Jahan"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Akbar built Fatehpur Sikri near Agra in the 1570s and founded the Ibadat Khana (House of Worship) there in 1575.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Medieval Indian History"
+      ]
+    },
+    {
+      "position": 13,
+      "questionId": "gk-14",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which hormone produced by the adrenal medulla prepares the human body for rapid 'fight-or-flight' responses by increasing heart rate and blood glucose?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thyroxine"
+        },
+        {
+          "id": "b",
+          "text": "Adrenaline"
+        },
+        {
+          "id": "c",
+          "text": "Melatonin"
+        },
+        {
+          "id": "d",
+          "text": "Aldosterone"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Adrenaline (epinephrine) boosts heart rate, dilates airways, and mobilises glucose during acute stress.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "General Science - Human Biology"
+      ]
+    },
+    {
+      "position": 14,
+      "questionId": "gk-15",
+      "type": "single_choice",
+      "sectionId": "general-knowledge",
+      "prompt": "Which neighbouring country of India shares a currency unit called the Ngultrum, which is pegged at par with the Indian Rupee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nepal"
+        },
+        {
+          "id": "b",
+          "text": "Maldives"
+        },
+        {
+          "id": "c",
+          "text": "Bhutan"
+        },
+        {
+          "id": "d",
+          "text": "Sri Lanka"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Bhutan's currency is the Ngultrum (BTN), pegged 1:1 with the Indian Rupee since its introduction in 1974.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "India and Neighbouring Countries"
+      ]
+    },
+    {
+      "position": 15,
+      "questionId": "eng-01",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Choose the word closest in meaning to BENIGN.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hostile"
+        },
+        {
+          "id": "b",
+          "text": "Harmless"
+        },
+        {
+          "id": "c",
+          "text": "Toxic"
+        },
+        {
+          "id": "d",
+          "text": "Severe"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Benign means gentle, kindly, or not harmful (in medicine, non-cancerous), closely matching harmless.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "easy",
+      "tags": [
+        "Vocabulary - Synonyms"
+      ]
+    },
+    {
+      "position": 16,
+      "questionId": "eng-02",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Choose the word most opposite in meaning to FRUGAL.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Extravagant"
+        },
+        {
+          "id": "b",
+          "text": "Thrifty"
+        },
+        {
+          "id": "c",
+          "text": "Economical"
+        },
+        {
+          "id": "d",
+          "text": "Prudent"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Frugal means sparing or careful with money and resources, whereas extravagant means spending excessively.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Vocabulary - Antonyms"
+      ]
+    },
+    {
+      "position": 17,
+      "questionId": "eng-03",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Select the one-word substitute for: a speech delivered without prior preparation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Epilogue"
+        },
+        {
+          "id": "b",
+          "text": "Soliloquy"
+        },
+        {
+          "id": "c",
+          "text": "Extempore"
+        },
+        {
+          "id": "d",
+          "text": "Monologue"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "An extempore speech is spoken or performed spontaneously without advance rehearsal or notes.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Vocabulary - One-Word Substitution"
+      ]
+    },
+    {
+      "position": 18,
+      "questionId": "eng-04",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Which option shows the correct spelling of the noun meaning an exact likeness or copy, or a person's living descendant?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Millenium"
+        },
+        {
+          "id": "b",
+          "text": "Milennium"
+        },
+        {
+          "id": "c",
+          "text": "Milenium"
+        },
+        {
+          "id": "d",
+          "text": "Millennium"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Millennium is spelt with double l and double n (m-i-l-l-e-n-n-i-u-m).",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Spelling"
+      ]
+    },
+    {
+      "position": 19,
+      "questionId": "eng-05",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "What does the idiom 'to break a leg' mean in theatre and everyday English?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To wish someone good luck before a performance"
+        },
+        {
+          "id": "b",
+          "text": "To cause a serious workplace injury"
+        },
+        {
+          "id": "c",
+          "text": "To withdraw from a race suddenly"
+        },
+        {
+          "id": "d",
+          "text": "To celebrate a contract cancellation"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Historically used superstitiously in theatre, 'break a leg' is an idiom wishing someone good luck.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Idioms and Phrases"
+      ]
+    },
+    {
+      "position": 20,
+      "questionId": "eng-06",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Identify the sentence that uses 'fewer' or 'less' accurately with time and money units treated as a single total.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Less than ten volunteers arrived before noon."
+        },
+        {
+          "id": "b",
+          "text": "Ten kilometres are too far to walk in less than two hours."
+        },
+        {
+          "id": "c",
+          "text": "Ten kilometres is too far to walk in less than two hours."
+        },
+        {
+          "id": "d",
+          "text": "Fewer than two hours is left before the gate closes."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Ten kilometres represents a single distance unit (takes singular verb is), and time as a total quantity uses less than.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Grammar - Quantity Expressions"
+      ]
+    },
+    {
+      "position": 21,
+      "questionId": "eng-07",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Choose the grammatically correct sentence using 'since' and 'for'.",
+      "options": [
+        {
+          "id": "a",
+          "text": "She has lived in Karnal since five years."
+        },
+        {
+          "id": "b",
+          "text": "She has lived in Karnal for five years."
+        },
+        {
+          "id": "c",
+          "text": "She is living in Karnal since five years."
+        },
+        {
+          "id": "d",
+          "text": "She lived in Karnal for 2021."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "For introduces a duration of time (five years), whereas since introduces a specific starting point (2021).",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Grammar - Prepositions of Time"
+      ]
+    },
+    {
+      "position": 22,
+      "questionId": "eng-08",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Select the option that correctly distinguishes 'emigrate' from 'immigrate'.",
+      "options": [
+        {
+          "id": "a",
+          "text": "They immigrated from their home village to Canada last year."
+        },
+        {
+          "id": "b",
+          "text": "They emigrated into Canada from their home village last year."
+        },
+        {
+          "id": "c",
+          "text": "They immigrate out of India every winter."
+        },
+        {
+          "id": "d",
+          "text": "They emigrated from India and immigrated to Canada last year."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "One emigrates from a country of origin (exiting) and immigrates to a destination country (entering).",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Vocabulary - Confusable Words"
+      ]
+    },
+    {
+      "position": 23,
+      "questionId": "eng-09",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Fill in the blanks: Despite _____ early criticism, the researcher's _____ methods eventually gained widespread acceptance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "harsh, innovative"
+        },
+        {
+          "id": "b",
+          "text": "gentle, obsolete"
+        },
+        {
+          "id": "c",
+          "text": "glowing, flawed"
+        },
+        {
+          "id": "d",
+          "text": "mild, careless"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Despite establishes contrast between harsh criticism initially and innovative methods earning later acceptance.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Sentence Completion"
+      ]
+    },
+    {
+      "position": 24,
+      "questionId": "eng-10",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Read the excerpt: Community seed banks preserve locally adapted landraces that often outperform uniform hybrids under unpredictable rainfall, though commercial yields remain higher in irrigated zones. Which statement aligns best?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Local landraces always yield more than hybrids on irrigated farms."
+        },
+        {
+          "id": "b",
+          "text": "Both local varieties and hybrids offer advantages under different farming conditions."
+        },
+        {
+          "id": "c",
+          "text": "Commercial hybrids fail completely in every region of India."
+        },
+        {
+          "id": "d",
+          "text": "Seed banks destroy traditional crop diversity."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "The passage contrasts the resilience of landraces under erratic rainfall with higher commercial yields of hybrids in irrigated areas.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Reading Comprehension"
+      ]
+    },
+    {
+      "position": 25,
+      "questionId": "eng-11",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Choose the sentence that correctly uses 'who' versus 'whom'.",
+      "options": [
+        {
+          "id": "a",
+          "text": "The scientist whom led the breeding programme retired last month."
+        },
+        {
+          "id": "b",
+          "text": "Whom do you think will win the fellowship this year?"
+        },
+        {
+          "id": "c",
+          "text": "The scientist whom the committee selected will lead the trial."
+        },
+        {
+          "id": "d",
+          "text": "To who should we address the revised budget request?"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Whom is the object pronoun (the committee selected him/her), so 'whom the committee selected' is correct.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Grammar - Relative Pronouns"
+      ]
+    },
+    {
+      "position": 26,
+      "questionId": "eng-12",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "What does the idiom 'to steal someone's thunder' mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To interrupt a weather broadcast"
+        },
+        {
+          "id": "b",
+          "text": "To criticise an opponent's speech harshly"
+        },
+        {
+          "id": "c",
+          "text": "To hide quietly during a thunderstorm"
+        },
+        {
+          "id": "d",
+          "text": "To take credit for or preempt someone else's idea or success"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "To steal someone's thunder means diverting attention or praise from another person's achievement by claiming or announcing it first.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Idioms and Usage"
+      ]
+    },
+    {
+      "position": 27,
+      "questionId": "eng-13",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Identify the sentence that correctly applies the 'no sooner ... than' structure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "No sooner had the seeds germinated than unseasonal frost damaged the plot."
+        },
+        {
+          "id": "b",
+          "text": "No sooner had the seeds germinated when unseasonal frost damaged the plot."
+        },
+        {
+          "id": "c",
+          "text": "No sooner the seeds germinated than unseasonal frost damaged the plot."
+        },
+        {
+          "id": "d",
+          "text": "No sooner did the seeds germinated than unseasonal frost damaged the plot."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "No sooner requires subject-auxiliary inversion (had the seeds germinated) and pairs strictly with than.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Grammar - Inversion"
+      ]
+    },
+    {
+      "position": 28,
+      "questionId": "eng-14",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Select the correct indirect speech for: She asked him, 'Are you attending the soil workshop tomorrow?'",
+      "options": [
+        {
+          "id": "a",
+          "text": "She asked him whether he is attending the soil workshop tomorrow."
+        },
+        {
+          "id": "b",
+          "text": "She asked him whether he was attending the soil workshop the next day."
+        },
+        {
+          "id": "c",
+          "text": "She asked him that if he was attending the soil workshop the next day."
+        },
+        {
+          "id": "d",
+          "text": "She told him whether he was attending the soil workshop yesterday."
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Yes/no questions convert using whether/if, present continuous backshifts to past continuous (was attending), and tomorrow becomes the next day.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Grammar - Reported Speech"
+      ]
+    },
+    {
+      "position": 29,
+      "questionId": "eng-15",
+      "type": "single_choice",
+      "sectionId": "english",
+      "prompt": "Arrange the clauses into a coherent sentence: (P) by monitoring soil moisture remotely (Q) wireless sensor networks (R) enable farmers to schedule irrigation precisely (S) and cut unnecessary pumping costs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "P-R-S-Q"
+        },
+        {
+          "id": "b",
+          "text": "R-S-Q-P"
+        },
+        {
+          "id": "c",
+          "text": "Q-P-R-S"
+        },
+        {
+          "id": "d",
+          "text": "S-Q-R-P"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Subject Q (wireless sensor networks), modifier P (by monitoring soil moisture remotely), main verb R, and result S create the smoothest flow.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Writing Skills - Sentence Rearrangement"
+      ]
+    },
+    {
+      "position": 30,
+      "questionId": "ga-01",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which apex autonomous organisation under the Department of Agricultural Research and Education coordinates agricultural education and research across India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ICAR"
+        },
+        {
+          "id": "b",
+          "text": "FSSAI"
+        },
+        {
+          "id": "c",
+          "text": "TRIFED"
+        },
+        {
+          "id": "d",
+          "text": "SPICES BOARD"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "The Indian Council of Agricultural Research (ICAR), established in 1929 and headquartered in New Delhi, coordinates agricultural research and education.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "easy",
+      "tags": [
+        "Institutions - ICAR"
+      ]
+    },
+    {
+      "position": 31,
+      "questionId": "ga-02",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "In India's agricultural calendar, which term refers to the practice of growing a second crop quickly using residual moisture after harvesting a preceding crop, without relying on full irrigation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Monocropping"
+        },
+        {
+          "id": "b",
+          "text": "Relay or paira cropping"
+        },
+        {
+          "id": "c",
+          "text": "Hydroponics"
+        },
+        {
+          "id": "d",
+          "text": "Ratoon cropping"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Paira/utera (relay) cropping broadcasts the next crop (such as lentil or linseed) in standing paddy before harvest to use residual soil moisture.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Agronomic Principles"
+      ]
+    },
+    {
+      "position": 32,
+      "questionId": "ga-03",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Where is the headquarters of the International Institute of Tropical Agriculture (IITA), focused on sub-Saharan African food crops like cassava, yam, and cowpea?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cali, Colombia"
+        },
+        {
+          "id": "b",
+          "text": "Colombo, Sri Lanka"
+        },
+        {
+          "id": "c",
+          "text": "Ibadan, Nigeria"
+        },
+        {
+          "id": "d",
+          "text": "Los Banos, Philippines"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "IITA is headquartered in Ibadan, Nigeria. CIAT is in Cali, Colombia; IWMI in Colombo, Sri Lanka; and IRRI in the Philippines.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "International Organisations - IITA"
+      ]
+    },
+    {
+      "position": 33,
+      "questionId": "ga-04",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Where is the headquarters of the International Center for Tropical Agriculture (CIAT), well known for research on beans, cassava, and tropical forages?",
+      "options": [
+        {
+          "id": "a",
+          "text": "El Batan, Mexico"
+        },
+        {
+          "id": "b",
+          "text": "Hyderabad, India"
+        },
+        {
+          "id": "c",
+          "text": "Beirut, Lebanon"
+        },
+        {
+          "id": "d",
+          "text": "Cali, Colombia"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "CIAT (now part of the Alliance of Bioversity International and CIAT) is headquartered in Cali, Colombia.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "International Organisations - CIAT"
+      ]
+    },
+    {
+      "position": 34,
+      "questionId": "ga-05",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which soil test parameter indicates the relative acidity or alkalinity of agricultural soil on a 0 to 14 scale?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soil pH"
+        },
+        {
+          "id": "b",
+          "text": "Electrical conductivity"
+        },
+        {
+          "id": "c",
+          "text": "Bulk density"
+        },
+        {
+          "id": "d",
+          "text": "Cation exchange capacity"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Soil pH measures hydrogen ion activity; electrical conductivity measures soil salinity.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "easy",
+      "tags": [
+        "Soil Testing and Fertility"
+      ]
+    },
+    {
+      "position": 35,
+      "questionId": "ga-06",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which major bacterial disease of citrus produces raised, corky, water-soaked lesions surrounded by yellow halos on leaves, twigs, and fruits?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Citrus tristeza virus"
+        },
+        {
+          "id": "b",
+          "text": "Citrus canker"
+        },
+        {
+          "id": "c",
+          "text": "Powdery mildew"
+        },
+        {
+          "id": "d",
+          "text": "Downy mildew"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Citrus canker is caused by the bacterium Xanthomonas citri subsp. citri and is spread largely by wind-driven rain and leaf miners.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Crop Diseases - Citrus"
+      ]
+    },
+    {
+      "position": 36,
+      "questionId": "ga-07",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which common grassy weed closely mimics wheat seedlings in early growth stages and has developed herbicide resistance in parts of northwest India?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eichhornia crassipes"
+        },
+        {
+          "id": "b",
+          "text": "Lantana camara"
+        },
+        {
+          "id": "c",
+          "text": "Phalaris minor"
+        },
+        {
+          "id": "d",
+          "text": "Cuscuta reflexa"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Phalaris minor (little seed canary grass or gulli danda) is a major mimicry weed of wheat in the Indo-Gangetic plains.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Weed Management"
+      ]
+    },
+    {
+      "position": 37,
+      "questionId": "ga-08",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "In fisheries science, which freshwater fish species belongs to the Indian Major Carps (IMCs) group widely cultured in composite fish farming?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hilsa"
+        },
+        {
+          "id": "b",
+          "text": "Mackerel"
+        },
+        {
+          "id": "c",
+          "text": "Oil sardine"
+        },
+        {
+          "id": "d",
+          "text": "Catla"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "The three Indian Major Carps are Catla (surface feeder), Rohu (column feeder), and Mrigal (bottom feeder). Hilsa, mackerel, and sardine are marine/anadromous.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Fisheries - Freshwater"
+      ]
+    },
+    {
+      "position": 38,
+      "questionId": "ga-09",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "What is the primary purpose of designing women-friendly ergonomic farm tools such as lightweight wheel hoes and twin-wheel seeders?",
+      "options": [
+        {
+          "id": "a",
+          "text": "To reduce drudgery, musculoskeletal strain, and energy expenditure during field tasks"
+        },
+        {
+          "id": "b",
+          "text": "To double diesel consumption in smallholdings"
+        },
+        {
+          "id": "c",
+          "text": "To eliminate the need for any seedbed preparation"
+        },
+        {
+          "id": "d",
+          "text": "To restrict manual weeding exclusively to night hours"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Ergonomic farm equipment matches anthropometric dimensions and reduces physiological fatigue, improving efficiency and safety for farm workers.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Farm Machinery and Ergonomics"
+      ]
+    },
+    {
+      "position": 39,
+      "questionId": "ga-10",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which plant breeding method involves repeatedly backcrossing a hybrid progeny to a recurrent parent to transfer a specific desired gene such as disease resistance?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mass selection"
+        },
+        {
+          "id": "b",
+          "text": "Backcross breeding"
+        },
+        {
+          "id": "c",
+          "text": "Pure-line selection"
+        },
+        {
+          "id": "d",
+          "text": "Clonal propagation"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Backcross breeding transfers one or a few desirable traits into an otherwise adapted elite variety while recovering the recurrent parent's genome.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Principles of Plant Breeding"
+      ]
+    },
+    {
+      "position": 40,
+      "questionId": "ga-11",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "In dryland farming, which soil-moisture conservation technique covers the soil surface with straw, crop residues, or plastic film to cut evaporation and suppress weeds?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deep flooding"
+        },
+        {
+          "id": "b",
+          "text": "Puddling"
+        },
+        {
+          "id": "c",
+          "text": "Mulching"
+        },
+        {
+          "id": "d",
+          "text": "Excessive inversion tillage"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Mulching shades the soil surface, reduces evaporative water loss, moderates soil temperature, and controls weed emergence.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Dryland Farming"
+      ]
+    },
+    {
+      "position": 41,
+      "questionId": "ga-12",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which statutory authority headquartered in New Delhi registers new, extant, and farmers' plant varieties under the 2001 Act?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Directorate of Plant Protection, Quarantine and Storage"
+        },
+        {
+          "id": "b",
+          "text": "National Biodiversity Authority"
+        },
+        {
+          "id": "c",
+          "text": "Commission for Agricultural Costs and Prices"
+        },
+        {
+          "id": "d",
+          "text": "Protection of Plant Varieties and Farmers' Rights Authority"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "The PPV&FR Authority (headquartered at NASC Complex, New Delhi) oversees variety registration, DUS testing, and Plant Genome Saviour Awards.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Regulatory Bodies - PPV&FR Authority"
+      ]
+    },
+    {
+      "position": 42,
+      "questionId": "ga-13",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "In poultry and duckery production, what key advantage does Khaki Campbell duck farming offer over typical local chickens in wetland areas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "High annual egg-laying capacity and strong adaptability to marshy foraging habitats"
+        },
+        {
+          "id": "b",
+          "text": "Zero requirement for drinking water during laying cycles"
+        },
+        {
+          "id": "c",
+          "text": "Inability to lay eggs beyond the first month"
+        },
+        {
+          "id": "d",
+          "text": "Complete immunity to every viral pathogen"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Khaki Campbell is a prolific layer duck breed well suited to integrated rice-duck and wetland farming systems.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Animal Science - Duckery"
+      ]
+    },
+    {
+      "position": 43,
+      "questionId": "ga-14",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which agro-meteorological instrument measures the rate of evaporation from an open water surface to assist in irrigation scheduling?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anemometer"
+        },
+        {
+          "id": "b",
+          "text": "USWB Class A open pan evaporimeter"
+        },
+        {
+          "id": "c",
+          "text": "Barometer"
+        },
+        {
+          "id": "d",
+          "text": "Pyrheliometer"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "An open pan evaporimeter measures free-water evaporation. Anemometers measure wind speed and barometers measure atmospheric pressure.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Agro-Meteorology"
+      ]
+    },
+    {
+      "position": 44,
+      "questionId": "ga-15",
+      "type": "single_choice",
+      "sectionId": "general-agriculture",
+      "prompt": "Which official Indian policy instrument recommends Minimum Support Prices (MSPs) for 22 mandated crops before Cabinet approval?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NITI Aayog"
+        },
+        {
+          "id": "b",
+          "text": "Reserve Bank of India"
+        },
+        {
+          "id": "c",
+          "text": "Commission for Agricultural Costs and Prices"
+        },
+        {
+          "id": "d",
+          "text": "Food Corporation of India"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "The Commission for Agricultural Costs and Prices (CACP) recommends MSPs based on production costs, demand-supply, and market trends.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Agricultural Price Policy"
+      ]
+    },
+    {
+      "position": 45,
+      "questionId": "qa-01",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the value of 2.5 multiplied by 1.6, plus 3.2 divided by 0.8?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "7.5"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "2.5 x 1.6 = 4 and 3.2 / 0.8 = 4. Summing both gives 8.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "easy",
+      "tags": [
+        "Decimals and Computation"
+      ]
+    },
+    {
+      "position": 46,
+      "questionId": "qa-02",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "If the price of cooking oil falls by 20 percent, by what percentage can a household increase its consumption without raising total expenditure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 percent"
+        },
+        {
+          "id": "b",
+          "text": "20 percent"
+        },
+        {
+          "id": "c",
+          "text": "16.67 percent"
+        },
+        {
+          "id": "d",
+          "text": "30 percent"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Required increase = [20 / (100 - 20)] x 100 = 25 percent.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Percentage"
+      ]
+    },
+    {
+      "position": 47,
+      "questionId": "qa-03",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the mean proportional between 16 and 49?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "32"
+        },
+        {
+          "id": "c",
+          "text": "28"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Mean proportional = sqrt(16 x 49) = 4 x 7 = 28.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Ratio and Proportion"
+      ]
+    },
+    {
+      "position": 48,
+      "questionId": "qa-04",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "Simplify the expression (sqrt(7) + sqrt(5)) multiplied by (sqrt(7) - sqrt(5)).",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "35"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Using (a + b)(a - b) = a^2 - b^2 gives 7 - 5 = 2.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "medium",
+      "tags": [
+        "Elementary Surds"
+      ]
+    },
+    {
+      "position": 49,
+      "questionId": "qa-05",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the average of the first 10 positive integers (1 through 10)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5.5"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "6.5"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "a"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Sum = 10 x 11 / 2 = 55. Average = 55 / 10 = 5.5.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Averages"
+      ]
+    },
+    {
+      "position": 50,
+      "questionId": "qa-06",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the difference between compound interest (compounded annually) and simple interest on Rs 8,000 for 2 years at 5 percent per annum?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rs 15"
+        },
+        {
+          "id": "b",
+          "text": "Rs 20"
+        },
+        {
+          "id": "c",
+          "text": "Rs 25"
+        },
+        {
+          "id": "d",
+          "text": "Rs 40"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "For 2 years, CI - SI = P x (r/100)^2 = 8000 x (0.05)^2 = Rs 20.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Interest - CI vs SI"
+      ]
+    },
+    {
+      "position": 51,
+      "questionId": "qa-07",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "If the cost price of 15 articles equals the selling price of 12 articles, what is the profit percentage?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 percent"
+        },
+        {
+          "id": "b",
+          "text": "30 percent"
+        },
+        {
+          "id": "c",
+          "text": "25 percent"
+        },
+        {
+          "id": "d",
+          "text": "15 percent"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Profit = (15 - 12) / 12 x 100 = 3/12 x 100 = 25 percent.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Profit and Loss"
+      ]
+    },
+    {
+      "position": 52,
+      "questionId": "qa-08",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "In a partnership, A invests Rs 30,000 for 12 months, B invests Rs 45,000 for 8 months, and C invests Rs 60,000 for 6 months. If total profit is Rs 42,000, what is C's share?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rs 12,000"
+        },
+        {
+          "id": "b",
+          "text": "Rs 16,000"
+        },
+        {
+          "id": "c",
+          "text": "Rs 10,500"
+        },
+        {
+          "id": "d",
+          "text": "Rs 14,000"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "All three investment-time products equal 3,60,000 (ratio 1:1:1), so each partner receives Rs 14,000.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Partnership Business"
+      ]
+    },
+    {
+      "position": 53,
+      "questionId": "qa-09",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "In what ratio must tea costing Rs 60 per kg be mixed with tea costing Rs 80 per kg to produce a mixture worth Rs 68 per kg?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 : 2"
+        },
+        {
+          "id": "b",
+          "text": "2 : 3"
+        },
+        {
+          "id": "c",
+          "text": "4 : 3"
+        },
+        {
+          "id": "d",
+          "text": "5 : 4"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "By alligation: (80 - 68) : (68 - 60) = 12 : 8 = 3 : 2.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Mixture and Alligation"
+      ]
+    },
+    {
+      "position": 54,
+      "questionId": "qa-10",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "A cyclist covers the first half of a journey at 40 km/h and the second half of the same distance at 60 km/h. What is the average speed for the entire journey?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 km/h"
+        },
+        {
+          "id": "b",
+          "text": "48 km/h"
+        },
+        {
+          "id": "c",
+          "text": "46 km/h"
+        },
+        {
+          "id": "d",
+          "text": "52 km/h"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "For equal distances, average speed = 2ab / (a + b) = (2 x 40 x 60) / 100 = 48 km/h.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "hard",
+      "tags": [
+        "Time and Distance"
+      ]
+    },
+    {
+      "position": 55,
+      "questionId": "qa-11",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "If 12 workers can build a storage shed in 15 days, how many days will 18 workers take working at the same rate?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 days"
+        },
+        {
+          "id": "b",
+          "text": "12 days"
+        },
+        {
+          "id": "c",
+          "text": "10 days"
+        },
+        {
+          "id": "d",
+          "text": "8 days"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Total work = 12 x 15 = 180 worker-days. Dividing by 18 workers gives 10 days.",
+      "marksAwarded": 1,
+      "maximumMarks": 1,
+      "status": "correct",
+      "difficulty": "medium",
+      "tags": [
+        "Time and Work"
+      ]
+    },
+    {
+      "position": 56,
+      "questionId": "qa-12",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the measure of each interior angle of a regular hexagon?",
+      "options": [
+        {
+          "id": "a",
+          "text": "108 degrees"
+        },
+        {
+          "id": "b",
+          "text": "135 degrees"
+        },
+        {
+          "id": "c",
+          "text": "140 degrees"
+        },
+        {
+          "id": "d",
+          "text": "120 degrees"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "d"
+      },
+      "explanation": "Each interior angle = (n - 2) x 180 / n = (4 x 180) / 6 = 120 degrees.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Geometry - Regular Polygons"
+      ]
+    },
+    {
+      "position": 57,
+      "questionId": "qa-13",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the total surface area of a solid hemisphere of radius 7 cm (taking pi = 22/7)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "462 sq cm"
+        },
+        {
+          "id": "b",
+          "text": "308 sq cm"
+        },
+        {
+          "id": "c",
+          "text": "616 sq cm"
+        },
+        {
+          "id": "d",
+          "text": "396 sq cm"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "b"
+      },
+      "correctAnswer": {
+        "optionId": "a"
+      },
+      "explanation": "Total surface area of a solid hemisphere = 3 x pi x r^2 = 3 x (22/7) x 49 = 462 sq cm.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Mensuration - Hemisphere"
+      ]
+    },
+    {
+      "position": 58,
+      "questionId": "qa-14",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the exact value of tan(25 deg)*tan(65 deg) + sin^2(20 deg) + sin^2(70 deg)?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "c"
+      },
+      "correctAnswer": {
+        "optionId": "b"
+      },
+      "explanation": "Using complementary angles, tan(25)tan(65)=1 and sin^2(20)+cos^2(20)=1, giving 1 + 1 = 2.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Trigonometry - Complementary Angles"
+      ]
+    },
+    {
+      "position": 59,
+      "questionId": "qa-15",
+      "type": "single_choice",
+      "sectionId": "quantitative-aptitude",
+      "prompt": "What is the length of the longest straight rod that can fit inside a rectangular box (cuboid) measuring 3 m by 4 m by 12 m?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15 m"
+        },
+        {
+          "id": "b",
+          "text": "14 m"
+        },
+        {
+          "id": "c",
+          "text": "13 m"
+        },
+        {
+          "id": "d",
+          "text": "12.5 m"
+        }
+      ],
+      "selectedAnswer": {
+        "optionId": "d"
+      },
+      "correctAnswer": {
+        "optionId": "c"
+      },
+      "explanation": "Space diagonal = sqrt(3^2 + 4^2 + 12^2) = sqrt(9 + 16 + 144) = sqrt(169) = 13 m.",
+      "marksAwarded": -0.25,
+      "maximumMarks": 1,
+      "status": "incorrect",
+      "difficulty": "hard",
+      "tags": [
+        "Mensuration - Cuboid"
+      ]
+    }
+  ]
+}

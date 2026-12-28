@@ -1,0 +1,2328 @@
+{
+  "date": "2026-12-25",
+  "title": "Prelims Revision Digest - 25 December 2026",
+  "subtitle": "ICAR-ASRB Centralized Combined Examination 2026 (T-3 & T-4) | Paper-I topic-wise error review + Quant weekend plan (2-3 Jan 2027) + syllabus-linked reading | Edition 02: built from the ASRB Prelims Daily Quiz (60 Q) of 25 Dec 2026 (shared 28 Dec 2026) | Original AI-assisted revision notes - not an official ASRB/ICAR publication",
+  "file_stem": "Prelims_Revision_Digest_2026-12-25",
+  "how_to_read": "**How to read this digest (45-60 min):** (1) scan the error map and the 23-miss topic list in Sections 1-2; (2) study Focus Zone A (General Agriculture), B (GK), C (English) and D (QA formula card); (3) follow the Section 6 weekend plan for 2-3 January - 12-question drill with full solutions; (4) read the syllabus-linked items in Section 7; (5) attempt the 15-question self-test in Section 8. Facts in Sections 1-6 are revision notes; reading facts in Section 7 come from the official releases listed in Section 9.",
+  "entries": [
+    {
+      "id": "E1",
+      "label": "Edition 02 - Quiz error review, Quant weekend plan and syllabus-linked reading",
+      "added_at": "2026-12-29",
+      "blocks": [
+        [
+          "h1",
+          "1. Error map - ASRB Prelims Daily Quiz, 25 December 2026"
+        ],
+        [
+          "table",
+          [
+            [
+              "Section",
+              "Correct",
+              "Wrong",
+              "Blank",
+              "Marks",
+              "Weak topics in this attempt"
+            ],
+            [
+              "Quantitative Aptitude",
+              "7",
+              "8",
+              "0",
+              "5.00 / 15",
+              "Ratio & proportion, surds, CI-SI, alligation, regular polygon, hemisphere TSA, complementary trig, cuboid diagonal"
+            ],
+            [
+              "English",
+              "10",
+              "5",
+              "0",
+              "8.75 / 15",
+              "Vocabulary precision (synonym, antonym, one-word, confusables) + 'no sooner' inversion"
+            ],
+            [
+              "General Agriculture",
+              "12",
+              "3",
+              "0",
+              "11.25 / 15",
+              "Phalaris minor weed, Indian Major Carps, CACP and MSP"
+            ],
+            [
+              "General Knowledge",
+              "8",
+              "7",
+              "0",
+              "6.25 / 15",
+              "2026 CA (Nobel Peace, Nobel Medicine, BIMSTEC exercise) + Harappan script, 38th Parallel, Lorenz curve, Akbar"
+            ],
+            [
+              "Total",
+              "37",
+              "23",
+              "0",
+              "31.25 / 60 (52.08%)",
+              "Accuracy 61.67% (37 of 60); time 35 min 40 s; 5.75 marks lost to negative marking"
+            ]
+          ],
+          [
+            1.25,
+            0.58,
+            0.52,
+            0.48,
+            0.88,
+            2.79
+          ],
+          7.6
+        ],
+        [
+          "callout",
+          "**Score snapshot:** 31.25/60 (52.08%) | 37 correct, 23 wrong, 0 unanswered | Negative marking cost 5.75 marks (23 x 0.25) | Difficulty accuracy: Easy 5/6 (83.3%), Medium 14/22 (63.6%), Hard 18/32 (56.2%) | Pace: 35 min 40 s for 60 questions (about 35.7 s per question), inside the 36-minute test timer and close to the 36 s per question needed for a 100-question, 60-minute Prelims."
+        ],
+        [
+          "bullets",
+          [
+            "**Quantitative Aptitude (33.33%) is the main leak:** all 8 misses were attempted and wrong, and 6 of the 8 were Hard. This is a formula-recall problem, not a speed problem - five formula families cover every miss. Section 6 gives the weekend plan for 2-3 January.",
+            "**General Knowledge (41.67%) is the second leak:** 3 verified 2026 current-affairs misses (Nobel Peace, Nobel Medicine, BIMSTEC exercise) plus 4 static facts (Harappan script, 38th Parallel, Lorenz curve, Akbar). All are one-line fixes.",
+            "**General Agriculture (75%) is strong:** all three misses are stand-alone facts - a mimicry weed, the Indian Major Carps, and the body that recommends MSP. Fix them in 15 minutes in Section 3.",
+            "**English (58.33%) is mid:** the five misses are word precision (benign, frugal, extempore, emigrate/immigrate) and one inversion rule ('no sooner ... than'). Grammar accuracy on reported speech, who/whom and sentence rearrangement was good.",
+            "**Cheapest gains:** the one Easy miss was benign (Q16); several Medium/Hard misses were traps between near-neighbours (135 vs 120 degrees, 308 vs 462 sq cm, 4:3 vs 3:2, 32 vs 28). Slow down for one extra second on the final calculation step."
+          ]
+        ],
+        [
+          "small",
+          "Source: ExamForge export 'examforge-result-asrb-prelims-daily-quiz-december-25-2026-v1-2026-12-28T19-32-11.json', archived at QUIZ_SYSTEM/daily_quiz_results/2026-12-25_asrb_prelims_daily_quiz.json. This is a full-subject daily quiz, not one of the 101 syllabus topic tests; it does not change progress.json."
+        ],
+        [
+          "pagebreak"
+        ],
+        [
+          "h1",
+          "2. Topic-wise error list - all 23 misses in one place"
+        ],
+        [
+          "callout",
+          "**How to use this table:** cover the last three columns, read the question topic, say the correct answer and the reason aloud, then check. Every row maps to a focus zone later in this PDF (Sections 3-6)."
+        ],
+        [
+          "table",
+          [
+            [
+              "Section",
+              "Q",
+              "Topic",
+              "Your answer",
+              "Correct answer",
+              "One-line fix"
+            ],
+            [
+              "GK",
+              "3",
+              "2026 CA - Nobel Peace",
+              "Maria Ressa",
+              "Navi Pillay",
+              "South African jurist; 2026 Nobel Peace Prize for peace and international law"
+            ],
+            [
+              "GK",
+              "4",
+              "2026 CA - BIMSTEC exercise",
+              "Visakhapatnam",
+              "Sri Vijaya Puram",
+              "Maiden BIMSTEC maritime security exercise, 30 Oct-3 Nov 2026, at A&N Command"
+            ],
+            [
+              "GK",
+              "5",
+              "2026 CA - Medicine Nobel",
+              "mRNA vaccine modification",
+              "Optogenetics / light-gated ion channels",
+              "Deisseroth, Hegemann and Nagel; optogenetics"
+            ],
+            [
+              "GK",
+              "10",
+              "Harappan script",
+              "Diagonal spiral",
+              "Right to left",
+              "Left-crowded seals; boustrophedon on some longer lines"
+            ],
+            [
+              "GK",
+              "11",
+              "International boundaries",
+              "17th Parallel",
+              "38th Parallel",
+              "Koreas = 38th; Vietnam = 17th; US-Canada = 49th"
+            ],
+            [
+              "GK",
+              "12",
+              "Welfare economics",
+              "Supply-demand equilibrium",
+              "Income / wealth inequality",
+              "Lorenz curve plots cumulative shares; Gini derived from it"
+            ],
+            [
+              "GK",
+              "13",
+              "Mughal history",
+              "Shah Jahan",
+              "Akbar",
+              "Fatehpur Sikri and Ibadat Khana (1575) are Akbar's"
+            ],
+            [
+              "English",
+              "16",
+              "Synonym - benign",
+              "Severe",
+              "Harmless",
+              "Benign = gentle, kindly, not harmful; in medicine, non-cancerous"
+            ],
+            [
+              "English",
+              "17",
+              "Antonym - frugal",
+              "Economical",
+              "Extravagant",
+              "Frugal = thrifty; economical and prudent are synonyms, not opposites"
+            ],
+            [
+              "English",
+              "18",
+              "One-word substitution",
+              "Epilogue",
+              "Extempore",
+              "Extempore = speech without preparation; epilogue = concluding part"
+            ],
+            [
+              "English",
+              "23",
+              "Confusable words",
+              "emigrated into Canada",
+              "emigrated from India and immigrated to Canada",
+              "Emigrate FROM origin; immigrate TO destination"
+            ],
+            [
+              "English",
+              "28",
+              "Grammar - inversion",
+              "No sooner the seeds germinated than...",
+              "No sooner had the seeds germinated than...",
+              "No sooner + had + subject + V3 + than"
+            ],
+            [
+              "Gen. Agriculture",
+              "37",
+              "Weed management",
+              "Cuscuta reflexa",
+              "Phalaris minor",
+              "Little seed canary grass mimics wheat; Cuscuta is a stem parasite"
+            ],
+            [
+              "Gen. Agriculture",
+              "38",
+              "Freshwater fisheries",
+              "Hilsa",
+              "Catla",
+              "IMC = Catla (surface), Rohu (column), Mrigal (bottom); Hilsa is anadromous"
+            ],
+            [
+              "Gen. Agriculture",
+              "45",
+              "Agricultural price policy",
+              "Food Corporation of India",
+              "CACP",
+              "CACP recommends MSP; CCEA approves; FCI procures and holds stocks"
+            ],
+            [
+              "QA",
+              "48",
+              "Ratio and proportion",
+              "32",
+              "28",
+              "Mean proportional = sqrt(16 x 49) = 4 x 7 = 28"
+            ],
+            [
+              "QA",
+              "49",
+              "Elementary surds",
+              "4",
+              "2",
+              "(sqrt7 + sqrt5)(sqrt7 - sqrt5) = 7 - 5 = 2"
+            ],
+            [
+              "QA",
+              "51",
+              "Interest - CI vs SI",
+              "Rs 40",
+              "Rs 20",
+              "CI - SI for 2 years = P(r/100)^2 = 8000 x 0.0025 = Rs 20"
+            ],
+            [
+              "QA",
+              "54",
+              "Mixture and alligation",
+              "4 : 3",
+              "3 : 2",
+              "(80 - 68) : (68 - 60) = 12 : 8 = 3 : 2"
+            ],
+            [
+              "QA",
+              "57",
+              "Regular polygons",
+              "135 degrees",
+              "120 degrees",
+              "Hexagon interior = (6 - 2) x 180 / 6 = 120; 135 is the octagon"
+            ],
+            [
+              "QA",
+              "58",
+              "Mensuration - hemisphere",
+              "308 sq cm",
+              "462 sq cm",
+              "Solid hemisphere TSA = 3 pi r^2; 308 = 2 pi r^2 is curved area only"
+            ],
+            [
+              "QA",
+              "59",
+              "Complementary trigonometry",
+              "0",
+              "2",
+              "tan25 tan65 = 1; sin^2 20 + sin^2 70 = 1; total 2"
+            ],
+            [
+              "QA",
+              "60",
+              "Mensuration - cuboid",
+              "12.5 m",
+              "13 m",
+              "Space diagonal = sqrt(3^2 + 4^2 + 12^2) = sqrt169 = 13"
+            ]
+          ],
+          [
+            0.72,
+            0.25,
+            1.06,
+            1.19,
+            1.23,
+            1.55
+          ],
+          6.9
+        ],
+        [
+          "note",
+          "Count check: GK 7 + English 5 + General Agriculture 3 + QA 8 = 23 misses. There were no blank answers. The 23 misses cost 5.75 marks; converting just the 8 formula-based QA misses would have added 8 marks and raised the score from 31.25 to 39.25 before any other change."
+        ],
+        [
+          "h1",
+          "3. Focus Zone A - General Agriculture: three clean facts to lock"
+        ],
+        [
+          "callout",
+          "**Why this zone:** 12 of 15 General Agriculture questions were correct (75%, the strongest section). The 3 misses are all stand-alone facts that can be fixed in one 15-minute pass: one weed, one fish group and one price-policy body. The rest of the section adds the immediate neighbours likely to be asked next."
+        ],
+        [
+          "h2",
+          "3.1 Weed management - mimicry, parasite and aquatic weeds"
+        ],
+        [
+          "table",
+          [
+            [
+              "Weed",
+              "Scientific name",
+              "Host / habitat",
+              "Identification hook"
+            ],
+            [
+              "Little seed canary grass (gulli danda)",
+              "Phalaris minor",
+              "Wheat",
+              "Grassy seedling closely mimics wheat in early stages; major problem in north-west India; has developed herbicide resistance (for example to isoproturon)"
+            ],
+            [
+              "Dodder",
+              "Cuscuta reflexa",
+              "Broadleaf crops; total stem parasite",
+              "Yellow, leafless twining stems; no true roots at maturity; haustoria draw food from host"
+            ],
+            [
+              "Water hyacinth",
+              "Eichhornia crassipes",
+              "Free-floating aquatic",
+              "Bulbous air-filled leaf stalks; violet flowers; rapid vegetative spread; chokes water bodies"
+            ],
+            [
+              "Lantana",
+              "Lantana camara",
+              "Wasteland, forest edges, plantations",
+              "Invasive prickly shrub; allelopathic; clusters of pink/yellow flowers; toxic unripe berries"
+            ],
+            [
+              "Wild oat",
+              "Avena fatua",
+              "Wheat and barley",
+              "Another grassy mimic; loose open panicle; spikelets with bent awns"
+            ],
+            [
+              "Bathua",
+              "Chenopodium album",
+              "Wheat, mustard, vegetables",
+              "Broadleaf winter weed; young leaves eaten as a leafy vegetable"
+            ],
+            [
+              "Purple nutsedge",
+              "Cyperus rotundus",
+              "Crops and fallow land",
+              "Sedge, not a grass; triangular stem; persistent underground tubers"
+            ],
+            [
+              "Barnyard grass",
+              "Echinochloa crus-galli",
+              "Rice",
+              "Grassy mimic in paddy; tillers close to the rice plant; large open panicle"
+            ]
+          ],
+          [
+            1.05,
+            1.05,
+            1.3,
+            2.55
+          ],
+          7.4
+        ],
+        [
+          "note",
+          "Quiz trap: Cuscuta is a parasitic weed, not a wheat mimic. The wheat mimic with herbicide resistance in north-west India is Phalaris minor. In one-line form: Phalaris = wheat mimic; Cuscuta = stem parasite; Eichhornia = aquatic; Lantana = invasive shrub."
+        ],
+        [
+          "h2",
+          "3.2 Fisheries - Indian Major Carps and the look-alike options"
+        ],
+        [
+          "table",
+          [
+            [
+              "Species / group",
+              "Common name",
+              "Type / feeding niche",
+              "Exam hook"
+            ],
+            [
+              "Catla catla",
+              "Catla",
+              "Indian Major Carp; surface feeder",
+              "Largest IMC; big head, upturned mouth; the quiz answer to 'which is an IMC?'"
+            ],
+            [
+              "Labeo rohita",
+              "Rohu",
+              "Indian Major Carp; column feeder",
+              "Most cultured IMC; prized table fish"
+            ],
+            [
+              "Cirrhinus mrigala",
+              "Mrigal",
+              "Indian Major Carp; bottom feeder",
+              "Detritus feeder; completes the three IMC"
+            ],
+            [
+              "Tenualosa ilisha",
+              "Hilsa",
+              "Anadromous (sea to river for spawning)",
+              "Marine/river migrant; NOT an IMC - your quiz choice"
+            ],
+            [
+              "Rastrelliger spp.",
+              "Mackerel",
+              "Marine pelagic",
+              "Short-lived, fast-growing marine fish"
+            ],
+            [
+              "Sardinella longiceps",
+              "Oil sardine",
+              "Marine pelagic",
+              "Plankton feeder along the south-west coast"
+            ],
+            [
+              "Ctenopharyngodon idella",
+              "Grass carp",
+              "Exotic carp; weed/plant feeder",
+              "One of the three exotic carps in composite culture"
+            ],
+            [
+              "Hypophthalmichthys molitrix",
+              "Silver carp",
+              "Exotic carp; surface phytoplankton feeder",
+              "Efficient filter feeder"
+            ],
+            [
+              "Cyprinus carpio",
+              "Common carp",
+              "Exotic carp; bottom omnivore",
+              "Hardy; widely cultured across India"
+            ]
+          ],
+          [
+            1.25,
+            0.85,
+            1.65,
+            2.2
+          ],
+          7.5
+        ],
+        [
+          "note",
+          "Composite fish culture uses six species: three Indian Major Carps (Catla, Rohu, Mrigal) plus three exotic carps (grass carp, silver carp, common carp). Feeding zones: Catla surface, Rohu column, Mrigal bottom. The three IMC names are a must-memorise sequence."
+        ],
+        [
+          "h2",
+          "3.3 Agricultural price policy - who does what"
+        ],
+        [
+          "table",
+          [
+            [
+              "Body",
+              "Role",
+              "Trap check"
+            ],
+            [
+              "Commission for Agricultural Costs and Prices (CACP)",
+              "Attached office of the Ministry of Agriculture & Farmers Welfare; recommends Minimum Support Prices (MSP) for 22 mandated crops and a Fair and Remunerative Price (FRP) for sugarcane",
+              "Advisory/recommending body, not the final approver and not the procuring agency"
+            ],
+            [
+              "Cabinet Committee on Economic Affairs (CCEA)",
+              "Approves MSP and FRP on the recommendation of CACP",
+              "Final decision is with the Cabinet, not with CACP acting alone"
+            ],
+            [
+              "Food Corporation of India (FCI)",
+              "Public sector procurement agency; buys foodgrains at MSP, maintains buffer stocks and moves grain for the public distribution system",
+              "Executes procurement; does NOT recommend MSP - your quiz error"
+            ],
+            [
+              "NITI Aayog",
+              "Policy think tank; provides policy inputs",
+              "Not the MSP-recommending body"
+            ],
+            [
+              "Reserve Bank of India (RBI)",
+              "Monetary policy and inflation control",
+              "Repo rate, CRR and SLR are RBI; MSP is agricultural price policy"
+            ]
+          ],
+          [
+            1.45,
+            2.35,
+            2.15
+          ],
+          7.6
+        ],
+        [
+          "bullets",
+          [
+            "**MSP coverage:** 22 mandated crops - 14 kharif, 6 rabi and 2 commercial crops (jute and copra); sugarcane has a separate FRP, not an MSP.",
+            "**Sequence to remember:** CACP recommends -> CCEA approves -> FCI and State agencies procure.",
+            "**Nearby facts likely next:** MSP is announced before the sowing season of the crop; PM-AASHA is a price-support umbrella scheme; procurement is mainly for wheat, paddy and a few other crops, not every crop at MSP."
+          ]
+        ],
+        [
+          "h2",
+          "3.4 Around the syllabus - quick recall"
+        ],
+        [
+          "table",
+          [
+            [
+              "Prompt",
+              "Answer"
+            ],
+            [
+              "ICAR - year established and headquarters",
+              "1929; New Delhi (Pusa)"
+            ],
+            [
+              "Authority that registers plant varieties under the 2001 Act",
+              "Protection of Plant Varieties and Farmers' Rights Authority, New Delhi"
+            ],
+            [
+              "Directorate that enforces plant quarantine at ports",
+              "DPPQ&S, Faridabad (Haryana)"
+            ],
+            [
+              "Body under the Biological Diversity Act 2002",
+              "National Biodiversity Authority (NBA), Chennai"
+            ],
+            [
+              "Food safety regulator under the FSS Act 2006",
+              "FSSAI, New Delhi"
+            ],
+            [
+              "Headquarters of IITA and CIAT",
+              "IITA - Ibadan, Nigeria; CIAT - Cali, Colombia"
+            ],
+            [
+              "ICAR freshwater and marine fisheries institutes",
+              "ICAR-CIFA - Bhubaneswar; ICAR-CMFRI - Kochi; ICAR-CIFT - Kochi"
+            ],
+            [
+              "ICAR brackishwater aquaculture institute",
+              "ICAR-CIBA, Chennai"
+            ]
+          ],
+          [
+            2.55,
+            3.4
+          ],
+          7.8
+        ],
+        [
+          "h1",
+          "4. Focus Zone B - General Knowledge: static mapping + verified 2026 current affairs"
+        ],
+        [
+          "callout",
+          "**Why this zone:** GK was the weakest section (8/15, 41.67%). Three misses were 2026 current affairs; four were static facts spread across ancient history, boundaries, medieval history and welfare economics. This zone gives the exact mapping plus the neighbouring facts likely to be asked next."
+        ],
+        [
+          "h2",
+          "4.1 Harappan Civilisation - script, seals and sites"
+        ],
+        [
+          "bullets",
+          [
+            "**Script:** still undeciphered; about 400-600 signs; predominantly written **right to left**. On longer lines some inscriptions are **boustrophedon** (alternate lines reverse direction). The clue is crowded left margins on seals.",
+            "**Seals:** mostly made of **steatite** (soft stone, hardened by firing); usually square seals with a short inscription and an animal motif. The famous **Pashupati seal** shows a seated yogic figure surrounded by animals.",
+            "**No long texts:** no Harappan literary text or royal inscription has been found; our knowledge comes from seals, weights, pottery, ornaments, buildings and drains.",
+            "**Town planning:** grid-pattern streets, fired-brick houses, covered drains, citadel and lower town; Great Bath at Mohenjo-daro; dockyard at Lothal; water reservoirs at Dholavira."
+          ]
+        ],
+        [
+          "table",
+          [
+            [
+              "Site",
+              "Location",
+              "Signature find / fact"
+            ],
+            [
+              "Harappa",
+              "Punjab, Pakistan (on the Ravi)",
+              "Granaries, workmen's quarters, cemetery R-37; type-site of the civilisation"
+            ],
+            [
+              "Mohenjo-daro",
+              "Sindh, Pakistan (on the Indus)",
+              "Great Bath, Great Granary, Dancing Girl bronze, Priest-King steatite figure; 'Mound of the Dead'"
+            ],
+            [
+              "Dholavira",
+              "Kutch, Gujarat",
+              "Water reservoirs, the famous signboard, stone architecture; UNESCO World Heritage Site (2021)"
+            ],
+            [
+              "Lothal",
+              "Gujarat (Bhogavo river)",
+              "Dockyard, bead-making factory, fire altars; major port"
+            ],
+            [
+              "Kalibangan",
+              "Rajasthan (on the Ghaggar)",
+              "Ploughed field surface, fire altars; early Harappan remains"
+            ],
+            [
+              "Rakhigarhi",
+              "Hisar, Haryana",
+              "Largest Harappan site in India; cemetery and DNA evidence"
+            ],
+            [
+              "Banawali",
+              "Fatehabad, Haryana",
+              "Terracotta plough model; oval city layout"
+            ],
+            [
+              "Mehrgarh",
+              "Balochistan, Pakistan",
+              "Pre-Harappan farming village; early evidence of wheat, barley and cattle"
+            ]
+          ],
+          [
+            1.05,
+            1.55,
+            3.4
+          ],
+          7.7
+        ],
+        [
+          "note",
+          "Direction drill: Harappan script - right to left (boustrophedon sometimes). The quiz trap options were diagonal spiral, left-to-right and top-to-bottom columns. The crowded left margin is the standard textbook clue."
+        ],
+        [
+          "h2",
+          "4.2 International boundary lines - one-line map"
+        ],
+        [
+          "table",
+          [
+            [
+              "Line / parallel",
+              "Separates / meaning",
+              "Note"
+            ],
+            [
+              "38th Parallel",
+              "North Korea and South Korea",
+              "Armistice line of 1953; Demilitarized Zone runs near it - your quiz answer"
+            ],
+            [
+              "17th Parallel",
+              "North Vietnam and South Vietnam",
+              "Dividing line under the 1954 Geneva Accords; Vietnam was reunified in 1976 - NOT Korea"
+            ],
+            [
+              "49th Parallel",
+              "United States and Canada",
+              "Much of the long straight border between the two countries"
+            ],
+            [
+              "24th Parallel",
+              "Pakistan's claimed line in the Rann of Kutch",
+              "Claimed by Pakistan; India does not accept it as a boundary"
+            ],
+            [
+              "Durand Line",
+              "Pakistan and Afghanistan",
+              "Drawn in 1893; Afghanistan has never formally accepted it as a permanent border"
+            ],
+            [
+              "Radcliffe Line",
+              "India and Pakistan",
+              "Drawn in 1947 by Cyril Radcliffe; includes the India-Bangladesh border segment before 1971"
+            ],
+            [
+              "McMahon Line",
+              "India and China (Arunachal Pradesh sector)",
+              "Drawn at the 1914 Simla Convention; China rejects the line"
+            ],
+            [
+              "Line of Control (LoC)",
+              "India and Pakistan in Jammu & Kashmir",
+              "Ceasefire line after the 1971 war, renamed LoC in 1972"
+            ],
+            [
+              "Line of Actual Control (LAC)",
+              "India and China",
+              "Effective control line; not a mutually agreed boundary"
+            ]
+          ],
+          [
+            1.35,
+            2.1,
+            2.55
+          ],
+          7.6
+        ],
+        [
+          "note",
+          "Memory strip: Korea 38 | Vietnam 17 | US-Canada 49 | India-Pakistan 1947 (Radcliffe) | India-China 1914 (McMahon)."
+        ],
+        [
+          "h2",
+          "4.3 Mughal empire - emperor and signature project"
+        ],
+        [
+          "table",
+          [
+            [
+              "Ruler",
+              "Reign",
+              "Signature facts"
+            ],
+            [
+              "Babur",
+              "1526-1530",
+              "Founded the Mughal empire after the First Battle of Panipat (1526); wrote the Babur-nama (Chagatai Turkish); died at Agra"
+            ],
+            [
+              "Humayun",
+              "1530-1540; 1555-1556",
+              "Lost the throne to Sher Shah Suri, regained it in 1555; Humayun's Tomb (Delhi) built by Hamida Banu Begum (Haji Begum) - first garden-tomb, precursor to the Taj Mahal"
+            ],
+            [
+              "Akbar",
+              "1556-1605",
+              "Fatehpur Sikri near Agra; Ibadat Khana (1575); Din-i-Ilahi (1582); Mansabdari system; Todar Mal's land revenue (zabt/dahsala); Akbar-nama by Abul Fazl - the quiz answer"
+            ],
+            [
+              "Jahangir",
+              "1605-1627",
+              "Shalimar Bagh (Srinagar); chain of justice at Agra; Nur Jahan's influence; wrote Tuzuk-i-Jahangiri"
+            ],
+            [
+              "Shah Jahan",
+              "1628-1658",
+              "Taj Mahal (Agra), Red Fort and Jama Masjid (Delhi), Moti Masjid (Agra); Peacock Throne; golden age of Mughal architecture - your quiz choice"
+            ],
+            [
+              "Aurangzeb",
+              "1658-1707",
+              "Bibi Ka Maqbara (Aurangabad), Badshahi Mosque (Lahore); Mughal empire reached its largest extent; strict religious policy"
+            ]
+          ],
+          [
+            0.8,
+            1.05,
+            4.15
+          ],
+          7.7
+        ],
+        [
+          "note",
+          "Trap fix: Fatehpur Sikri and the Ibadat Khana belong to Akbar, not Shah Jahan. Shah Jahan is the Taj Mahal / Red Fort / Jama Masjid ruler. The Ibadat Khana was built at Fatehpur Sikri in 1575 for interfaith discussions."
+        ],
+        [
+          "h2",
+          "4.4 Welfare economics - Lorenz and its neighbours"
+        ],
+        [
+          "table",
+          [
+            [
+              "Concept",
+              "What it plots / shows",
+              "Key point"
+            ],
+            [
+              "Lorenz curve",
+              "Cumulative share of income or wealth (y-axis) against cumulative share of population (x-axis), ordered from poorest to richest",
+              "A straight 45-degree diagonal = perfect equality; the farther the curve sags below it, the greater the inequality - your quiz answer"
+            ],
+            [
+              "Gini coefficient",
+              "Area between the diagonal and the Lorenz curve, divided by the total area under the diagonal",
+              "Ranges from 0 (perfect equality) to 1 (perfect inequality); derived from the Lorenz curve"
+            ],
+            [
+              "Phillips curve",
+              "Inflation rate against unemployment rate",
+              "Short-run trade-off: lower unemployment tends to come with higher inflation"
+            ],
+            [
+              "Laffer curve",
+              "Tax revenue against tax rate",
+              "Inverted U: revenue is zero at 0% and 100% tax rates, with a maximum somewhere in between"
+            ],
+            [
+              "Kuznets curve",
+              "Inequality against per capita income",
+              "Inverted U: inequality rises in early growth and falls later"
+            ],
+            [
+              "Engel's law",
+              "Share of income spent on food as income rises",
+              "The proportion spent on food falls as income rises (not the same as Lorenz)"
+            ]
+          ],
+          [
+            1.1,
+            2.35,
+            2.5
+          ],
+          7.6
+        ],
+        [
+          "h2",
+          "4.5 Verified 2026 current affairs tested in this quiz"
+        ],
+        [
+          "table",
+          [
+            [
+              "Event",
+              "Fact to remember",
+              "Status / source"
+            ],
+            [
+              "2026 Nobel Peace Prize",
+              "Navanethem 'Navi' Pillay (South Africa), jurist and former UN High Commissioner for Human Rights; awarded for efforts to promote peace and international law. You chose Maria Ressa.",
+              "Official NobelPrize.org 2026 page; source S9"
+            ],
+            [
+              "2026 Nobel Prize in Physiology or Medicine",
+              "Karl Deisseroth, Peter Hegemann and Georg Nagel for discoveries concerning light-gated ion channels and optogenetics. You chose mRNA vaccine modification.",
+              "Official NobelPrize.org 2026 page; source S9"
+            ],
+            [
+              "2026 Nobel Prize in Physics",
+              "Francis Halzen for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy astrophysical neutrinos (answered correctly).",
+              "Official NobelPrize.org 2026 page; source S9"
+            ],
+            [
+              "India-EU Free Trade Agreement",
+              "Signed on 16 December 2026 in Brussels, Belgium; negotiations had concluded on 27 January 2026 (answered correctly).",
+              "EU Council release 9 Dec 2026; MEA/PIB briefing 16 Dec 2026; source S10"
+            ],
+            [
+              "BIMSTEC Maritime Security Exercise 2026",
+              "First such exercise held 30 October-3 November 2026 at Sri Vijaya Puram, Andaman and Nicobar Islands, under the Andaman and Nicobar Command. You chose Visakhapatnam.",
+              "PIB Release ID 2333721, 6 Nov 2026; source S8"
+            ]
+          ],
+          [
+            1.2,
+            3.1,
+            1.65
+          ],
+          7.5
+        ],
+        [
+          "note",
+          "The first BIMSTEC maritime exercise is a clean location fact: Sri Vijaya Puram (the renamed Port Blair) in the Andaman and Nicobar Islands. Do not confuse it with Visakhapatnam (Eastern Naval Command) or Kochi (Southern Naval Command)."
+        ],
+        [
+          "h2",
+          "4.6 Quick recall - cover the right column"
+        ],
+        [
+          "table",
+          [
+            [
+              "Prompt",
+              "Answer"
+            ],
+            [
+              "Direction of Harappan script",
+              "Mainly right to left (boustrophedon on some longer lines)"
+            ],
+            [
+              "Parallel separating North and South Korea",
+              "38th Parallel"
+            ],
+            [
+              "Parallel separating North and South Vietnam",
+              "17th Parallel"
+            ],
+            [
+              "Emperor who built Fatehpur Sikri and Ibadat Khana",
+              "Akbar"
+            ],
+            [
+              "Curve used to derive the Gini coefficient",
+              "Lorenz curve"
+            ],
+            [
+              "2026 Nobel Peace Prize laureate",
+              "Navanethem 'Navi' Pillay"
+            ],
+            [
+              "2026 Medicine Nobel field",
+              "Optogenetics and light-gated ion channels"
+            ],
+            [
+              "Site of the maiden BIMSTEC Maritime Security Exercise",
+              "Sri Vijaya Puram, Andaman and Nicobar Islands"
+            ]
+          ],
+          [
+            2.7,
+            3.25
+          ],
+          7.9
+        ],
+        [
+          "h1",
+          "5. Focus Zone C - General English: word precision + one inversion rule"
+        ],
+        [
+          "callout",
+          "**Why this zone:** 10 of 15 English questions were correct (58.33%). The 5 misses were four vocabulary/usage questions (benign, frugal, extempore, emigrate/immigrate) and one grammar rule ('no sooner ... than'). The fix is word-pair learning plus one sentence pattern."
+        ],
+        [
+          "h2",
+          "5.1 Vocabulary precision - learn each word with its trap"
+        ],
+        [
+          "table",
+          [
+            [
+              "Word",
+              "Meaning",
+              "Trap / link"
+            ],
+            [
+              "Benign",
+              "Gentle, kindly; not harmful; in medicine, non-cancerous",
+              "Synonym = harmless; opposite = malignant (medical) or hostile/toxic (general). You chose 'severe' - wrong."
+            ],
+            [
+              "Malignant",
+              "Evil or harmful in tendency; in medicine, cancerous and dangerous",
+              "Opposite of benign in medicine; do not confuse with 'malinger' (pretend illness)"
+            ],
+            [
+              "Frugal",
+              "Sparing or economical with money, food or resources",
+              "Synonym = thrifty, economical, prudent. Antonym = extravagant or wasteful. You chose 'economical' - a synonym, not an antonym."
+            ],
+            [
+              "Extravagant",
+              "Spending much more than necessary; lavish; excessive",
+              "Opposite of frugal; 'extravaganza' is a spectacular show"
+            ],
+            [
+              "Extempore",
+              "Spoken or done without prior preparation; impromptu",
+              "A speech without notes; not 'epilogue' (concluding part) or 'soliloquy' (thinking aloud alone on stage)"
+            ],
+            [
+              "Epilogue",
+              "Short concluding section at the end of a book or play",
+              "Opposite = prologue (introduction)"
+            ],
+            [
+              "Soliloquy",
+              "Act of speaking one's thoughts aloud when alone on stage",
+              "From Latin solus + loqui; a monologue can be to others"
+            ],
+            [
+              "Emigrate",
+              "To leave one's own country to settle in another",
+              "Emigrate FROM; emigrant leaves. You chose 'emigrated into Canada' - wrong preposition."
+            ],
+            [
+              "Immigrate",
+              "To come into a country to settle there",
+              "Immigrate TO; immigrant arrives. Correct sentence: They emigrated from India and immigrated to Canada."
+            ],
+            [
+              "Migrate",
+              "To move from one place to another, often seasonally or for work",
+              "Neutral; used for people, birds and animals; does not specify leaving/entering"
+            ]
+          ],
+          [
+            0.95,
+            2.35,
+            2.65
+          ],
+          7.6
+        ],
+        [
+          "h2",
+          "5.2 One-word substitutions - high-yield bank"
+        ],
+        [
+          "table",
+          [
+            [
+              "Definition",
+              "One word",
+              "Watch out"
+            ],
+            [
+              "A speech delivered without prior preparation",
+              "Extempore",
+              "Your quiz missed this; 'impromptu' is close, but extempore is the standard exam word"
+            ],
+            [
+              "The concluding part of a book or play",
+              "Epilogue",
+              "Prologue = introductory part"
+            ],
+            [
+              "A speech by one character alone on stage, thinking aloud",
+              "Soliloquy",
+              "Monologue = long speech by one person, not necessarily alone"
+            ],
+            [
+              "A supposed remedy for all diseases or problems",
+              "Panacea",
+              "Not elixir (life-prolonging potion) or antidote (against poison)"
+            ],
+            [
+              "Harmless; not malignant",
+              "Benign",
+              "Opposite in medicine: malignant"
+            ],
+            [
+              "Sparing or economical with resources",
+              "Frugal",
+              "Opposite: extravagant"
+            ],
+            [
+              "One who leaves his/her own country to settle elsewhere",
+              "Emigrant",
+              "One who enters: immigrant"
+            ],
+            [
+              "That which cannot be corrected",
+              "Incorrigible",
+              "Not incurable (disease)"
+            ],
+            [
+              "That which cannot be read",
+              "Illegible",
+              "Inaudible = cannot be heard; invisible = cannot be seen"
+            ],
+            [
+              "Something out of date; no longer in use",
+              "Obsolete",
+              "Not 'obdurate' (stubborn)"
+            ]
+          ],
+          [
+            2.55,
+            1.3,
+            2.1
+          ],
+          7.7
+        ],
+        [
+          "h2",
+          "5.3 Inversion after 'no sooner', 'hardly' and 'scarcely'"
+        ],
+        [
+          "table",
+          [
+            [
+              "Trigger at the start",
+              "Structure",
+              "Correct example",
+              "Trap"
+            ],
+            [
+              "No sooner",
+              "No sooner + had + subject + V3 + than + subject + V2",
+              "No sooner had the seeds germinated than unseasonal frost damaged the plot.",
+              "Use THAN, not when. Do not write 'No sooner the seeds germinated'. If you use 'did', the verb is base form: 'No sooner did the seeds germinate than...'"
+            ],
+            [
+              "Hardly / Scarcely / Barely",
+              "Hardly/Scarcely + had + subject + V3 + when + subject + V2",
+              "Scarcely had the briefing begun when the power failed.",
+              "Use WHEN with hardly/scarcely/barely, not than"
+            ],
+            [
+              "Never / Seldom / Rarely / Little",
+              "Negative adverb + auxiliary + subject + main verb",
+              "Rarely have farmers seen such a dry spell.",
+              "Invert the subject and auxiliary: 'Rarely farmers have seen' is wrong"
+            ],
+            [
+              "Not only ... but also",
+              "Not only + auxiliary + subject + main verb ... but also ...",
+              "Not only did the rain fail, but it also destroyed the seedlings.",
+              "Keep the auxiliary before the subject after 'not only'"
+            ]
+          ],
+          [
+            0.95,
+            1.75,
+            1.7,
+            1.55
+          ],
+          7.2
+        ],
+        [
+          "callout",
+          "**Q28 fix:** your sentence was 'No sooner the seeds germinated than unseasonal frost damaged the plot.' The past-perfect auxiliary 'had' must come before the subject: **No sooner had the seeds germinated than unseasonal frost damaged the plot.** Note: no comma is needed before 'than' in this pattern."
+        ],
+        [
+          "h2",
+          "5.4 Around the grammar already answered correctly - keep it warm"
+        ],
+        [
+          "table",
+          [
+            [
+              "Rule",
+              "Correct pattern",
+              "Why it is right"
+            ],
+            [
+              "since vs for",
+              "She has lived in Karnal for five years. (since 2021)",
+              "For + duration; since + starting point"
+            ],
+            [
+              "fewer vs less with a total quantity",
+              "Ten kilometres is too far to walk in less than two hours.",
+              "'Ten kilometres' is one distance; time as a total uses less than"
+            ],
+            [
+              "who vs whom",
+              "The scientist whom the committee selected will lead the trial.",
+              "Whom is the object of 'selected' (the committee selected him/her)"
+            ],
+            [
+              "Reported speech for yes/no questions",
+              "She asked him whether he was attending the soil workshop the next day.",
+              "Whether/if; present continuous -> past continuous; tomorrow -> the next day"
+            ],
+            [
+              "Sentence rearrangement",
+              "Wireless sensor networks (Q) by monitoring soil moisture remotely (P) enable farmers to schedule irrigation precisely (R) and cut unnecessary pumping costs (S).",
+              "Subject Q -> modifier P -> main verb R -> result S = Q-P-R-S"
+            ],
+            [
+              "Idioms",
+              "'Break a leg' = wish good luck; 'steal someone's thunder' = take credit for or preempt another's idea.",
+              "Both were answered correctly"
+            ]
+          ],
+          [
+            1.35,
+            2.5,
+            2.1
+          ],
+          7.4
+        ],
+        [
+          "h2",
+          "5.5 Practice set - 8 items (answers below)"
+        ],
+        [
+          "numbers",
+          [
+            "Choose the synonym of 'benign': (a) hostile (b) harmless (c) toxic (d) severe.",
+            "Choose the word most opposite in meaning to 'frugal': (a) extravagant (b) thrifty (c) economical (d) prudent.",
+            "Select the one-word substitute: 'a speech delivered without prior preparation': (a) epilogue (b) soliloquy (c) extempore (d) monologue.",
+            "Fill in: 'They ____ from India and ____ to Canada last year.' (a) immigrated, emigrated (b) emigrated, immigrated (c) emigrated, emigrated (d) immigrated, immigrated.",
+            "Choose the grammatically correct sentence: (a) No sooner had the bell rung than the students left. (b) No sooner had the bell rung when the students left. (c) No sooner the bell rang than the students left. (d) No sooner did the bell rung than the students left.",
+            "Fill in: 'Hardly had the sowing begun ____ the rain started.' (a) than (b) when (c) then (d) since.",
+            "Choose the sentence with correct use of 'who'/'whom': (a) The scientist whom led the breeding programme retired. (b) Whom do you think will win the prize? (c) The scientist whom the committee selected will lead the trial. (d) To who should we address the letter?",
+            "One-word substitution: 'a supposed remedy for all problems'."
+          ]
+        ],
+        [
+          "table",
+          [
+            [
+              "Q",
+              "Answer",
+              "Why"
+            ],
+            [
+              "1",
+              "(b) harmless",
+              "Benign = gentle, not harmful; hostile/toxic are opposites; severe is unrelated"
+            ],
+            [
+              "2",
+              "(a) extravagant",
+              "Frugal = thrifty; extravagant = spending excessively. Thrifty, economical and prudent are synonyms"
+            ],
+            [
+              "3",
+              "(c) extempore",
+              "Extempore = without preparation; epilogue = conclusion; soliloquy = alone on stage; monologue = one speaker"
+            ],
+            [
+              "4",
+              "(b) emigrated, immigrated",
+              "Emigrate FROM the origin; immigrate TO the destination"
+            ],
+            [
+              "5",
+              "(a)",
+              "No sooner + had + subject + V3 + than. (d) mixes 'did' with 'rung'; (b) uses 'when'; (c) lacks inversion"
+            ],
+            [
+              "6",
+              "(b) when",
+              "Hardly/scarcely ... when; no sooner ... than"
+            ],
+            [
+              "7",
+              "(c)",
+              "Whom is the object of 'selected'; (a) needs 'who' as subject; (b) needs 'who' as subject of 'will win'; (d) needs 'whom' after 'to'"
+            ],
+            [
+              "8",
+              "Panacea",
+              "Panacea = universal remedy; elixir = life-prolonging potion; antidote = anti-poison"
+            ]
+          ],
+          [
+            0.35,
+            1.65,
+            3.95
+          ],
+          7.8
+        ],
+        [
+          "h1",
+          "6. Focus Zone D - Quantitative Aptitude: 8 formula traps + weekend plan for 2-3 January 2027"
+        ],
+        [
+          "callout",
+          "**Why this zone:** QA was the lowest section (5/15, 33.33%). All 8 misses were attempted and wrong, and 6 of the 8 were Hard. The good news: the 8 misses fall into just five formula families, and every one has a short, fixed method. This section gives the formula card and a 5-hour weekend plan for Saturday 2 and Sunday 3 January 2027, with a 12-question drill and full solutions. If you can spare only 90 minutes a day, use the minimum plan in box 6.3."
+        ],
+        [
+          "h2",
+          "6.1 Topic-wise QA scorecard - what to practise first"
+        ],
+        [
+          "table",
+          [
+            [
+              "Cluster",
+              "Quiz questions",
+              "Correct",
+              "Missed",
+              "Priority",
+              "Weekend slot"
+            ],
+            [
+              "Ratio, proportion & mixtures",
+              "Q48 (mean proportional), Q54 (alligation)",
+              "0 / 2",
+              "2",
+              "P0",
+              "Saturday Block 1"
+            ],
+            [
+              "Commercial arithmetic: CI vs SI",
+              "Q51 (CI - SI, 2 years)",
+              "0 / 1",
+              "1",
+              "P0",
+              "Saturday Block 2"
+            ],
+            [
+              "Algebra & surds",
+              "Q49 (conjugate product)",
+              "0 / 1",
+              "1",
+              "P0",
+              "Saturday Block 3"
+            ],
+            [
+              "Geometry & mensuration",
+              "Q57 (polygon), Q58 (hemisphere), Q60 (cuboid)",
+              "0 / 3",
+              "3",
+              "P0",
+              "Sunday Block 1"
+            ],
+            [
+              "Trigonometry",
+              "Q59 (complementary angles)",
+              "0 / 1",
+              "1",
+              "P0",
+              "Sunday Block 2"
+            ],
+            [
+              "Arithmetic already correct (decimals, %, average, profit, partnership, speed, work)",
+              "Q46, 47, 50, 52, 53, 55, 56",
+              "7 / 7",
+              "0",
+              "Keep warm",
+              "Sunday mixed mini-test"
+            ]
+          ],
+          [
+            1.65,
+            1.75,
+            0.55,
+            0.55,
+            0.6,
+            0.85
+          ],
+          7.4
+        ],
+        [
+          "note",
+          "Priority legend: P0 = must do this weekend (high chance of a repeat and quick marks); Keep warm = one mixed set so the method stays fresh. You do not need to relearn the whole QA syllabus this weekend - just close these five gaps and keep the seven correct topics ticking."
+        ],
+        [
+          "h2",
+          "6.2 Formula card - the eight misses and their immediate neighbours"
+        ],
+        [
+          "h3",
+          "A. Mean proportional, proportion and alligation (Q48 and Q54)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Rule",
+              "Formula",
+              "Worked check"
+            ],
+            [
+              "Mean proportional between a and b",
+              "Mean proportional = sqrt(a x b)",
+              "Between 16 and 49: sqrt(16 x 49) = 4 x 7 = 28 (not 32). Your quiz answer 32 was wrong."
+            ],
+            [
+              "Third proportional to a and b",
+              "a : b :: b : c, so c = b^2 / a",
+              "If a = 4 and b = 6, c = 36/4 = 9"
+            ],
+            [
+              "Fourth proportional to a, b and c",
+              "a : b :: c : d, so d = (b x c) / a",
+              "If 3 : 4 :: 9 : d, d = 36/3 = 12"
+            ],
+            [
+              "Alligation: cheaper : dearer",
+              "(dearer price - mean price) : (mean price - cheaper price)",
+              "Tea at Rs 60 and Rs 80, mixture at Rs 68: (80 - 68) : (68 - 60) = 12 : 8 = 3 : 2. Your answer 4 : 3 was reversed/wrong."
+            ],
+            [
+              "Replacement in a mixture",
+              "Final milk = x(1 - y/x)^n for x litres total, y litres replaced each time",
+              "20 L milk, 4 L replaced with water once: 20(1 - 4/20) = 16 L milk"
+            ]
+          ],
+          [
+            1.45,
+            2.25,
+            2.25
+          ],
+          7.6
+        ],
+        [
+          "bullets",
+          [
+            "**Alligation direction check:** the answer is always (dearer - mean) : (mean - cheaper), so the cheaper quantity is paired with the gap from the dearer price. If the mean is closer to the cheaper price, more of the cheaper tea is needed - 68 is closer to 60 than to 80, so the 3 : 2 ratio in favour of the cheaper tea makes sense.",
+            "**Mean proportional trap:** do not average the two numbers. The mean proportional of 16 and 49 is the geometric mean, sqrt(16 x 49) = 28, not (16 + 49)/2 = 32.5."
+          ]
+        ],
+        [
+          "h3",
+          "B. Compound interest vs simple interest (Q51)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Rule",
+              "Formula",
+              "Worked check"
+            ],
+            [
+              "Simple interest",
+              "SI = P x R x T / 100",
+              "P = 8000, R = 5, T = 2: SI = 8000 x 5 x 2 / 100 = Rs 800"
+            ],
+            [
+              "Compound interest",
+              "A = P(1 + R/100)^n; CI = A - P",
+              "A = 8000 x 1.05^2 = 8000 x 1.1025 = Rs 8,820; CI = Rs 820"
+            ],
+            [
+              "CI - SI for 2 years",
+              "CI - SI = P(R/100)^2",
+              "8000 x (5/100)^2 = 8000 x 0.0025 = Rs 20 (your answer Rs 40 was wrong)"
+            ],
+            [
+              "CI - SI for 3 years",
+              "CI - SI = P(R/100)^2(3 + R/100)",
+              "P = 8000, R = 5: 8000 x 0.0025 x 3.05 = Rs 61"
+            ],
+            [
+              "Half-yearly compounding",
+              "Adjust rate to R/2 per half-year and n to 2T; do not use the 2-year shortcut blindly",
+              "1 year at 10% half-yearly = two periods at 5%"
+            ]
+          ],
+          [
+            1.45,
+            2.2,
+            2.3
+          ],
+          7.6
+        ],
+        [
+          "bullets",
+          [
+            "**Why the 2-year shortcut works:** CI - SI = P[(1 + r)^2 - 1 - 2r] = P(1 + 2r + r^2 - 1 - 2r) = P r^2, where r = R/100. For 3 years the extra r^3 term gives P r^2(3 + r).",
+            "**Trap check:** Rs 40 (your answer) is double Rs 20, often from forgetting to square the rate or from treating 2 years of interest on the difference itself. Write P(r/100)^2 and substitute once."
+          ]
+        ],
+        [
+          "h3",
+          "C. Surds and algebra identities (Q49)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Identity",
+              "Expansion",
+              "Worked check"
+            ],
+            [
+              "Difference of squares",
+              "(a + b)(a - b) = a^2 - b^2",
+              "(sqrt7 + sqrt5)(sqrt7 - sqrt5) = 7 - 5 = 2 (your answer 4 was wrong)"
+            ],
+            [
+              "Square of a sum / difference",
+              "(a +/- b)^2 = a^2 +/- 2ab + b^2",
+              "(sqrt7 + sqrt5)^2 = 7 + 5 + 2 sqrt35 = 12 + 2 sqrt35"
+            ],
+            [
+              "Reciprocal square",
+              "x^2 + 1/x^2 = (x + 1/x)^2 - 2",
+              "If x + 1/x = 5, then x^2 + 1/x^2 = 25 - 2 = 23"
+            ],
+            [
+              "Rationalising a denominator",
+              "1/(sqrt a + sqrt b) = (sqrt a - sqrt b)/(a - b)",
+              "1/(sqrt7 + sqrt5) = (sqrt7 - sqrt5)/2"
+            ]
+          ],
+          [
+            1.55,
+            2.25,
+            2.15
+          ],
+          7.6
+        ],
+        [
+          "note",
+          "Q49 is a 5-second question once you recognise the pattern (a + b)(a - b): with a = sqrt7 and b = sqrt5, the answer is 7 - 5 = 2. The trap answer 4 comes from adding something instead of subtracting, or from confusing the product with 2 x 2."
+        ],
+        [
+          "h3",
+          "D. Geometry and mensuration (Q57, Q58 and Q60)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Figure / rule",
+              "Formula",
+              "Worked check / trap"
+            ],
+            [
+              "Regular polygon - sum of interior angles",
+              "Sum = (n - 2) x 180 degrees",
+              "Hexagon: (6 - 2) x 180 = 720 degrees; each angle = 720/6 = 120 degrees. Your answer 135 degrees is the regular octagon."
+            ],
+            [
+              "Regular polygon - each interior angle",
+              "(n - 2) x 180 / n",
+              "Pentagon 108; hexagon 120; octagon 135; decagon 144"
+            ],
+            [
+              "Regular polygon - each exterior angle",
+              "360 / n",
+              "Hexagon 60; interior + exterior = 180 degrees"
+            ],
+            [
+              "Solid hemisphere - total surface area",
+              "TSA = 3 pi r^2",
+              "r = 7, pi = 22/7: 3 x (22/7) x 49 = 462 sq cm. Your answer 308 sq cm is the curved surface area 2 pi r^2 only."
+            ],
+            [
+              "Hemisphere - curved area and volume",
+              "CSA = 2 pi r^2; V = (2/3) pi r^3",
+              "A solid hemisphere has a flat circular base, so add pi r^2 to the curved area"
+            ],
+            [
+              "Cuboid - space diagonal",
+              "d = sqrt(l^2 + b^2 + h^2)",
+              "3, 4, 12: sqrt(9 + 16 + 144) = sqrt169 = 13 m (your answer 12.5 m was wrong)"
+            ],
+            [
+              "Cone - slant, curved area, volume",
+              "l = sqrt(r^2 + h^2); CSA = pi r l; V = (1/3) pi r^2 h",
+              "r = 7, h = 24: l = 25; CSA = (22/7) x 7 x 25 = 550 sq cm"
+            ],
+            [
+              "Cylinder and sphere",
+              "Cylinder CSA = 2 pi r h, TSA = 2 pi r(r + h), V = pi r^2 h; sphere A = 4 pi r^2, V = (4/3) pi r^3",
+              "Keep the hemisphere TSA (3 pi r^2) separate from the full sphere (4 pi r^2)"
+            ]
+          ],
+          [
+            1.55,
+            1.95,
+            2.45
+          ],
+          7.4
+        ],
+        [
+          "bullets",
+          [
+            "**Q57:** each interior angle of a regular hexagon = (6 - 2) x 180 / 6 = 120 degrees. The exterior angle is 360/6 = 60 degrees and 120 + 60 = 180 degrees. 135 degrees belongs to the regular octagon.",
+            "**Q58:** a solid hemisphere has two surfaces - the curved dome (2 pi r^2) and the flat circular base (pi r^2). Total = 3 pi r^2 = 3 x (22/7) x 7 x 7 = 462 sq cm. The option 308 sq cm is exactly 2 pi r^2, the curved surface only.",
+            "**Q60:** the longest rod is the space diagonal, not the face diagonal. Face diagonal of the 4 x 12 face is sqrt(16 + 144) = sqrt160, about 12.65 m, already longer than 12.5 m; the space diagonal is sqrt(9 + 16 + 144) = 13 m."
+          ]
+        ],
+        [
+          "h3",
+          "E. Trigonometry - complementary angles and identities (Q59)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Angle",
+              "sin",
+              "cos",
+              "tan"
+            ],
+            [
+              "0 degrees",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "30 degrees",
+              "1/2",
+              "sqrt3/2",
+              "1/sqrt3"
+            ],
+            [
+              "45 degrees",
+              "1/sqrt2",
+              "1/sqrt2",
+              "1"
+            ],
+            [
+              "60 degrees",
+              "sqrt3/2",
+              "1/2",
+              "sqrt3"
+            ],
+            [
+              "90 degrees",
+              "1",
+              "0",
+              "not defined"
+            ]
+          ],
+          [
+            1.0,
+            1.2,
+            1.2,
+            1.2
+          ],
+          7.9
+        ],
+        [
+          "bullets",
+          [
+            "**Complementary pairs:** sin(90 - theta) = cos(theta); cos(90 - theta) = sin(theta); tan(90 - theta) = cot(theta); cot(90 - theta) = tan(theta); sec(90 - theta) = cosec(theta).",
+            "**Pythagorean identities:** sin^2(theta) + cos^2(theta) = 1; 1 + tan^2(theta) = sec^2(theta); 1 + cot^2(theta) = cosec^2(theta).",
+            "**Q59 worked:** tan(25) tan(65) = tan(25) cot(25) = 1. sin^2(20) + sin^2(70) = sin^2(20) + cos^2(20) = 1. Total = 1 + 1 = 2 (your answer 0 was wrong).",
+            "**Trap:** do not assume each term is zero. Complementary angles convert tan(65) to cot(25) and sin(70) to cos(20), producing two 1s."
+          ]
+        ],
+        [
+          "h2",
+          "6.3 Weekend plan - Saturday 2 and Sunday 3 January 2027"
+        ],
+        [
+          "callout",
+          "**Total time: 5 hours (150 minutes on Saturday + 150 minutes on Sunday).** Do the blocks in order. Each block = 10 minutes formula recall + 20-30 minutes of questions + 10 minutes error check. Use a timer for the question sets so you practise exam pace, but mark accuracy first. If you have only 90 minutes a day, do the bold minimum items only: Saturday Block 1 and Block 2; Sunday Block 1 and Block 2."
+        ],
+        [
+          "table",
+          [
+            [
+              "Day",
+              "Block",
+              "Topic",
+              "What to do",
+              "Output / check"
+            ],
+            [
+              "Sat 2 Jan",
+              "1 (45 min)",
+              "Ratio, proportion & mixtures",
+              "Read formula card 6.2A. Solve 10 questions: 3 mean/third/fourth proportional, 4 alligation (including Q54), 3 mixture replacement.",
+              "At least 8 of 10 correct; redo Q48 and Q54 without notes"
+            ],
+            [
+              "Sat 2 Jan",
+              "2 (45 min)",
+              "CI vs SI",
+              "Derive CI - SI = P(r/100)^2 for 2 years and P(r/100)^2(3 + r/100) for 3 years. Solve 10 questions: 3 two-year, 3 three-year, 2 half-yearly, 2 rate-finding.",
+              "At least 8 of 10 correct; redo Q51 from scratch"
+            ],
+            [
+              "Sat 2 Jan",
+              "3 (30 min)",
+              "Surds & algebra",
+              "Revise (a + b)(a - b), (a +/- b)^2, x^2 + 1/x^2 and rationalisation. Solve 8 questions.",
+              "At least 7 of 8 correct; Q49 in under 20 seconds"
+            ],
+            [
+              "Sat 2 Jan",
+              "4 (30 min)",
+              "Error log - Saturday",
+              "Redo Q48, Q49, Q51 and Q54 on blank paper. For each, write the formula on one line and the trap in one line.",
+              "4/4 correct; error-log page started"
+            ],
+            [
+              "Sun 3 Jan",
+              "1 (60 min)",
+              "Geometry & mensuration",
+              "Read 6.2D. Solve 12 questions: 3 polygon angles (Q57 first), 4 hemisphere TSA/CSA/volume (Q58 first), 3 cuboid/cone/cylinder, 2 space diagonals (Q60 first).",
+              "At least 10 of 12 correct; Q57, Q58, Q60 redone correctly"
+            ],
+            [
+              "Sun 3 Jan",
+              "2 (40 min)",
+              "Trigonometry",
+              "Read 6.2E. Learn the standard-angle table and complementary identities. Solve 10 questions, starting with Q59.",
+              "At least 8 of 10 correct; Q59 in under 30 seconds"
+            ],
+            [
+              "Sun 3 Jan",
+              "3 (30 min)",
+              "Mixed timed mini-test",
+              "Do the 12-question weekend drill (6.4) in 20 minutes without notes; spend 10 minutes checking solutions (6.5).",
+              "10 or more of 12 correct; note any repeat error"
+            ],
+            [
+              "Sun 3 Jan",
+              "4 (20 min)",
+              "Formula card from memory",
+              "Close the PDF. Write all formulas from 6.2 on one page: mean proportional, alligation, CI-SI (2 and 3 years), surd identities, polygon interior/exterior, hemisphere TSA, cuboid diagonal, cone/cylinder/sphere, complementary trig and Pythagorean identities.",
+              "One page with at least 15 formulas; mark 3 weakest and revise before sleeping"
+            ]
+          ],
+          [
+            0.72,
+            0.85,
+            1.12,
+            2.25,
+            1.1
+          ],
+          7.1
+        ],
+        [
+          "bullets",
+          [
+            "**Saturday focus:** the two ratio/mixture misses and the CI-SI miss are pure formula substitution. Saturday is about writing the formula correctly on the first line, every time.",
+            "**Sunday focus:** the three geometry/mensuration misses and the trigonometry miss are visual/identity traps. Draw the hemisphere and the cuboid, label r or l-b-h, and write the formula before calculating.",
+            "**Minimum 90-minute-a-day plan:** Saturday - Block 1 (45 min) + Block 2 (45 min) = 20 questions; Sunday - Block 1 (50 min) + Block 2 (40 min) = 22 questions. The other blocks can move to Monday or Tuesday.",
+            "**Do not do new topics this weekend:** the 7 QA topics you answered correctly are already working; the fastest gain is closing these 8 misses and their immediate variants."
+          ]
+        ],
+        [
+          "h2",
+          "6.4 Weekend drill - 12 questions (40 minutes; aim for 20 minutes timed)"
+        ],
+        [
+          "numbers",
+          [
+            "Find the mean proportional between 9 and 25.",
+            "In what ratio must rice costing Rs 40 per kg be mixed with rice costing Rs 60 per kg so that the mixture costs Rs 48 per kg?",
+            "Find the difference between compound interest and simple interest on Rs 10,000 for 2 years at 10% per annum, compounded annually.",
+            "Find the difference between compound interest and simple interest on Rs 20,000 for 3 years at 5% per annum, compounded annually.",
+            "Simplify: (sqrt(11) + sqrt(6))(sqrt(11) - sqrt(6)).",
+            "If x + 1/x = 4, find the value of x^2 + 1/x^2.",
+            "What is the measure of each interior angle of a regular octagon?",
+            "Find the total surface area of a solid hemisphere of radius 14 cm (take pi = 22/7).",
+            "Find the length of the longest straight rod that can fit inside a cuboid measuring 6 m x 8 m x 24 m.",
+            "Evaluate: tan(20) tan(70) + sin^2(25) + sin^2(65).",
+            "A number is increased by 20% and then decreased by 15%. Find the net percentage change.",
+            "A can finish a work in 12 days and B can finish it in 18 days. Working together, how many days will they take?"
+          ]
+        ],
+        [
+          "h2",
+          "6.5 Weekend drill - answer key and full solutions"
+        ],
+        [
+          "table",
+          [
+            [
+              "Q",
+              "Answer",
+              "Working"
+            ],
+            [
+              "1",
+              "15",
+              "Mean proportional = sqrt(9 x 25) = 3 x 5 = 15"
+            ],
+            [
+              "2",
+              "3 : 2",
+              "Cheaper : dearer = (60 - 48) : (48 - 40) = 12 : 8 = 3 : 2"
+            ],
+            [
+              "3",
+              "Rs 100",
+              "CI - SI (2 years) = P(r/100)^2 = 10,000 x (0.10)^2 = 10,000 x 0.01 = Rs 100"
+            ],
+            [
+              "4",
+              "Rs 152.50",
+              "CI - SI (3 years) = 20,000 x (0.05)^2 x 3.05 = 20,000 x 0.0025 x 3.05 = 50 x 3.05 = Rs 152.50"
+            ],
+            [
+              "5",
+              "5",
+              "(sqrt11)^2 - (sqrt6)^2 = 11 - 6 = 5"
+            ],
+            [
+              "6",
+              "14",
+              "(x + 1/x)^2 = x^2 + 2 + 1/x^2; so x^2 + 1/x^2 = 4^2 - 2 = 14"
+            ],
+            [
+              "7",
+              "135 degrees",
+              "Each interior angle = (8 - 2) x 180 / 8 = 6 x 180 / 8 = 135 degrees (exterior = 360/8 = 45 degrees)"
+            ],
+            [
+              "8",
+              "1848 sq cm",
+              "TSA of solid hemisphere = 3 pi r^2 = 3 x (22/7) x 14 x 14 = 3 x 22 x 28 = 1848 sq cm"
+            ],
+            [
+              "9",
+              "26 m",
+              "Space diagonal = sqrt(6^2 + 8^2 + 24^2) = sqrt(36 + 64 + 576) = sqrt676 = 26 m"
+            ],
+            [
+              "10",
+              "2",
+              "tan(20) tan(70) = tan(20) cot(20) = 1; sin^2(25) + sin^2(65) = sin^2(25) + cos^2(25) = 1; total 2"
+            ],
+            [
+              "11",
+              "2% increase",
+              "Net % = 20 - 15 - (20 x 15)/100 = 5 - 3 = 2% increase; check 1.20 x 0.85 = 1.02"
+            ],
+            [
+              "12",
+              "7.2 days",
+              "Together = (12 x 18)/(12 + 18) = 216/30 = 7.2 days; LCM method: LCM 36, 3 + 2 = 5 units/day, 36/5 = 7.2 days"
+            ]
+          ],
+          [
+            0.35,
+            1.05,
+            4.45
+          ],
+          7.8
+        ],
+        [
+          "h2",
+          "6.6 Keep-warm formulae from the questions you answered correctly"
+        ],
+        [
+          "table",
+          [
+            [
+              "Topic",
+              "Formula / pattern",
+              "Today's check"
+            ],
+            [
+              "Percentage (price fall and consumption)",
+              "Consumption rise % = a/(100 - a) x 100 when price falls by a%",
+              "Price falls 20% -> 20/80 x 100 = 25% more consumption (Q47)"
+            ],
+            [
+              "Profit when CP of m articles = SP of n articles",
+              "Profit % = (m - n)/n x 100",
+              "CP of 15 = SP of 12 -> (15 - 12)/12 x 100 = 25% (Q52)"
+            ],
+            [
+              "Partnership",
+              "Profit ratio = capital x time",
+              "All three products are Rs 3,60,000, so equal 1:1:1; C gets 42,000/3 = Rs 14,000 (Q53)"
+            ],
+            [
+              "Average",
+              "Sum = average x number of terms",
+              "Average of 1 to 10 = 55/10 = 5.5 (Q50); average of first n natural numbers = (n + 1)/2"
+            ],
+            [
+              "Time and distance - equal distances",
+              "Average speed = 2ab/(a + b)",
+              "2 x 40 x 60 / 100 = 48 km/h (Q55)"
+            ],
+            [
+              "Time and work",
+              "M1 x D1 = M2 x D2; together = ab/(a + b)",
+              "12 x 15 / 18 = 10 days (Q56)"
+            ],
+            [
+              "Decimals and order of operations",
+              "Do multiplication/division before addition/subtraction",
+              "2.5 x 1.6 = 4; 3.2/0.8 = 4; total 8 (Q46)"
+            ],
+            [
+              "Data interpretation / pie chart",
+              "Sector value = (angle/360) x total",
+              "Keep this for the next mixed set; not tested in this quiz"
+            ]
+          ],
+          [
+            1.55,
+            2.45,
+            2.05
+          ],
+          7.6
+        ],
+        [
+          "h1",
+          "7. Syllabus-linked reading - GK and Agriculture (22-28 December 2026)"
+        ],
+        [
+          "callout",
+          "**What this section is:** newspaper-style current-affairs reading limited to the official Paper-I syllabus (General Knowledge and General Agriculture). Every item below was checked against an official PIB release on 28-29 December 2026; Release IDs are listed in Section 9. This is a current-affairs digest, not a source of exam dates or vacancies - for examination logistics always follow asrb.gov.in."
+        ],
+        [
+          "h2",
+          "7.1 Agriculture and allied sectors"
+        ],
+        [
+          "h3",
+          "A1. ICAR 2026 at a Glance: seeds, biofortification and climate-ready districts (PIB, 27 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Pulses and oilseeds:** ICAR developed 31 new pulse varieties and 32 new oilseed varieties in 2026, and produced India's first fully annotated, telomere-to-telomere reference genome of pigeonpea variety 'Asha' - now the world reference for the crop. Seed production was scaled through 380 KVKs for pulses (11,919 ha) and 479 KVKs for oilseeds (11,577 ha) in the Rabi season alone.",
+            "**High-yielding seeds and biofortification:** 386 improved varieties across 44 crops were developed during 2025-26, 94% of them climate-resilient and 29 biofortified; 43 varieties were released on ICAR's 98th Foundation Day in July 2026. ICAR notified 28 new biofortified varieties in 2026, taking the total to 217; area under biofortified crops reached nearly 20 million ha (16 million ha under wheat). The purple-fleshed potato KufriJamunia is rich in vitamin C, anthocyanins, zinc and iron.",
+            "**Climate-smart agriculture:** smart seed coating raised productivity by 12-37% across seven crops (up to 30% in groundnut and soybean field demonstrations). NICRA assessed 651 agricultural districts; 310 were found vulnerable (109 very high, 201 high) and contingency plans were prepared for all 651. Conservation agriculture trials at Karnal showed up to 85% irrigation-water savings, 28% lower fertiliser use, 51% fuel savings and up to 95% less crop-residue burning.",
+            "**Research returns and poverty link:** the release cites a return of Rs 13.85 for every rupee invested in agricultural research and education (and Rs 20.81 for animal husbandry research). It also cites the World Bank 'India Poverty and Equity Brief' (October 2026): the share below extreme poverty ($3/day) fell from 27.1% in 2011 to 2.6% in 2023, and below $4.20/day from 57.7% to 16.1%, lifting an estimated 49.6 crore people above that line.",
+            "**Syllabus link and exam angle:** crops, seed production, biofortification, climate-resilient agriculture, ICAR institutions and KVKs, research evaluation. Match the variety/genome to the crop (pigeonpea 'Asha' = first telomere-to-telomere crop genome); remember 386 / 44 / 94%, 28 new biofortified (total 217), and 651 districts with 310 vulnerable."
+          ]
+        ],
+        [
+          "h3",
+          "A2. ICAR animal health, fisheries and digital extension breakthroughs (PIB, 27 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Animal health:** India's first indigenous vaccine against African Swine Fever was dedicated to the nation on ICAR's 98th Foundation Day (July 2026); an indigenous H5N1 avian influenza vaccine for poultry was also developed. The whole genome of the Ghungroo (Ghoongroo) pig - India's first registered pig breed - was decoded (147.5 Gb of data deposited with NCBI).",
+            "**Assisted reproduction:** using OPU-IVF-ET, ICAR scientists achieved the first successful births of indigenous Sahiwal calves (five calves, February 2026) and a Badri calf born to a Sahiwal recipient cow (September 2026). Fixed-time artificial insemination in yaks in Sikkim achieved a 56% conception rate (14 of 25 yaks) with 10 healthy calves.",
+            "**Fisheries and aquaculture science:** seven new finfish and shellfish species were discovered from Indian seas, coral reefs and the Cauvery basin. ICAR developed hatchery seed production and pond farming of the blue swimmer crab (over 40% hatchery survival; 1.1-2.1 tonnes/ha), CRISPR/Cas9 work in rohu identified the role of the Septin 8a gene in immunity, and a salt-tolerant common carp strain tolerating up to 8 ppt was developed. Other work included black soldier fly larvae-based aquafeed and an offshore seaweed HDPE raft tube-net system.",
+            "**Plant protection:** a low-cost Bt-62 Bacillus thuringiensis biopesticide was patented for white grub in sugarcane; the isolate was found for the first time in India. It is positioned as a safe alternative to chemical pesticides.",
+            "**Digital extension:** Bharat-VISTAAR was launched in February 2026 to give farmers location-specific advice on weather, markets, soil, crops, pests and schemes through the number 155261 and the AI assistant 'AI-Bharati'; KisanSarathi 2.0 is the upgraded multilingual advisory platform. KhetBachaoAbhiyan reached 728 districts in 35 States/UTs, with 1.05 crore farmers participating directly in the Kharif campaign.",
+            "**Syllabus link and exam angle:** animal husbandry, fisheries, plant protection, ICT in agriculture and extension. Match African Swine Fever vaccine to pigs, H5N1 to poultry, Ghungroo to India's first registered pig breed, OPU-IVF-ET to Sahiwal/Badri cattle, and Bharat-VISTAAR to the short code 155261."
+          ]
+        ],
+        [
+          "h3",
+          "A3. Fisheries Year-End 2026: second-largest producer, record exports and PMMSY (PIB, 24 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Scale:** India is the world's second-largest fish producer, accounting for 8% of global output; it ranks second in aquaculture and capture fisheries and leads in shrimp production and exports. The sector supports over 3 crore fishers and fish farmers; fisheries gross value added was Rs 2.79 lakh crore in FY 2024-25.",
+            "**Production:** fish production reached 215.56 lakh tonnes in FY 2025-26 (provisional), comprising 169.44 lakh tonnes inland and 46.12 lakh tonnes marine - 9.0% higher than the 197.75 lakh tonnes in FY 2024-25. Average aquaculture productivity rose from 3.00 tonnes/ha in FY 2020-21 to 4.77 tonnes/ha in FY 2024-25.",
+            "**Exports:** seafood export earnings reached Rs 73,890.46 crore in FY 2025-26, up 18.4% from FY 2024-25; provisional earnings for April-September 2026 were Rs 41,192.08 crore, up 15.33% year-on-year.",
+            "**Schemes:** cumulative investment approved or announced under major fisheries schemes stands at Rs 39,272 crore. Under PMMSY, cumulative project approvals are Rs 21,461.03 crore and Rs 6,205.78 crore has been released as Central assistance. The release also reports approvals for ponds, recirculatory aquaculture systems (RAS), biofloc units, cages, hatcheries, cold storage and fishing harbour projects.",
+            "**2026 initiatives:** a free Access Pass for fishing in India's Exclusive Economic Zone (launched at Veraval in February); a vessel-specific Letter of Authorisation for high-seas fishing (Bhubaneswar, July); the National Fisheries Development Board regional centre at Patna (June); the Standard Operating Procedure at Bhopal (October) to integrate inland States/UTs into the seafood export value chain; and 'Mission Rangeen Machhli 2031', a strategic action plan for ornamental fisheries, released at Agatti, Lakshadweep.",
+            "**Syllabus link and exam angle:** fisheries, aquaculture, PMMSY, exports and marine policy. Remember 169.44 inland vs 46.12 marine (total 215.56 lakh tonnes), exports Rs 73,890.46 crore, and the names of the two new 2026 mechanisms (EEZ Access Pass and high-seas Letter of Authorisation)."
+          ]
+        ],
+        [
+          "h2",
+          "7.2 General Knowledge and current affairs"
+        ],
+        [
+          "h3",
+          "G1. MNRE Year-End 2026: non-fossil capacity crosses 318 GW (PIB, 25 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Non-fossil share:** India's non-fossil power installed capacity reached 318.48 GW in November 2026 - 55.9% of the total installed electricity capacity of 569.35 GW. India crossed the 300 GW non-fossil milestone in July 2026 and achieved the updated NDC target of 50% non-fossil installed capacity in 2025, five years ahead of the target year.",
+            "**Renewable energy:** total renewable energy capacity (including large hydro) reached 309.70 GW in November 2026, about 22% higher than 253.96 GW a year earlier. Solar capacity reached 180.54 GW (up about 36%) and wind 59.77 GW (up 10.7%); large hydro was 52.31 GW, bioenergy 11.89 GW, small hydro 5.19 GW and nuclear 8.78 GW.",
+            "**Capacity additions:** the highest-ever annual renewable energy addition was recorded in 2026 - 51.69 GW till November, compared with 44.58 GW in the same period last year. Solar additions were 44.73 GW (vs 34.98 GW) and wind additions 5.26 GW.",
+            "**Global rank:** India ranked 3rd in overall renewable energy capacity (surpassing Brazil), 3rd in solar power capacity and 4th in wind power capacity (IRENA RE Statistics 2026, data as on December 2025).",
+            "**Schemes:** PM Surya Sarovar Yojana was approved on 31 July 2026 with Rs 5,070 crore for 5,000 MW of floating solar projects with co-located storage of at least two hours (10,000 MWh). PM Surya Ghar: Muft Bijli Yojana, launched in February 2024 with an outlay of Rs 75,021 crore, aims at rooftop solar in one crore households by FY 2026-27; about 75 lakh households had benefited till 23 December 2026.",
+            "**Syllabus link and exam angle:** energy, environment, schemes and current affairs. The four numbers to retain: 318.48 GW non-fossil, 55.9% share, 569.35 GW total, 180.54 GW solar. Link PM Surya Sarovar Yojana to floating solar (not rooftop), and PM Surya Ghar to rooftop solar."
+          ]
+        ],
+        [
+          "h3",
+          "G2. MeitY Year-End 2026: AI, semiconductors and digital public infrastructure (PIB, 22 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**AI summit:** India hosted the India AI Impact Summit 2026 at Bharat Mandapam, New Delhi from 16 to 21 February 2026 - the first global AI summit in the Global South. The New Delhi Declaration on AI Impact was endorsed by 92 countries and international organisations; the summit drew AI investment commitments of over USD 200 billion. Twenty indigenous foundation models were selected for development, and the AIKosh national datasets platform grew to more than 16,250 datasets and 386 models.",
+            "**Semiconductors and electronics:** the Union Cabinet approved Semicon 2.0, a Rs 1,27,500 crore programme. Twelve projects worth over Rs 1.64 lakh crore are approved under the India Semiconductor Mission, five already in commercial production. Electronic goods became India's third-largest export category (production estimated Rs 13.11 lakh crore; exports Rs 4.24 lakh crore), and mobile phones became India's single largest export. Indigenous RISC-V processors THEJAS32, THEJAS64 and DHRUV64 were fabricated under the Digital India RISC-V programme.",
+            "**Digital public infrastructure:** UPI touched a monthly high of 25.47 billion transactions; DigiLocker crossed 78 crore registered users; the Aadhaar App neared 7.5 crore downloads; and BHASHINI works across 36 Indian languages in text and 23 in voice, with over 11 billion AI inferences.",
+            "**Supercomputing and rules:** 43 supercomputers with a combined capacity of 100 PetaFlops are deployed under the National Supercomputing Mission. New rules came into force on deepfakes and synthetic content, and the Online Gaming Rules 2026 were notified.",
+            "**Syllabus link and exam angle:** science and technology, digital economy, semiconductors, AI governance and current affairs. Remember 92 countries (New Delhi Declaration), USD 200 billion, Semicon 2.0 Rs 1,27,500 crore, UPI 25.47 billion, DigiLocker 78 crore and 43 supercomputers / 100 PetaFlops."
+          ]
+        ],
+        [
+          "h3",
+          "G3. Ministry of Mines Year-End 2026: critical minerals and mining reform (PIB, 27 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Reform:** the Mines and Minerals (Development and Regulation) Act, 1957 was amended by the MMDR Amendment Act, 2026, covering State levies on mineral rights and mineral-bearing lands and improving ease of doing business. The Mineral Exchange Rules, 2026 were notified, and the Unified Mining Portal was launched on 21 July 2026 (18 States onboarded).",
+            "**Auctions:** 204 mineral blocks were auctioned in 2026, including 30 critical mineral blocks (131 mining-lease and 73 composite-lease blocks); 44 blocks were operationalised. Since the auction regime began in 2015, 675 blocks have been auctioned.",
+            "**Critical minerals:** the National Critical Mineral Mission was approved in January 2025 with an outlay of Rs 16,300 crore and expected investment of Rs 18,000 crore from PSUs and other stakeholders. Sixty-four critical and strategic mineral blocks have been auctioned since the 2023 amendment. The Cabinet approved a Rs 2,814 crore capital support scheme for lithium and nickel processing on 4 November 2026, and four critical mineral processing parks are proposed in Gujarat, Maharashtra, Andhra Pradesh and Odisha.",
+            "**District Mineral Foundation:** DMFs operate in 656 districts across 23 States. Cumulative collections stood at Rs 1,38,368.73 crore as of October 2026, with Rs 1,14,367.34 crore allocated and Rs 76,540.22 crore utilised; the funds support PMKKKY projects in mining-affected areas.",
+            "**Syllabus link and exam angle:** Indian geography (mineral distribution), economy, critical minerals and current affairs. Remember 204 blocks / 30 critical, 675 blocks since 2015, NCMM Rs 16,300 crore, Unified Mining Portal (21 July 2026) and the four processing-park States."
+          ]
+        ],
+        [
+          "h3",
+          "G4. Science and Technology Year-End 2026: quantum link, radars and research output (PIB, 28 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Research funding and quantum:** the Rs 1 lakh crore Research, Development and Innovation (RDI) Fund is being operationalised through TDB and BIRAC, with about Rs 2,500 crore already under the scheme and a potential pipeline of nearly Rs 7,500 crore. The National Quantum Mission demonstrated a 1,000-km quantum communication network within three years.",
+            "**Research output:** India accounts for around 10% of top-cited research. 'India STI Outlook 2026' recorded annual research publications rising from 1.5 lakh (2016) to 3.3 lakh (2025) and patent applications from 45,000 to over 1 lakh; the first Critical Tech Atlas 2026 assessed 31 sub-technologies across 12 strategic areas.",
+            "**Health and weather:** more than one crore adolescent girls were vaccinated under the HPV vaccination programme. The Doppler Weather Radar network expanded from about 11-15 radars to 50, with another 50 planned; officials credited early warning and vulnerable-location mapping for reducing losses in extreme weather events.",
+            "**Oceans and other science:** progress on the Matsya submersible, launch of the indigenous oceanographic research vessel Sagar Manthan, and India's ratification of the Biodiversity Beyond National Jurisdiction (BBNJ) Agreement. The release also mentions Vigyan Jyoti reaching more than two lakh girl students and a Guinness World Record for the world's longest road built with processed steel slag.",
+            "**Syllabus link and exam angle:** science and technology, space and oceans, health, weather and current affairs. Remember 1,000 km quantum communication, 50 Doppler radars, publications 3.3 lakh (2025), patents over 1 lakh, Sagar Manthan and BBNJ."
+          ]
+        ],
+        [
+          "h3",
+          "G5. Higher Education Year-End 2026: enrolment 4.50 crore and digital learning (PIB, 24 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Institutions and enrolment:** India has 1,442 universities, 54,620 colleges and 17,169 standalone higher education institutions. Enrolment rose from 3.42 crore in 2014-15 to 4.50 crore in 2023-24 (AISHE); female enrolment rose from 1.57 crore to 2.24 crore, STEM enrolment from 91.5 lakh to 1.02 crore and PhD enrolment from 1.17 lakh to 3.44 lakh.",
+            "**Access schemes:** under PM-Vidyalaxmi, 1,56,322 loan applications were sanctioned (Rs 21,416.34 crore) and 1,46,245 loans disbursed (Rs 7,491.98 crore) between 6 November 2024 and 9 December 2026 across 1,452 identified quality HEIs. PM-USHA approved 3,217 projects worth Rs 22,006.30 crore and was extended till 31 March 2028.",
+            "**Digital learning:** SWAYAM has over 20,000 courses and more than 6 crore cumulative enrolments; the Academic Bank of Credits has over 3,000 registered institutions and more than 11 crore credit records. One Nation One Subscription covered 6,729 government HEIs, about 1.01 crore students/faculty/researchers and over 13,000 journals from 32 publishers.",
+            "**New portal:** the 'Exam Prep Karo' portal was developed by the Ministry of Education in December 2026 to provide free preparation support for entrance and recruitment examinations, including NCERT aptitude tests, a JEE crash course, personalised study plans, mock tests and 24x7 Tele-MANAS mental health support.",
+            "**Syllabus link and exam angle:** education, schemes, digital governance and current affairs. Remember 4.50 crore enrolment, 1,442 universities, SWAYAM 20,000+ courses / 6 crore enrolments, ONOS 6,729 HEIs and PM-Vidyalaxmi."
+          ]
+        ],
+        [
+          "h2",
+          "7.3 One-line revision strip from the reading"
+        ],
+        [
+          "table",
+          [
+            [
+              "Item",
+              "One-line takeaway"
+            ],
+            [
+              "ICAR 2026 at a Glance",
+              "386 varieties / 44 crops / 94% climate-resilient; 28 new biofortified -> total 217; 651 districts with contingency plans"
+            ],
+            [
+              "ICAR animal/fisheries science",
+              "First indigenous ASF vaccine; H5N1 poultry vaccine; Ghungroo pig genome; 7 new aquatic species; Bt-62 for white grub in sugarcane"
+            ],
+            [
+              "Fisheries Year-End 2026",
+              "2nd-largest producer (8% global); 215.56 lakh t in FY25-26(P); exports Rs 73,890.46 crore; PMMSY; EEZ Access Pass"
+            ],
+            [
+              "MNRE Year-End 2026",
+              "Non-fossil 318.48 GW = 55.9% of 569.35 GW; solar 180.54 GW; 3rd in RE globally; PM Surya Sarovar Yojana (floating solar)"
+            ],
+            [
+              "MeitY Year-End 2026",
+              "AI Summit Feb 2026, 92 countries, USD 200 bn; Semicon 2.0 Rs 1,27,500 crore; UPI 25.47 bn; 43 supercomputers / 100 PFlops"
+            ],
+            [
+              "Mines Year-End 2026",
+              "204 blocks incl. 30 critical; 675 since 2015; NCMM Rs 16,300 crore; Unified Mining Portal; 4 processing parks"
+            ],
+            [
+              "Science and Technology 2026",
+              "1,000-km quantum link; 50 Doppler radars; publications 3.3 lakh; patents over 1 lakh; Sagar Manthan; BBNJ ratified"
+            ],
+            [
+              "Higher Education 2026",
+              "Enrolment 4.50 crore; 1,442 universities; SWAYAM 6 crore enrolments; ONOS 6,729 HEIs; PM-Vidyalaxmi"
+            ]
+          ],
+          [
+            1.65,
+            4.2
+          ],
+          7.8
+        ],
+        [
+          "h1",
+          "8. Self-test - 15 questions (25 minutes)"
+        ],
+        [
+          "callout",
+          "**Instructions:** answer on paper without looking at the notes. The 15 questions cover the 23 misses and the weekend QA plan. Score 1 mark each; aim for 12 or more. If you miss a QA question, write which formula family it belongs to before checking the key."
+        ],
+        [
+          "numbers",
+          [
+            "Find the mean proportional between 16 and 49.",
+            "Find the total surface area of a solid hemisphere of radius 7 cm (take pi = 22/7).",
+            "Evaluate: tan(25) tan(65) + sin^2(20) + sin^2(70).",
+            "Find the difference between compound interest and simple interest on Rs 8,000 for 2 years at 5% per annum, compounded annually.",
+            "In what ratio must tea costing Rs 60 per kg be mixed with tea costing Rs 80 per kg to produce a mixture worth Rs 68 per kg?",
+            "Which Indian Major Carp is a surface feeder: Catla, Rohu or Mrigal?",
+            "Name the grassy weed that closely mimics wheat seedlings and has developed herbicide resistance in parts of north-west India.",
+            "Which body recommends Minimum Support Prices for the 22 mandated crops before Cabinet approval?",
+            "In which direction was the Harappan script predominantly written?",
+            "Which parallel separates North Korea and South Korea?",
+            "Which Mughal emperor commissioned Fatehpur Sikri and established the Ibadat Khana?",
+            "What does the Lorenz curve graphically represent?",
+            "Give the one-word substitute for 'a speech delivered without prior preparation'.",
+            "Choose the correct sentence: (a) No sooner the seeds germinated than the frost came. (b) No sooner had the seeds germinated than the frost came. (c) No sooner had the seeds germinated when the frost came. (d) No sooner did the seeds germinated than the frost came.",
+            "Who won the 2026 Nobel Peace Prize for efforts to promote peace and international law?"
+          ]
+        ],
+        [
+          "h2",
+          "Answer key"
+        ],
+        [
+          "table",
+          [
+            [
+              "Q",
+              "Answer",
+              "Revision pointer"
+            ],
+            [
+              "1",
+              "28",
+              "Section 6.2A - sqrt(16 x 49) = 4 x 7 = 28"
+            ],
+            [
+              "2",
+              "462 sq cm",
+              "Section 6.2D - TSA = 3 pi r^2 = 3 x (22/7) x 49 = 462; 308 is only the curved area"
+            ],
+            [
+              "3",
+              "2",
+              "Section 6.2E - tan25 tan65 = 1; sin^2 20 + sin^2 70 = 1; total 2"
+            ],
+            [
+              "4",
+              "Rs 20",
+              "Section 6.2B - P(r/100)^2 = 8000 x 0.0025 = Rs 20"
+            ],
+            [
+              "5",
+              "3 : 2",
+              "Section 6.2A - (80 - 68) : (68 - 60) = 12 : 8 = 3 : 2"
+            ],
+            [
+              "6",
+              "Catla",
+              "Section 3.2 - Catla surface, Rohu column, Mrigal bottom"
+            ],
+            [
+              "7",
+              "Phalaris minor (little seed canary grass)",
+              "Section 3.1 - wheat mimic with herbicide resistance; Cuscuta is a stem parasite"
+            ],
+            [
+              "8",
+              "Commission for Agricultural Costs and Prices (CACP)",
+              "Section 3.3 - CACP recommends, CCEA approves, FCI procures"
+            ],
+            [
+              "9",
+              "Right to left",
+              "Section 4.1 - crowded left margins; boustrophedon on some longer lines"
+            ],
+            [
+              "10",
+              "38th Parallel",
+              "Section 4.2 - 17th was Vietnam; 49th is US-Canada"
+            ],
+            [
+              "11",
+              "Akbar",
+              "Section 4.3 - Fatehpur Sikri; Ibadat Khana 1575"
+            ],
+            [
+              "12",
+              "Income or wealth inequality within a population",
+              "Section 4.4 - Lorenz curve; Gini coefficient derived from it"
+            ],
+            [
+              "13",
+              "Extempore",
+              "Section 5.2 - not epilogue, soliloquy or monologue"
+            ],
+            [
+              "14",
+              "(b) No sooner had the seeds germinated than the frost came.",
+              "Section 5.3 - No sooner + had + subject + V3 + than"
+            ],
+            [
+              "15",
+              "Navanethem 'Navi' Pillay",
+              "Section 4.5 - South African jurist; former UN High Commissioner for Human Rights"
+            ]
+          ],
+          [
+            0.35,
+            2.45,
+            3.05
+          ],
+          7.8
+        ],
+        [
+          "h1",
+          "9. Sources, verification and how this series works"
+        ],
+        [
+          "h2",
+          "9.1 Source list (all accessed 28-29 December 2026)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Ref",
+              "Source and date",
+              "Used for"
+            ],
+            [
+              "S1",
+              "PIB Release ID 2355616, 27 Dec 2026 (ICAR/DARE '2026 at a Glance': Science Driving Poverty Reduction and Rural Prosperity)",
+              "Reading A1, A2; agriculture facts"
+            ],
+            [
+              "S2",
+              "PIB Release ID 2354588, 24 Dec 2026 (Fisheries sector year-end review: inclusion, market access, international cooperation)",
+              "Reading A3; fisheries facts"
+            ],
+            [
+              "S3",
+              "PIB Release ID 2355165, 25 Dec 2026 (Ministry of New and Renewable Energy Year-End Review 2026)",
+              "Reading G1; energy facts"
+            ],
+            [
+              "S4",
+              "PIB Release ID 2353332, 22 Dec 2026 (MeitY Year-End Review 2026: digital transformation, technology self-reliance)",
+              "Reading G2; AI, semiconductor and DPI facts"
+            ],
+            [
+              "S5",
+              "PIB Release ID 2355634, 27 Dec 2026 (Ministry of Mines Year-End Review 2026)",
+              "Reading G3; mining facts"
+            ],
+            [
+              "S6",
+              "PIB Release ID 2355947, 28 Dec 2026 (Ministry of Science & Technology, Ministry of Earth Sciences and PSA year-end briefing)",
+              "Reading G4; science and technology facts"
+            ],
+            [
+              "S7",
+              "PIB Release ID 2354495, 24 Dec 2026 (Department of Higher Education Year-End Review 2026)",
+              "Reading G5; higher education facts"
+            ],
+            [
+              "S8",
+              "PIB Release ID 2333721, 6 Nov 2026 (Culmination of the maiden BIMSTEC Maritime Security Exercise at Andaman and Nicobar Command)",
+              "Quiz fact verification: BIMSTEC exercise"
+            ],
+            [
+              "S9",
+              "Official NobelPrize.org 2026 prize pages: Peace (Navi Pillay), Physiology or Medicine (Deisseroth, Hegemann, Nagel), Physics (Francis Halzen); accessed 29 Dec 2026",
+              "Quiz fact verification: 2026 Nobels"
+            ],
+            [
+              "S10",
+              "EU Council press release, 9 Dec 2026 (EU-India FTA signature) and MEA/PIB special briefing, 16 Dec 2026 (India-EU FTA signed in Brussels)",
+              "Quiz fact verification: India-EU FTA"
+            ],
+            [
+              "S11",
+              "Daily quiz export (ExamForge, exported 28 Dec 2026): QUIZ_SYSTEM/daily_quiz_results/2026-12-25_asrb_prelims_daily_quiz.json",
+              "Score, error map, topic-wise leaks"
+            ],
+            [
+              "S12",
+              "ICAR-ASRB Notification F. No. 2(2)/2025-Exam dated 11.11.2026 and syllabus OM dated 28.09.2026",
+              "Paper-I pattern and syllabus scope"
+            ]
+          ],
+          [
+            0.42,
+            3.55,
+            1.78
+          ],
+          7.5
+        ],
+        [
+          "small",
+          "PIB releases are available on pib.gov.in by Release ID; ICAR releases on icar.org.in; the official Nobel pages on nobelprize.org; the EU Council release on consilium.europa.eu. Current-affairs facts are dated as published; if any later correction appears, the official release prevails. Examination dates, vacancies and timings are not covered here - see the official notification folders and 02_EXAM_DATES_AND_TIMINGS."
+        ],
+        [
+          "h2",
+          "9.2 Status labels used in this repository"
+        ],
+        [
+          "table",
+          [
+            [
+              "Label",
+              "Meaning"
+            ],
+            [
+              "OFFICIALLY CONFIRMED",
+              "Stated in an official ASRB / ICAR / Government document or release"
+            ],
+            [
+              "TENTATIVE",
+              "Indicative only, subject to official announcement"
+            ],
+            [
+              "NOT ANNOUNCED",
+              "No official announcement available as on the date checked"
+            ],
+            [
+              "HISTORICAL REFERENCE",
+              "Past event or old paper, not current"
+            ],
+            [
+              "Original AI-assisted notes",
+              "Prepared in this repository for revision; not an official publication"
+            ]
+          ],
+          [
+            1.5,
+            4.25
+          ],
+          8.0
+        ],
+        [
+          "h2",
+          "9.3 How this digest is updated (the daily habit)"
+        ],
+        [
+          "bullets",
+          [
+            "Whenever a daily quiz result or newspaper-style syllabus item is shared, a new revision PDF is added to 14_PRELIMS_REVISION_DIGEST/ and pushed to git.",
+            "If the share is for the same date as an existing PDF, the new material is appended at the END of that same PDF as an 'APPENDED UPDATE' (earlier pages stay in order); the source JSON gets a new entry under 'entries'.",
+            "If the share is for a new date, a new source JSON and a new PDF named Prelims_Revision_Digest_YYYY-MM-DD.pdf are created; earlier PDFs are never overwritten.",
+            "Each contribution = quiz error review (weak and around-the-syllabus topics) + a topic-wise practice plan where needed + syllabus-linked GK/Agriculture reading + self-test. Only syllabus-relevant news is included."
+          ]
+        ],
+        [
+          "note",
+          "Disclaimer: This digest is original AI-assisted revision material prepared for personal study, based on the sources above. It is not an ASRB, ICAR, PIB, RBI or Government publication, and it does not guarantee any score. In case of any difference, the official notification, syllabus and official releases prevail."
+        ]
+      ]
+    }
+  ]
+}
