@@ -1,0 +1,2460 @@
+{
+  "date": "2026-12-26",
+  "title": "Prelims Revision Digest - 26 December 2026",
+  "subtitle": "ICAR-ASRB Centralized Combined Examination 2026 (T-3 & T-4) | Paper-I topic-wise error review + GK/GA/English repair + QA maintenance + syllabus-linked reading | Edition 03: built from the ASRB Prelims Daily Quiz (60 Q) of 26 Dec 2026 (shared 29 Dec 2026) | Original AI-assisted revision notes - not an official ASRB/ICAR publication",
+  "file_stem": "Prelims_Revision_Digest_2026-12-26",
+  "how_to_read": "**How to read this digest (45-60 min):** (1) scan the error map and the 18-miss topic list in Sections 1-2; (2) study Focus Zone A (General Agriculture), B (GK), C (English) and D (QA maintenance card); (3) read the syllabus-linked items in Section 7; (4) attempt the 15-question self-test in Section 8. Facts in Sections 1-6 are revision notes; reading facts in Section 7 come from the official releases listed in Section 9.",
+  "entries": [
+    {
+      "id": "E1",
+      "label": "Edition 03 - Quiz error review, focus zones, QA maintenance drill and syllabus-linked reading",
+      "added_at": "2026-12-29",
+      "blocks": [
+        [
+          "h1",
+          "1. Error map - ASRB Prelims Daily Quiz, 26 December 2026"
+        ],
+        [
+          "table",
+          [
+            [
+              "Section",
+              "Correct",
+              "Wrong",
+              "Blank",
+              "Marks",
+              "Weak topics in this attempt"
+            ],
+            [
+              "English",
+              "11",
+              "4",
+              "0",
+              "10.00 / 15",
+              "One-word (hedonist), spelling (acknowledgement), vocabulary in context (avert), dangling modifier"
+            ],
+            [
+              "General Agriculture",
+              "10",
+              "5",
+              "0",
+              "8.75 / 15",
+              "Seed certification tag colours, contour farming, sugarcane grassy shoot disease, oil sardine, potato brown rot"
+            ],
+            [
+              "General Knowledge",
+              "7",
+              "8",
+              "0",
+              "5.00 / 15",
+              "Asian Games and Para Games 2026, BRICS Jaipur 2026, Khardung La, Article 11, Nalanda, liver/bile, stratosphere ozone"
+            ],
+            [
+              "Quantitative Aptitude",
+              "14",
+              "1",
+              "0",
+              "13.75 / 15",
+              "Trigonometric ratios (sin -> sec)"
+            ],
+            [
+              "Total",
+              "42",
+              "18",
+              "0",
+              "37.50 / 60 (62.50%)",
+              "Accuracy 70.00% (42 of 60); time 39 min 29 s; 4.5 marks lost to negative marking"
+            ]
+          ],
+          [
+            1.25,
+            0.58,
+            0.52,
+            0.48,
+            0.88,
+            2.79
+          ],
+          7.6
+        ],
+        [
+          "callout",
+          "**Score snapshot:** 37.5/60 (62.5%) | 42 correct, 18 wrong, 0 unanswered | Negative marking cost 4.5 marks (18 x 0.25) | Difficulty accuracy: Easy 3/6 (50.0%), Medium 16/22 (72.7%), Hard 23/32 (71.9%) | Pace: 39 min 29 s for 60 questions (about 39.5 s per question), 3 min 29 s beyond the 36-minute configured timer; the target for a 100-question, 60-minute Prelims is 36 s per question."
+        ],
+        [
+          "bullets",
+          [
+            "**Quantitative Aptitude (91.67%) is nearly mastered:** 14 of 15 correct, including hard geometry, mensuration, height-and-distance and algebra items. The single miss (Q60) is a reciprocal-ratio slip (sin = 3/5 was read as tan = 3/4). No new Quant weekend plan is needed; keep the 25 Dec plan for 2-3 January and add the 15-minute maintenance drill in Section 6.",
+            "**General Knowledge (33.33%) is the main leak:** 8 misses = 3 current-affairs items from 2026 (20th Asian Games host, Asian Para Games medal count, 10th BRICS Industry Ministers' Meeting host) + 5 static one-liners (Khardung La, Article 11, Nalanda, liver, stratosphere). All are direct fact recalls; fixing just these 8 adds up to 8 marks.",
+            "**General Agriculture (58.33%) is the second leak:** 5 misses = one tag-colour table (certified seed = azure blue), one soil-conservation definition (contour farming), two pathogen-to-disease matches (sugarcane grassy shoot = phytoplasma; potato brown rot = Ralstonia solanacearum) and one marine pelagic fish (Indian oil sardine). Section 3 fixes all five with their neighbouring facts.",
+            "**English (66.67%) is mid:** 4 misses = one-word substitution (hedonist, not ascetic), spelling (acknowledgement), context vocabulary (avert, not accelerate) and a dangling-modifier question. One clean grammar rule and two short word banks cover them.",
+            "**Cheapest gains:** 3 of the 6 Easy questions were missed (Q1 Asian Games host, Q19 acknowledgement, Q32 contour farming). Two of those three are one-word definitions and one is a tag colour; with a 2-second check on the exact keyword asked (host city, correct spelling, equal-elevation lines) the score would already be 40.5/60."
+          ]
+        ],
+        [
+          "small",
+          "Source: ExamForge export 'examforge-result-asrb-prelims-daily-quiz-december-26-2026-v1-2026-12-29T16-23-16.json', archived at QUIZ_SYSTEM/daily_quiz_results/2026-12-26_asrb_prelims_daily_quiz.json. This is a full-subject daily quiz, not one of the 101 syllabus topic tests; it does not change progress.json."
+        ],
+        [
+          "pagebreak"
+        ],
+        [
+          "h1",
+          "2. Topic-wise error list - all 18 misses in one place"
+        ],
+        [
+          "callout",
+          "**How to use this table:** cover the last three columns, read the question topic, say the correct answer and the reason aloud, then check. Every row maps to a focus zone later in this PDF (Sections 3-6)."
+        ],
+        [
+          "table",
+          [
+            [
+              "Section",
+              "Q",
+              "Topic",
+              "Your answer",
+              "Correct answer",
+              "One-line fix"
+            ],
+            [
+              "GK",
+              "1",
+              "2026 CA - Asian Games host",
+              "Hangzhou, China",
+              "Aichi-Nagoya, Japan",
+              "20th Asian Games, 19 Sep-4 Oct 2026; India won 85 medals (21-27-37) and finished 4th"
+            ],
+            [
+              "GK",
+              "2",
+              "2026 CA - Asian Para Games",
+              "96 medals",
+              "114 medals",
+              "Aichi-Nagoya, 18-24 Oct 2026; 30 gold, 35 silver, 49 bronze; best-ever, 4th"
+            ],
+            [
+              "GK",
+              "4",
+              "2026 CA - BRICS Industry Ministers",
+              "Ahmedabad",
+              "Jaipur",
+              "10th meeting, 6 Aug 2026, PartNIR, under India's BRICS Chairship 2026"
+            ],
+            [
+              "GK",
+              "6",
+              "Mountain passes",
+              "Rohtang Pass",
+              "Khardung La",
+              "In Ladakh; connects Leh with the Shyok and Nubra valleys; Rohtang is in Himachal Pradesh"
+            ],
+            [
+              "GK",
+              "7",
+              "Constitution - citizenship",
+              "Article 19",
+              "Article 11",
+              "Article 11 lets Parliament regulate citizenship by law; Article 19 is the right to freedom"
+            ],
+            [
+              "GK",
+              "8",
+              "Ancient India - universities",
+              "Takshashila",
+              "Nalanda",
+              "Nalanda Mahavihara in Bihar; Gupta and Pala patronage; destroyed in the late 12th century"
+            ],
+            [
+              "GK",
+              "14",
+              "Human biology - bile",
+              "Pancreas",
+              "Liver",
+              "Liver secretes bile; gallbladder stores and concentrates it"
+            ],
+            [
+              "GK",
+              "15",
+              "Atmosphere - ozone layer",
+              "Mesosphere",
+              "Stratosphere",
+              "Ozone layer lies mainly at 15-35 km in the stratosphere and absorbs UV-B"
+            ],
+            [
+              "English",
+              "18",
+              "One-word substitution",
+              "Ascetic",
+              "Hedonist",
+              "Hedonist = pleasure is the highest good; ascetic practises strict self-denial"
+            ],
+            [
+              "English",
+              "19",
+              "Spelling",
+              "Acknowlegement",
+              "Acknowledgement",
+              "a-c-k-n-o-w-l-e-d-g-e-m-e-n-t (keep the 'e' before -ment)"
+            ],
+            [
+              "English",
+              "22",
+              "Vocabulary in context",
+              "accelerate",
+              "avert",
+              "Avert = turn away or prevent something undesirable; accelerate is the opposite"
+            ],
+            [
+              "English",
+              "26",
+              "Grammar - dangling modifier",
+              "Walking through the orchard, the citrus trees looked heavily pruned.",
+              "Walking through the orchard, the inspector noticed heavily pruned citrus trees.",
+              "The doer of 'walking' must be the subject of the main clause (the inspector)"
+            ],
+            [
+              "Gen. Agriculture",
+              "31",
+              "Seed certification tags",
+              "Opal green",
+              "Azure blue",
+              "Certified = azure blue; breeder = golden yellow; foundation = white; truthfully labelled = opal green"
+            ],
+            [
+              "Gen. Agriculture",
+              "32",
+              "Soil and water conservation",
+              "Downslope furrowing",
+              "Contour farming",
+              "Ploughing and planting along equal-elevation contour lines; ridges run across the slope"
+            ],
+            [
+              "Gen. Agriculture",
+              "35",
+              "Sugarcane diseases",
+              "Red rot",
+              "Grassy shoot disease",
+              "GSD is caused by phytoplasma (thin grassy shoots); red rot is caused by a fungus"
+            ],
+            [
+              "Gen. Agriculture",
+              "37",
+              "Marine fisheries",
+              "Catla",
+              "Indian oil sardine",
+              "Sardinella longiceps is a west-coast pelagic fish; Catla is a freshwater carp"
+            ],
+            [
+              "Gen. Agriculture",
+              "42",
+              "Potato diseases",
+              "Late blight",
+              "Brown rot (bacterial wilt)",
+              "Ralstonia solanacearum; vascular browning and bacterial ooze; late blight is Phytophthora infestans"
+            ],
+            [
+              "QA",
+              "60",
+              "Trigonometric ratios",
+              "3/4",
+              "5/4",
+              "sin theta = 3/5 -> opposite 3, hypotenuse 5, adjacent 4 -> cos = 4/5 -> sec = 5/4; 3/4 is tan"
+            ]
+          ],
+          [
+            0.72,
+            0.25,
+            1.06,
+            1.19,
+            1.23,
+            1.55
+          ],
+          6.9
+        ],
+        [
+          "note",
+          "Count check: GK 8 + English 4 + General Agriculture 5 + QA 1 = 18 misses. There were no blank answers. The 18 misses cost 4.5 marks; converting all 8 GK misses adds 8 marks (to 45.5), the 5 GA misses 5 marks (to 50.5), the 4 English misses 4 marks (to 54.5) and Q60 1 mark (to 55.5), which is the maximum possible before any negative-marking effect."
+        ],
+        [
+          "h1",
+          "3. Focus Zone A - General Agriculture: five clean facts to lock"
+        ],
+        [
+          "callout",
+          "**Why this zone:** 10 of 15 General Agriculture questions were correct (58.33%, second-lowest section after GK). The 5 misses are all attempted and all fixable in one 20-minute pass: one tag-colour table, one soil-conservation definition, two disease-to-pathogen matches and one marine fish. The rest of the section adds the immediate neighbours likely to be asked next."
+        ],
+        [
+          "h2",
+          "3.1 Seed certification in India - classes, tags and the generation chain (Q31)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Seed class",
+              "Tag / label colour",
+              "Produced from",
+              "Who produces / certifies",
+              "Exam hook"
+            ],
+            [
+              "Breeder seed",
+              "Golden yellow",
+              "Nucleus seed / breeder's own material",
+              "Breeding institute or breeder (ICAR, SAUs)",
+              "Highest genetic purity; source of foundation seed; cloth-lined label"
+            ],
+            [
+              "Foundation seed",
+              "White",
+              "Breeder seed",
+              "ICAR institutes, SAUs, State seed corporations; monitored by certification agency",
+              "Second step; source of certified seed"
+            ],
+            [
+              "Certified seed",
+              "Azure blue",
+              "Foundation seed",
+              "Certified by State Seed Certification Agency; produced by seed corporations and registered growers",
+              "Sold to farmers; your quiz answer - azure blue, not opal green"
+            ],
+            [
+              "Truthfully labelled seed",
+              "Opal green",
+              "Any seed meeting minimum label standards",
+              "Any producer; labelling is compulsory, certification is voluntary",
+              "NOT certified seed; the label states quality; your chosen trap colour"
+            ]
+          ],
+          [
+            1.05,
+            0.95,
+            1.15,
+            1.75,
+            1.65
+          ],
+          7.2
+        ],
+        [
+          "bullets",
+          [
+            "**Generation sequence:** breeder seed -> foundation seed -> certified seed -> truthfully labelled seed. In one line: breeder is the breeder's baby (golden yellow), foundation is white, certified is azure blue, and truthful label is opal green.",
+            "**Legal frame:** Seeds Act, 1966 and Seeds Rules, 1968; the Seeds (Control) Order, 1983; National Seeds Corporation (1963); State Seed Certification Agencies operate the certification tags. Certification is voluntary for truthfully labelled seed but labelling is compulsory.",
+            "**Trap fix:** Q31 asked for Certified Seed produced from Foundation Seed. That is the third class = azure blue. Opal green is the truthfully labelled class, which is not certified."
+          ]
+        ],
+        [
+          "h2",
+          "3.2 Soil and water conservation - match the practice to the slope (Q32)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Practice",
+              "What is done",
+              "Where / how it works",
+              "Trap check"
+            ],
+            [
+              "Contour farming",
+              "Ploughing and planting along contour lines of equal elevation",
+              "Ridges run across the slope, perpendicular to the gradient; slows runoff, traps sediment, raises infiltration",
+              "The quiz answer; 'contour' = equal elevation"
+            ],
+            [
+              "Contour bunding",
+              "Earthen or stone bunds along contours at intervals",
+              "Intercepts runoff on gentle to moderate slopes; stores moisture",
+              "Bunds are structures; contour farming is field operation"
+            ],
+            [
+              "Terrace farming (bench terracing)",
+              "Slopes cut into stepped level benches",
+              "Steep hillsides; reduces slope length and runoff velocity",
+              "Steps/levels, not just rows across a slope"
+            ],
+            [
+              "Check dams and gully plugging",
+              "Small barriers in gullies and streams",
+              "Slows runoff, recharges groundwater, checks gully deepening",
+              "Used in gullies/drainage lines"
+            ],
+            [
+              "Strip cropping",
+              "Alternate strips of close-growing and row crops across the slope",
+              "Close-growing strips trap sediment and reduce wind/water erosion",
+              "Crop strips, not ridges"
+            ],
+            [
+              "Mulching and cover cropping",
+              "Crop residue or living cover on the soil surface",
+              "Protects soil from raindrop impact; conserves moisture",
+              "Surface cover instead of earthworks"
+            ],
+            [
+              "Conservation tillage (zero/minimum tillage)",
+              "Reduced soil disturbance; residues retained",
+              "Cuts erosion and residue burning; builds soil organic matter",
+              "Fewer passes, not ploughing along the slope"
+            ],
+            [
+              "Downslope furrowing / clean fallowing / overgrazing",
+              "Furrows running down the slope; bare soil; excess grazing",
+              "Accelerates runoff and erosion - these are degradation practices, not conservation",
+              "Your chosen 'downslope furrowing' is the opposite of contour farming"
+            ]
+          ],
+          [
+            1.25,
+            1.6,
+            1.95,
+            1.7
+          ],
+          7.1
+        ],
+        [
+          "note",
+          "Erosion memory hook: runoff speed rises downslope. Contour farming cuts slope length and makes water walk sideways rather than run straight down. Contour farming = crops along contours; terrace farming = steps cut into the slope; contour bunding = barriers along contours."
+        ],
+        [
+          "h2",
+          "3.3 Sugarcane diseases - pathogen first, then symptom (Q35)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Disease",
+              "Causal agent",
+              "Transmission / vector",
+              "Key symptoms"
+            ],
+            [
+              "Grassy shoot disease (GSD)",
+              "Phytoplasma",
+              "Infected setts; leafhopper vectors",
+              "Excessive thin, pale yellow grassy tillers from the stool; stunting instead of cane; the quiz answer"
+            ],
+            [
+              "Red rot",
+              "Fungus Colletotrichum falcatum (Glomerella tucumanensis)",
+              "Infected setts, soil, irrigation water",
+              "Reddish internal discolouration with white cross patches; sour/alcoholic smell; drying top; your quiz choice"
+            ],
+            [
+              "Pokkah boeng",
+              "Fungus Fusarium moniliforme (F. verticillioides)",
+              "Airborne spores; humid weather",
+              "Knife-cut lesions on young leaves, twisted/chlorotic top, malformed growing point"
+            ],
+            [
+              "Sett rot",
+              "Fungus Ceratocystis paradoxa",
+              "Infected setts, soil",
+              "Seed setts rot before sprouting; pineapple-like odour; poor germination"
+            ],
+            [
+              "Smut",
+              "Fungus Sporisorium scitamineum (Ustilago scitaminea)",
+              "Airborne spores; ratoon and planting material",
+              "Whip-like black smut shoot from the growing point; thin grassy tillers can appear"
+            ],
+            [
+              "Wilt",
+              "Fungus Fusarium sacchari / Cephalosporium sacchari",
+              "Soil and setts",
+              "Drying of leaves, yellowing, hollow pith; internal reddish-brown streaks"
+            ],
+            [
+              "Sugarcane mosaic",
+              "Sugarcane mosaic virus (SCMV)",
+              "Infected setts; aphid vectors",
+              "Yellow-green mosaic/streaks on leaves; reduced cane growth"
+            ]
+          ],
+          [
+            1.25,
+            1.6,
+            1.45,
+            2.2
+          ],
+          7.2
+        ],
+        [
+          "bullets",
+          [
+            "**Phytoplasma clue words:** thin grassy shoots, yellowing, stunting, leafhopper vector, infected setts. Grassy shoot disease is the phytoplasma disease of sugarcane in the syllabus.",
+            "**Fungal clue words:** red rot (internal red with white patches, sour smell), pokkah boeng (knife cuts and twisted top), smut (black whip). Do not tag a phytoplasma name to a fungal disease."
+          ]
+        ],
+        [
+          "h2",
+          "3.4 Marine and freshwater fisheries - west-coast pelagic species (Q37)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Species",
+              "Common name",
+              "Group / habitat",
+              "Exam hook"
+            ],
+            [
+              "Sardinella longiceps",
+              "Indian oil sardine",
+              "Marine pelagic; west coast (Kerala-Karnataka)",
+              "Plankton feeder; massive seasonal landings; the quiz answer"
+            ],
+            [
+              "Rastrelliger kanagurta",
+              "Indian mackerel",
+              "Marine pelagic; west coast and Bay of Bengal",
+              "Short-lived, fast-growing; two dorsal fins; major pelagic landing"
+            ],
+            [
+              "Tenualosa ilisha",
+              "Hilsa (ilish)",
+              "Anadromous: sea to rivers for spawning",
+              "Ganga-Brahmaputra-Hooghly and Bay of Bengal; not a west-coast sardine"
+            ],
+            [
+              "Stolephorus spp.",
+              "Anchovy",
+              "Marine pelagic; coastal",
+              "Small schooling fish; used for fish meal and dried fish"
+            ],
+            [
+              "Pampus argenteus",
+              "Silver pomfret",
+              "Marine pelagic/coastal",
+              "High-value table fish; Maharashtra and Gujarat landings"
+            ],
+            [
+              "Scomberomorus spp.",
+              "Seer fish",
+              "Marine pelagic",
+              "High-value predatory fish; popular along both coasts"
+            ],
+            [
+              "Harpadon nehereus",
+              "Bombay duck",
+              "Marine demersal (lizardfish)",
+              "Gujarat and Maharashtra; dried fish product"
+            ],
+            [
+              "Catla catla, Labeo rohita, Cyprinus carpio",
+              "Catla, Rohu, Common carp",
+              "Freshwater (riverine/pond)",
+              "Not marine; Catla was your quiz choice - it is an Indian Major Carp"
+            ]
+          ],
+          [
+            1.55,
+            1.0,
+            1.55,
+            2.4
+          ],
+          7.2
+        ],
+        [
+          "note",
+          "Memory strip: oil sardine and mackerel = west-coast pelagic; Hilsa = anadromous; Bombay duck = demersal; Catla-Rohu-Mrigal = Indian Major Carps (Catla surface, Rohu column, Mrigal bottom). If the question says 'pelagic' and 'Kerala-Karnataka coast', the answer is Indian oil sardine."
+        ],
+        [
+          "h2",
+          "3.5 Potato diseases - bacterium, oomycete or fungus? (Q42)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Disease",
+              "Causal agent (type)",
+              "Key symptoms",
+              "Trap check"
+            ],
+            [
+              "Brown rot / bacterial wilt",
+              "Bacterium Ralstonia solanacearum",
+              "Wilting, vascular browning of stem/tuber rings, bacterial ooze; cut stem placed in clear water shows milky streaming",
+              "The quiz answer; bacterium, not fungus or oomycete"
+            ],
+            [
+              "Late blight",
+              "Oomycete Phytophthora infestans",
+              "Water-soaked dark lesions on leaves and tubers; white sporulation on leaf underside; rapid destruction; Irish famine 1845",
+              "Your quiz choice; oomycete, not bacterium; no bacterial ooze"
+            ],
+            [
+              "Early blight",
+              "Fungus Alternaria solani",
+              "Brown target-board/concentric ring lesions, usually on older leaves; defoliation",
+              "Concentric rings = early blight"
+            ],
+            [
+              "Common scab",
+              "Bacterium Streptomyces scabies",
+              "Corky, rough, raised or pitted lesions on tuber skin; no vascular browning",
+              "Surface scab, not vascular wilt"
+            ],
+            [
+              "Black leg / soft rot",
+              "Bacterium Pectobacterium carotovorum (Erwinia)",
+              "Black slimy stem base; soft watery rot of tubers with foul smell",
+              "Soft slimy rot, not brown vascular ring"
+            ]
+          ],
+          [
+            1.3,
+            1.7,
+            2.05,
+            1.45
+          ],
+          7.2
+        ],
+        [
+          "bullets",
+          [
+            "**One-line distinction:** Ralstonia solanacearum = brown rot / bacterial wilt (vascular browning + milky ooze); Phytophthora infestans = late blight (water-soaked lesions + white sporulation); Alternaria solani = early blight (concentric rings); Streptomyces scabies = common scab (corky tuber lesions).",
+            "**Diagnostic test:** place a cut piece of infected potato stem in a glass of clear water - milky white bacterial streaming confirms bacterial wilt (Ralstonia)."
+          ]
+        ],
+        [
+          "h2",
+          "3.6 Around the syllabus - quick recall and today's already-correct facts"
+        ],
+        [
+          "table",
+          [
+            [
+              "Prompt",
+              "Answer"
+            ],
+            [
+              "Tag colour of Certified Seed produced from Foundation Seed",
+              "Azure blue"
+            ],
+            [
+              "Tag colour of Breeder Seed / Foundation Seed / truthfully labelled seed",
+              "Golden yellow / white / opal green"
+            ],
+            [
+              "Practice of ploughing and planting along equal-elevation contour lines",
+              "Contour farming"
+            ],
+            [
+              "Phytoplasma disease of sugarcane with thin grassy shoots",
+              "Grassy shoot disease (GSD)"
+            ],
+            [
+              "Bacterium causing brown rot (bacterial wilt) of potato",
+              "Ralstonia solanacearum"
+            ],
+            [
+              "Marine pelagic fish dominating Kerala-Karnataka landings",
+              "Indian oil sardine (Sardinella longiceps)"
+            ],
+            [
+              "Indian Major Carps and feeding zones",
+              "Catla (surface), Rohu (column), Mrigal (bottom)"
+            ],
+            [
+              "ICAR-ATARI stands for",
+              "Agricultural Technology Application Research Institute (coordinates KVKs)"
+            ],
+            [
+              "T-budding is used for",
+              "Citrus and rose propagation (single detached bud on rootstock bark)"
+            ],
+            [
+              "Heterosis (hybrid vigour) means",
+              "Superiority of crossbred offspring over the average of parents"
+            ],
+            [
+              "Safe grain moisture for cereal storage",
+              "About 12-14 percent (grain drying)"
+            ],
+            [
+              "e-NAM stands for",
+              "National Agriculture Market (online APMC trading platform)"
+            ],
+            [
+              "Integrated Weed Management (IWM)",
+              "Combining preventive, cultural, mechanical, biological and judicious chemical methods"
+            ],
+            [
+              "Biogas primary combustible gas",
+              "Methane (about 55-65 percent of biogas)"
+            ],
+            [
+              "PPV&FR Act, 2001 - farmers' varieties",
+              "Traditional varieties developed or conserved by farmers, registrable under the Act"
+            ],
+            [
+              "Rabi forage crops",
+              "Berseem (Egyptian clover), lucerne (alfalfa), oats"
+            ]
+          ],
+          [
+            2.75,
+            3.7
+          ],
+          7.8
+        ],
+        [
+          "h1",
+          "4. Focus Zone B - General Knowledge: 2026 current affairs + static one-liners"
+        ],
+        [
+          "callout",
+          "**Why this zone:** GK was the weakest section (7/15, 33.33%). Three misses were 2026 current affairs (Asian Games host, Para Games medal count, BRICS Industry Ministers' host) and five were static facts from geography, polity, ancient history, biology and environment. This zone gives the exact mapping plus neighbouring facts likely to be asked next."
+        ],
+        [
+          "h2",
+          "4.1 2026 multi-sport events - Asian Games, Asian Para Games and Commonwealth Games (Q1, Q2)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Event",
+              "Host and dates",
+              "India's medal tally",
+              "Rank / note"
+            ],
+            [
+              "20th Asian Games 2026",
+              "Aichi-Nagoya, Japan; 19 September-4 October 2026",
+              "85 medals (21 gold, 27 silver, 37 bronze)",
+              "4th overall; Hangzhou (China) hosted the 19th Asian Games in 2022 - your quiz choice"
+            ],
+            [
+              "2026 Asian Para Games",
+              "Aichi-Nagoya, Japan; 18-24 October 2026",
+              "114 medals (30 gold, 35 silver, 49 bronze) by 97 para-athletes",
+              "4th overall; best-ever campaign; previous Hangzhou 2022 tally 111 (some reports cite 108 after later doping revisions)"
+            ],
+            [
+              "2026 Commonwealth Games",
+              "Glasgow, Scotland; 23 July-2 August 2026",
+              "39 medals (13 gold, 17 silver, 9 bronze)",
+              "4th overall; India finished 4th in all three 2026 multi-sport events"
+            ]
+          ],
+          [
+            1.35,
+            1.7,
+            1.75,
+            1.7
+          ],
+          7.5
+        ],
+        [
+          "bullets",
+          [
+            "**Asian Games facts:** organised by the Olympic Council of Asia (OCA); first held at New Delhi in 1951; the 2026 edition was the 20th. India's 85 medals in 2026 (21 gold, 27 silver, 37 bronze) compare with 107 in 2022 (Hangzhou) and 70 in 2018 (Jakarta-Palembang).",
+            "**Para Games facts:** organised by the Asian Paralympic Committee; India won 114 medals in 2026 (30 gold, 35 silver, 49 bronze), with 97 athletes, finishing 4th; the contingent's best-ever show.",
+            "**Source check:** PIB Department of Sports Year-End Review 2026 (Release ID 2350528, 16 Dec 2026) confirms 85 medals at the Asian Games and 114 medals at the Asian Para Games; PIB Release ID 2332462 (4 Nov 2026) confirms the 97 para-athletes and 30-35-49 split."
+          ]
+        ],
+        [
+          "note",
+          "Quiz trap: Q1 offered Hangzhou (2022 host), Aichi-Nagoya (2026 host), Busan and Bangkok. Match the edition number and year: 20th Asian Games = Aichi-Nagoya 2026. Q2 offered 114, 96, 111 and 102; the 2026 total is 114, not the previous 111."
+        ],
+        [
+          "h2",
+          "4.2 BRICS 2026 - India's Chairship and the Jaipur ministerial meetings (Q4)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Meeting",
+              "Place and date",
+              "Key outcome",
+              "Exam hook"
+            ],
+            [
+              "10th BRICS Industry Ministers' Meeting",
+              "Jaipur, Rajasthan; 6 August 2026",
+              "Joint Declaration adopted on MSMEs, photovoltaics, startups and logistics under PartNIR",
+              "The quiz answer - Jaipur, not Ahmedabad or Bengaluru"
+            ],
+            [
+              "16th BRICS Trade Ministers' Meeting",
+              "Jaipur, Rajasthan; 7 August 2026",
+              "Chaired by Commerce and Industry Minister Piyush Goyal",
+              "Back-to-back Jaipur ministerial; do not mix with the Industry meeting (6 August)"
+            ],
+            [
+              "3rd BRICS Contact Group on Economic and Trade Issues (CGETI)",
+              "New Delhi; 3-4 August 2026",
+              "Prepared the trade agenda",
+              "Delhi meeting preceded the Jaipur ministerials"
+            ]
+          ],
+          [
+            1.7,
+            1.35,
+            1.9,
+            1.55
+          ],
+          7.5
+        ],
+        [
+          "bullets",
+          [
+            "**PartNIR** = BRICS Partnership on New Industrial Revolution; it is the principal mechanism for BRICS cooperation on industrial growth, MSMEs, startups, photovoltaics and logistics.",
+            "**India's BRICS Chairship 2026:** India hosted the BRICS Leaders' Summit and the ministerial track in 2026; the theme and summit outcomes belong in current affairs notes. The New Development Bank (NDB) is headquartered in Shanghai, and the Contingent Reserve Arrangement (CRA) is a BRICS financial safety net.",
+            "**Source check:** PIB Release ID 2295733, 6 August 2026 (Tenth BRICS Industry Ministers' Meeting concludes in Jaipur under India's BRICS Chairship 2026)."
+          ]
+        ],
+        [
+          "note",
+          "Trap fix: Jaipur is the 2026 BRICS ministerial city (Industry 6 August; Trade 7 August). Anchor the question to the 10th Industry Ministers' Meeting and 6 August 2026 = Jaipur; do not let other Gujarat event venues pull you to Ahmedabad."
+        ],
+        [
+          "h2",
+          "4.3 Mountain passes of India - map the pass to its valley (Q6)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Pass",
+              "State / UT",
+              "Connects / route",
+              "Note"
+            ],
+            [
+              "Khardung La",
+              "Ladakh",
+              "Leh with the Shyok and Nubra valleys (Leh-Nubra road)",
+              "One of the world's highest motorable passes, about 5,359 m; the quiz answer"
+            ],
+            [
+              "Rohtang Pass",
+              "Himachal Pradesh",
+              "Manali (Kullu) with Lahaul and Spiti",
+              "About 3,978 m; gateway to Lahaul; closes in winter - your quiz choice"
+            ],
+            [
+              "Nathu La",
+              "Sikkim",
+              "India-China border (Sikkim-Tibet)",
+              "About 4,310 m; border trade route; near Gangtok"
+            ],
+            [
+              "Banihal Pass",
+              "Jammu and Kashmir",
+              "Jammu region with Kashmir Valley across the Pir Panjal",
+              "Jawahar Tunnel (Banihal tunnel) and the new Banihal bypass; not in Ladakh"
+            ],
+            [
+              "Zoji La",
+              "Jammu and Kashmir / Ladakh route",
+              "Srinagar with Kargil and Leh (Srinagar-Leh highway)",
+              "Zoji La tunnel under construction; key high-altitude pass on the Srinagar-Leh axis"
+            ],
+            [
+              "Shipki La",
+              "Himachal Pradesh",
+              "Kinnaur (India) with Tibet (China)",
+              "On the Sutlej river route; Indo-China border pass"
+            ],
+            [
+              "Lipulekh",
+              "Uttarakhand",
+              "Pithoragarh (India)-Tibet (China)-Nepal trijunction",
+              "Route for the Kailash Mansarovar pilgrimage"
+            ],
+            [
+              "Bomdi La / Se La / Diphu",
+              "Arunachal Pradesh",
+              "Tawang and other border sectors",
+              "Se La connects Tawang with Dirang; Bomdi La is on the Tezpur-Tawang road"
+            ]
+          ],
+          [
+            1.15,
+            1.2,
+            2.1,
+            2.1
+          ],
+          7.3
+        ],
+        [
+          "note",
+          "Memory strip: Leh-Nubra = Khardung La | Srinagar-Leh = Zoji La | Manali-Lahaul = Rohtang | Sikkim-China = Nathu La | Kinnaur-China = Shipki La | Uttarakhand trijunction = Lipulekh."
+        ],
+        [
+          "h2",
+          "4.4 Citizenship - Article 11 and the Part II map (Q7)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Article",
+              "Subject",
+              "Key point"
+            ],
+            [
+              "Article 5",
+              "Citizenship at the commencement of the Constitution",
+              "Domicile in India plus born in India, or either parent born in India, or ordinarily resident for five years before commencement"
+            ],
+            [
+              "Article 6",
+              "Rights of citizenship of persons who migrated to India from Pakistan",
+              "Distinguishes migration before/after 19 July 1947 and before commencement"
+            ],
+            [
+              "Article 7",
+              "Rights of citizenship of certain migrants to Pakistan",
+              "Persons who migrated to Pakistan after 1 March 1947 do not have citizenship rights under Articles 6, 8 or 9, subject to exceptions"
+            ],
+            [
+              "Article 8",
+              "Rights of citizenship of persons of Indian origin residing outside India",
+              "Registration with the Indian diplomatic or consular representative"
+            ],
+            [
+              "Article 9",
+              "Persons voluntarily acquiring foreign citizenship",
+              "Shall not be citizens of India (voluntary acquisition of a foreign state's citizenship)"
+            ],
+            [
+              "Article 10",
+              "Continuance of the rights of citizenship",
+              "Continues subject to laws made by Parliament"
+            ],
+            [
+              "Article 11",
+              "Parliament to regulate the right of citizenship by law",
+              "Explicit power to make provisions on acquisition, termination and all other citizenship matters - the quiz answer"
+            ]
+          ],
+          [
+            0.75,
+            2.1,
+            3.6
+          ],
+          7.4
+        ],
+        [
+          "bullets",
+          [
+            "**Part II of the Constitution (Articles 5-11)** deals with citizenship; it is not a fundamental right. Article 19 (right to freedom) and Articles 14, 21 are in Part III (Fundamental Rights) - your quiz choice Article 19 was a category error.",
+            "**Citizenship Act, 1955:** acquisition by birth, descent, registration, naturalisation and incorporation of territory; loss by renunciation, termination and deprivation. The Act was amended in 2019 (Citizenship Amendment Act) for specified minority communities from Afghanistan, Bangladesh and Pakistan who entered India on or before 31 December 2014.",
+            "**Neighbouring facts:** the Constitution uses 'citizen' and 'person' carefully; Domicile is dealt with in Part II; CAA/NRC discussions are separate from Article 11's enabling power."
+          ]
+        ],
+        [
+          "h2",
+          "4.5 Ancient centres of learning - who patronised what (Q8)"
+        ],
+        [
+          "table",
+          [
+            [
+              "University / centre",
+              "Location",
+              "Period and patronage",
+              "Signature facts"
+            ],
+            [
+              "Nalanda Mahavihara",
+              "Nalanda district, Bihar (near Rajgir)",
+              "Founded in the Gupta era; patronised by Gupta and Pala rulers; destroyed in the late 12th century (c. 1193)",
+              "The quiz answer; Mahayana Buddhist plus multidisciplinary teaching; Chinese pilgrims Xuanzang (Hiuen Tsang) and Yijing (I-tsing) studied here; UNESCO World Heritage Site (2016)"
+            ],
+            [
+              "Takshashila (Taxila)",
+              "Taxila, Punjab, Pakistan (Gandhara)",
+              "Ancient centre from about the 6th century BCE; Mauryan and later patronage",
+              "Chanakya/Kautilya; students from across Asia; not in Bihar and not a Gupta/Pala foundation - your quiz choice"
+            ],
+            [
+              "Vikramashila",
+              "Bhagalpur district, Bihar",
+              "Pala king Dharmapala (8th century CE)",
+              "Tantric Buddhist university; Atisha Dipankara; destroyed in the 12th century"
+            ],
+            [
+              "Odantapuri",
+              "Bihar Sharif, Bihar",
+              "Pala period (Dharmapala)",
+              "Buddhist monastery-university; destroyed in the 12th century"
+            ],
+            [
+              "Somapura Mahavihara",
+              "Paharpur, Naogaon, Bangladesh",
+              "Pala king Dharmapala (8th century)",
+              "Largest Buddhist vihara in the Indian subcontinent; UNESCO World Heritage Site (1985)"
+            ],
+            [
+              "Vallabhi",
+              "Saurashtra, Gujarat",
+              "Maitraka dynasty (6th-8th centuries)",
+              "Hinayana Buddhist and Hindu learning; Chinese visitor Yijing mentioned it"
+            ],
+            [
+              "Pushpagiri",
+              "Kadapa district, Andhra Pradesh",
+              "4th-12th centuries; Pallava/Chola/Vishnukundina patronage",
+              "Buddhist centre visited by Xuanzang; not Pala Bihar"
+            ]
+          ],
+          [
+            1.2,
+            1.35,
+            1.6,
+            2.3
+          ],
+          7.1
+        ],
+        [
+          "note",
+          "Trap fix: Nalanda = Bihar, Gupta foundation + Pala patronage, destroyed around 1193 (Bakhtiyar Khilji's raid). Takshashila = Pakistan, older Gandhara centre. Vikramashila/Odantapuri/Somapura = Pala period; do not mix them with Gupta-founded Nalanda."
+        ],
+        [
+          "h2",
+          "4.6 Digestion - liver, bile and the gallbladder (Q14)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Organ / structure",
+              "Secretion or role",
+              "Key facts"
+            ],
+            [
+              "Liver",
+              "Secretes bile continuously",
+              "Largest internal organ and largest gland; hepatocytes make bile salts and bile pigments (bilirubin from haemoglobin breakdown); bile flows through hepatic ducts to the gallbladder"
+            ],
+            [
+              "Gallbladder",
+              "Stores and concentrates bile",
+              "Releases bile into the duodenum via the common bile duct when cholecystokinin (CCK) is stimulated by fatty chyme; does NOT produce bile"
+            ],
+            [
+              "Bile",
+              "Emulsifies fats (no digestive enzymes)",
+              "Bile salts break fat into small droplets; neutralises acidic chyme; aids absorption of fat-soluble vitamins A, D, E and K; excess cholesterol/bilirubin carried out"
+            ],
+            [
+              "Pancreas",
+              "Secretes pancreatic juice and hormones",
+              "Exocrine acini: amylase, lipase, trypsinogen; endocrine islets: insulin (beta cells) and glucagon (alpha cells); your quiz choice - it does not secrete bile"
+            ],
+            [
+              "Duodenum",
+              "Receives bile and pancreatic juice",
+              "First part of small intestine; hepatopancreatic ampulla (ampulla of Vater) opens into it"
+            ],
+            [
+              "Spleen",
+              "Filters blood; immune function",
+              "Lymphoid organ; destroys old red blood cells; stores blood; no role in bile secretion"
+            ]
+          ],
+          [
+            1.05,
+            1.65,
+            3.75
+          ],
+          7.4
+        ],
+        [
+          "note",
+          "One-line map: liver makes bile -> gallbladder stores and concentrates it -> common bile duct delivers it to the duodenum -> bile emulsifies fat. Pancreas makes pancreatic juice (lipase, amylase, trypsinogen) and insulin/glucagon; spleen filters blood."
+        ],
+        [
+          "h2",
+          "4.7 Atmosphere - layers and the ozone layer (Q15)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Layer",
+              "Approximate height",
+              "Key features",
+              "Exam hook"
+            ],
+            [
+              "Troposphere",
+              "0 to about 8 km (poles) / 18 km (equator)",
+              "Weather, clouds, water vapour; temperature falls with height (lapse rate); about 75-80% of atmospheric mass",
+              "All weather happens here; densest layer"
+            ],
+            [
+              "Stratosphere",
+              "About 10 to 50 km",
+              "Ozone layer mainly 15-35 km (peak around 20-30 km); absorbs solar UV-B; temperature rises with height (inversion); jet aircraft cruise here",
+              "Highest ozone concentration - the quiz answer; your choice mesosphere was wrong"
+            ],
+            [
+              "Mesosphere",
+              "About 50 to 85 km",
+              "Coldest layer (mesopause about -90 degrees C); meteors burn up here",
+              "Meteors, not ozone - your quiz choice"
+            ],
+            [
+              "Thermosphere",
+              "About 85 to 600 km",
+              "Temperature rises sharply; auroras and the ionosphere; International Space Station orbits in the lower thermosphere",
+              "Auroras and ISS"
+            ],
+            [
+              "Exosphere",
+              "Above about 600 km",
+              "Atoms escape to space; satellites orbit",
+              "Outermost layer"
+            ]
+          ],
+          [
+            1.0,
+            1.55,
+            2.35,
+            1.55
+          ],
+          7.4
+        ],
+        [
+          "bullets",
+          [
+            "**Ozone (O3):** triatomic oxygen; stratospheric ozone is the 'good ozone' shield that absorbs UV-B (280-315 nm) and UV-C; tropospheric ozone near the ground is a pollutant. Dobson Unit (DU) measures total column ozone; the ozone hole is over Antarctica, linked to chlorofluorocarbons (CFCs) and addressed by the Montreal Protocol (1987).",
+            "**Atmospheric composition (dry air, Q10 answered correctly):** nitrogen about 78%, oxygen about 21%, argon about 0.93%, carbon dioxide about 0.04% (440 ppm), plus trace gases.",
+            "**Layer order from the surface:** troposphere -> stratosphere -> mesosphere -> thermosphere -> exosphere. Temperature trends: falls, rises, falls, rises."
+          ]
+        ],
+        [
+          "h2",
+          "4.8 Quick recall and today's already-correct GK"
+        ],
+        [
+          "table",
+          [
+            [
+              "Prompt",
+              "Answer"
+            ],
+            [
+              "Host of the 20th Asian Games 2026 and India's medal tally",
+              "Aichi-Nagoya, Japan; 85 medals (21 gold, 27 silver, 37 bronze), 4th"
+            ],
+            [
+              "India's medals at the 2026 Asian Para Games",
+              "114 medals (30 gold, 35 silver, 49 bronze), 4th"
+            ],
+            [
+              "2026 Commonwealth Games host and India's medals",
+              "Glasgow, Scotland; 39 medals (13 gold, 17 silver, 9 bronze), 4th"
+            ],
+            [
+              "Host of the 10th BRICS Industry Ministers' Meeting (6 Aug 2026)",
+              "Jaipur, Rajasthan (PartNIR)"
+            ],
+            [
+              "Pass connecting Leh with the Nubra/Shyok valleys",
+              "Khardung La (Ladakh)"
+            ],
+            [
+              "Article empowering Parliament to regulate citizenship by law",
+              "Article 11 (Part II, Articles 5-11)"
+            ],
+            [
+              "Ancient Bihar university patronised by Gupta and Pala rulers",
+              "Nalanda Mahavihara"
+            ],
+            [
+              "Organ that secretes bile (and the organ that stores it)",
+              "Liver (gallbladder stores and concentrates)"
+            ],
+            [
+              "Atmospheric layer with the highest ozone concentration",
+              "Stratosphere (about 15-35 km)"
+            ],
+            [
+              "2026 Nobel Prize in Chemistry (Q3, answered correctly)",
+              "Henri B. Kagan and Kenso Soai - non-linear effects and autocatalysis in asymmetric organic synthesis"
+            ],
+            [
+              "AISHE 2023-24 GER and enrolment (Q5, answered correctly)",
+              "GER 30.0% (age 18-23); enrolment 4.50 crore; female GER 31.2; GPI 1.08; released 8 July 2026"
+            ],
+            [
+              "Repo rate (Q9, answered correctly)",
+              "Rate at which commercial banks borrow short-term funds from the RBI against eligible securities"
+            ],
+            [
+              "Gas about 78% of dry air (Q10)",
+              "Nitrogen"
+            ],
+            [
+              "Strait separating Sri Lanka from Tamil Nadu (Q11)",
+              "Palk Strait (Bay of Bengal to Gulf of Mannar)"
+            ],
+            [
+              "Vitamin C chemical name (Q12)",
+              "Ascorbic acid (prevents scurvy)"
+            ],
+            [
+              "Governor-General who abolished Sati in 1829 (Q13)",
+              "Lord William Bentinck (Bengal Sati Regulation XVII, 1829)"
+            ]
+          ],
+          [
+            2.75,
+            3.7
+          ],
+          7.8
+        ],
+        [
+          "h1",
+          "5. Focus Zone C - General English: one-word, spelling, context and modifier"
+        ],
+        [
+          "callout",
+          "**Why this zone:** 11 of 15 English questions were correct (66.67%). The 4 misses cover four different skills - one-word substitution (hedonist), spelling (acknowledgement), vocabulary in context (avert) and dangling modifiers - so each needs one short, separate fix rather than a big grammar revision."
+        ],
+        [
+          "h2",
+          "5.1 One-word substitutions - philosophy and character words (Q18)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Word",
+              "Meaning",
+              "Trap / memory link"
+            ],
+            [
+              "Hedonist",
+              "A person who believes that pleasure is the highest good; one who pursues pleasure as the chief aim of life",
+              "Greek hedone = pleasure; the quiz answer - not ascetic"
+            ],
+            [
+              "Ascetic",
+              "A person who practises severe self-discipline and abstains from all forms of pleasure",
+              "Your quiz choice; opposite of hedonist; from Greek askesis = exercise/training"
+            ],
+            [
+              "Stoic",
+              "A person who can endure pain or hardship without showing feelings or complaining",
+              "Zeno founded Stoicism; calm indifference, not pleasure-seeking"
+            ],
+            [
+              "Epicurean",
+              "Devoted to pleasure, especially fine food and comfort; a follower of Epicurus",
+              "Close to hedonist but often used for refined/sensory pleasures"
+            ],
+            [
+              "Altruist",
+              "A person who is unselfish and selflessly concerned with the welfare of others",
+              "Altruism = selfless concern; opposite of egoism"
+            ],
+            [
+              "Egoist",
+              "A person who believes self-interest is the basis of morality; a self-centred person",
+              "Egoist = self-interest; egotist = talks about oneself constantly"
+            ],
+            [
+              "Cynic",
+              "A person who believes people are motivated mainly by self-interest and questions accepted conventions",
+              "From Greek kynikos = dog-like; Diogenes"
+            ],
+            [
+              "Sybarite",
+              "A person devoted to luxury and pleasure",
+              "From Sybaris, an ancient Greek city known for luxury"
+            ],
+            [
+              "Misanthrope",
+              "A person who dislikes and avoids other people",
+              "Misanthropy = hatred of mankind; opposite philanthropist"
+            ],
+            [
+              "Philanthropist",
+              "A person who donates money and support to good causes",
+              "Philanthropy = love of mankind"
+            ],
+            [
+              "Fatalist",
+              "A person who believes all events are predetermined and cannot be changed",
+              "Fate/fatalism; different from optimist/pessimist"
+            ]
+          ],
+          [
+            1.05,
+            2.6,
+            2.8
+          ],
+          7.5
+        ],
+        [
+          "note",
+          "Memory fix: hedone = pleasure -> hedonist; askesis = self-denial -> ascetic. An ascetic says no to pleasure; a hedonist says pleasure is the highest good. An epicurean is a refined pleasure-seeker; a stoic puts up with pain."
+        ],
+        [
+          "h2",
+          "5.2 Spelling - the acknowledgement family and high-frequency errors (Q19)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Correct spelling",
+              "Common wrong form",
+              "Memory hook"
+            ],
+            [
+              "Acknowledgement",
+              "Acknowlegement / Acknowldgement / Aknowledgement",
+              "ac + know + ledge + ment = acknowledge + ment; keep the 'e' before -ment (British/Indian exam form)"
+            ],
+            [
+              "Accommodation",
+              "Accomodation",
+              "Double c, double m: a-cc-o-mm-odation"
+            ],
+            [
+              "Committee",
+              "Commitee / Comittee",
+              "Double m, double t, double e: com-mi-tt-ee"
+            ],
+            [
+              "Occurrence",
+              "Occurence / Ocurrence",
+              "Double c, double r: o-cc-u-rr-ence"
+            ],
+            [
+              "Separate",
+              "Seperate",
+              "There is 'a rat' in sep-A-RAT-e"
+            ],
+            [
+              "Definitely",
+              "Definately",
+              "de + finite + ly; 'finite' has i-t-e"
+            ],
+            [
+              "Receive",
+              "Recieve",
+              "i before e except after c: rec-ei-ve"
+            ],
+            [
+              "Privilege",
+              "Priviledge",
+              "No 'd': privi + lege"
+            ],
+            [
+              "Maintenance",
+              "Maintainance",
+              "main + ten + ance (not maintain-ance)"
+            ],
+            [
+              "Environment",
+              "Enviroment",
+              "en + viron + ment; keep the 'n'"
+            ],
+            [
+              "Bureaucracy",
+              "Beaurocracy",
+              "bureau + cracy; not beauro"
+            ],
+            [
+              "Millennium",
+              "Millenium",
+              "Double l, double n: mill-enn-ium"
+            ],
+            [
+              "Harassment",
+              "Harrassment",
+              "One r, double s: ha-rass-ment"
+            ],
+            [
+              "Questionnaire",
+              "Questionaire",
+              "q-u-e-s-t-i-o-n-n-a-i-r-e (double n in the middle)"
+            ],
+            [
+              "Liaison",
+              "Liason",
+              "li + ai + son (two vowels a-i)"
+            ],
+            [
+              "Embarrass",
+              "Embaras",
+              "Double r, double s: em-ba-rr-ass"
+            ]
+          ],
+          [
+            1.2,
+            1.8,
+            3.45
+          ],
+          7.4
+        ],
+        [
+          "bullets",
+          [
+            "**Root trick for acknowledgement:** acknowledge = ac + know + ledge; add -ment -> acknowledgement. The silent 'k' in know stays, and the 'e' before -ment is kept in Indian/British spelling (American 'acknowledgment' is also valid, but exam options use the -ement form).",
+            "**Spelling strategy:** break the word into prefix + root + suffix; watch doubled consonants in accommodation, committee, occurrence, millennium, embarrass; watch vowel order in separate, definitely, bureaucracy, liaison."
+          ]
+        ],
+        [
+          "h2",
+          "5.3 Vocabulary in context - avert, prevent and the near-neighbours (Q22)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Word",
+              "Meaning",
+              "Typical collocations",
+              "Trap check"
+            ],
+            [
+              "Avert",
+              "To turn away or prevent something undesirable from happening",
+              "avert an outbreak, avert a disaster, avert a crisis, avert war",
+              "The quiz answer: 'Timely vaccination can avert major livestock outbreaks'"
+            ],
+            [
+              "Prevent",
+              "To stop something from happening",
+              "prevent disease, prevent an accident",
+              "Broader synonym; not offered as an option in Q22"
+            ],
+            [
+              "Avoid",
+              "To keep away from or not do something",
+              "avoid contact, avoid mistakes",
+              "Needs a person/agent; less natural with 'outbreak'"
+            ],
+            [
+              "Forestall",
+              "To act in advance to prevent something",
+              "forestall criticism, forestall a shortage",
+              "Formal; implies anticipating first"
+            ],
+            [
+              "Mitigate",
+              "To make something less severe or serious",
+              "mitigate the impact, mitigate losses",
+              "Reduces severity, not complete prevention"
+            ],
+            [
+              "Alleviate",
+              "To make pain or suffering less severe",
+              "alleviate poverty, alleviate pain",
+              "Relief, not prevention"
+            ],
+            [
+              "Provoke",
+              "To stimulate or incite a reaction",
+              "provoke anger, provoke an outbreak",
+              "Opposite sense - would make outbreaks more likely"
+            ],
+            [
+              "Accelerate",
+              "To increase the speed of",
+              "accelerate growth, accelerate an outbreak",
+              "Your quiz choice - opposite of preventing an outbreak"
+            ],
+            [
+              "Worsen",
+              "To make or become worse",
+              "worsen the situation",
+              "Opposite of what vaccination does"
+            ],
+            [
+              "Deter",
+              "To discourage from acting",
+              "deter predators, deter theft",
+              "Used with agents, not outbreaks"
+            ]
+          ]
+        ],
+        [
+          "note",
+          "Avert vs advert: avert = prevent/turn away; advert = refer to or an advertisement. Do not confuse the two."
+        ],
+        [
+          "h2",
+          "5.4 Dangling modifiers - make the doer the subject (Q26)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Pattern / sentence",
+              "Correct version",
+              "Why"
+            ],
+            [
+              "Q26 - Walking through the orchard, ...",
+              "Walking through the orchard, the inspector noticed heavily pruned citrus trees.",
+              "The inspector is the one walking; the participial phrase modifies 'inspector'"
+            ],
+            [
+              "Faulty: Walking through the orchard, the citrus trees looked heavily pruned.",
+              "Use the inspector version, or write 'As the inspector walked through the orchard, the citrus trees looked heavily pruned.'",
+              "Trees cannot walk; the modifier has no logical noun to attach to - this was your quiz choice"
+            ],
+            [
+              "Faulty: Walking through the orchard, the irrigation pipes leaked steadily.",
+              "Walking through the orchard, the inspector saw that the irrigation pipes leaked steadily.",
+              "Pipes cannot walk"
+            ],
+            [
+              "Faulty: Walking through the orchard, dark clouds covered the western ridge.",
+              "Walking through the orchard, the inspector saw dark clouds covering the western ridge.",
+              "Clouds cannot walk"
+            ],
+            [
+              "Having finished the experiment, the report was written by the scientist.",
+              "Having finished the experiment, the scientist wrote the report.",
+              "The scientist finished the experiment and wrote the report"
+            ],
+            [
+              "After sowing the seeds, the field was irrigated.",
+              "After sowing the seeds, the farmer irrigated the field.",
+              "The farmer sowed the seeds and irrigated the field"
+            ],
+            [
+              "Driving through the village, the new road looked smooth.",
+              "Driving through the village, we saw that the new road looked smooth.",
+              "The speakers were driving, not the road"
+            ],
+            [
+              "To improve soil health, compost was added by the farmers.",
+              "To improve soil health, the farmers added compost.",
+              "The farmers are the ones acting to improve soil health"
+            ]
+          ],
+          [
+            1.9,
+            2.35,
+            2.2
+          ],
+          7.3
+        ],
+        [
+          "bullets",
+          [
+            "**Rule:** a participial phrase at the start of a sentence ('Walking through the orchard, ...', 'Having finished the experiment, ...') must modify the subject of the main clause, and that subject must be the doer of the action in the phrase.",
+            "**Two fixes:** (1) make the doer the subject of the main clause; or (2) expand the modifier into a full clause ('As the inspector walked through the orchard, ...').",
+            "**Misplaced modifier vs dangling modifier:** a misplaced modifier is in the wrong position (ambiguous attachment); a dangling modifier has no noun it can logically modify. Both are fixed by putting the modifier next to the word it describes, or by naming the doer."
+          ]
+        ],
+        [
+          "h2",
+          "5.5 Around the grammar already answered correctly - keep it warm"
+        ],
+        [
+          "table",
+          [
+            [
+              "Rule / item",
+              "Correct pattern from the quiz",
+              "Why it is right"
+            ],
+            [
+              "Candid synonym (Q16)",
+              "Candid = frank, truthful, straightforward",
+              "Not secretive, deceitful or hesitant"
+            ],
+            [
+              "Obstinate antonym (Q17)",
+              "Obstinate (stubborn) opposite = flexible",
+              "Stubborn, rigid, headstrong are synonyms"
+            ],
+            [
+              "Idiom - cut corners (Q20)",
+              "To do something cheaply or carelessly to save time or money",
+              "Not hedges or delegation"
+            ],
+            [
+              "Either ... or agreement (Q21)",
+              "Either the agronomist or the field assistants were responsible for the log.",
+              "Verb agrees with the nearer subject (field assistants, plural -> were)"
+            ],
+            [
+              "Principal vs principle (Q23)",
+              "The college principal emphasised the principle of academic honesty.",
+              "Principal = head (or main); principle = rule/standard"
+            ],
+            [
+              "Fill in the blanks (Q24)",
+              "Because the report was inconclusive, officials requested a thorough re-examination.",
+              "Inconclusive -> thorough; logic pair"
+            ],
+            [
+              "Reading comprehension (Q25)",
+              "Targeted input delivery can cut waste while maintaining yields.",
+              "Directly supported by the excerpt on precision agriculture"
+            ],
+            [
+              "Idiom - call it a day (Q27)",
+              "To stop working for the remainder of the day",
+              "Not postpone a decision"
+            ],
+            [
+              "Subjunctive after 'insist' (Q28)",
+              "The director insisted that every sample be stored at four degrees Celsius.",
+              "Mandative verb takes base subjunctive 'be stored'"
+            ],
+            [
+              "Active voice (Q29)",
+              "The institute has released a new drought-tolerant pulse variety.",
+              "Present perfect passive 'has been released' -> 'has released'"
+            ],
+            [
+              "Sentence rearrangement (Q30)",
+              "Q-R-P-S: rural agri-enterprises supply clean biomass fuel by converting crop stalks into pellets while raising village incomes.",
+              "Subject + verb phrase + method + added benefit"
+            ]
+          ],
+          [
+            1.4,
+            2.55,
+            2.5
+          ],
+          7.3
+        ],
+        [
+          "h2",
+          "5.6 Practice set - 8 items (answers below)"
+        ],
+        [
+          "numbers",
+          [
+            "Select the one-word substitute: 'a person who believes that pleasure is the highest good': (a) stoic (b) ascetic (c) hedonist (d) altruist.",
+            "Select the one-word substitute: 'a person who practises severe self-discipline and abstains from pleasures': (a) hedonist (b) ascetic (c) egoist (d) cynic.",
+            "Which option shows the correct spelling of the noun meaning a formal public statement or announcement? (a) Acknowlegement (b) Acknowldgement (c) Aknowledgement (d) Acknowledgement.",
+            "Fill in: 'Timely vaccination can ____ major livestock outbreaks during the monsoon.' (a) provoke (b) accelerate (c) avert (d) worsen.",
+            "Select the sentence that avoids a dangling modifier: (a) Walking through the orchard, the citrus trees looked heavily pruned. (b) Walking through the orchard, the irrigation pipes leaked steadily. (c) Walking through the orchard, the inspector noticed heavily pruned citrus trees. (d) Walking through the orchard, dark clouds covered the western ridge.",
+            "Choose the word closest in meaning to 'mitigate': (a) aggravate (b) alleviate (c) provoke (d) accelerate.",
+            "Choose the correctly spelt word: (a) Accomodation (b) Acommodation (c) Accommodation (d) Acomodation.",
+            "Fill in: 'Either the agronomist or the field assistants ____ responsible for the log.' (a) was (b) were (c) is (d) has been."
+          ]
+        ],
+        [
+          "table",
+          [
+            [
+              "Q",
+              "Answer",
+              "Why"
+            ],
+            [
+              "1",
+              "(c) hedonist",
+              "Hedone = pleasure; an ascetic practises self-denial; a stoic endures without complaint; an altruist cares for others"
+            ],
+            [
+              "2",
+              "(b) ascetic",
+              "Askesis = training/self-discipline; abstains from pleasure"
+            ],
+            [
+              "3",
+              "(d) Acknowledgement",
+              "a-c-k-n-o-w-l-e-d-g-e-m-e-n-t; keep the 'e' before -ment"
+            ],
+            [
+              "4",
+              "(c) avert",
+              "Avert = prevent an undesirable event; provoke/accelerate/worsen are opposite in sense"
+            ],
+            [
+              "5",
+              "(c)",
+              "The inspector is the doer of 'walking'; trees, pipes and clouds cannot walk"
+            ],
+            [
+              "6",
+              "(b) alleviate",
+              "Mitigate/alleviate = make less severe; aggravate/provoke/accelerate increase or worsen"
+            ],
+            [
+              "7",
+              "(c) Accommodation",
+              "Double c and double m: a-cc-o-mm-odation"
+            ],
+            [
+              "8",
+              "(b) were",
+              "With either ... or, the verb agrees with the nearer subject (field assistants = plural)"
+            ]
+          ],
+          [
+            0.35,
+            1.65,
+            3.95
+          ],
+          7.8
+        ],
+        [
+          "h1",
+          "6. Focus Zone D - Quantitative Aptitude: 14/15, one trig trap + maintenance card"
+        ],
+        [
+          "callout",
+          "**Why this zone is short:** QA was the strongest section (14/15, 91.67%). The only miss is Q60, a reciprocal-ratio slip; no new Quant weekend plan is required. Keep the 5-hour plan for Saturday 2 and Sunday 3 January 2027 from the 25 Dec digest as written, and use this section as a 15-20 minute maintenance add-on."
+        ],
+        [
+          "h2",
+          "6.1 Today's QA scorecard - 14 of 15 correct"
+        ],
+        [
+          "table",
+          [
+            [
+              "Topic / question",
+              "Result",
+              "Formula or method used"
+            ],
+            [
+              "Whole numbers and divisibility - Q46 (LCM of 6, 8, 12; smallest 3-digit multiple)",
+              "Correct",
+              "LCM = 24; 24 x 5 = 120"
+            ],
+            [
+              "Percentage - Q47 (A is 25% more than B; B less than A)",
+              "Correct",
+              "(25/125) x 100 = 20%"
+            ],
+            [
+              "Ratio and proportion - Q48 (triangle angles 2:3:4; largest)",
+              "Correct",
+              "(4/9) x 180 = 80 degrees"
+            ],
+            [
+              "Square roots and decimals - Q49",
+              "Correct",
+              "sqrt(0.0625) = 0.25; sqrt(0.0081) = 0.09; total 0.34"
+            ],
+            [
+              "Averages - Q50 (5 consecutive odd numbers, average 27; largest)",
+              "Correct",
+              "Middle = 27; largest = 27 + 4 = 31"
+            ],
+            [
+              "Simple interest - Q51 (sum doubles in 8 years; rate)",
+              "Correct",
+              "R = 100/T = 100/8 = 12.5%"
+            ],
+            [
+              "Profit and loss - Q52 (CP Rs 450, 20% profit)",
+              "Correct",
+              "SP = 450 x 1.20 = Rs 540"
+            ],
+            [
+              "Discount - Q53 (MP Rs 1,500, SP Rs 1,275)",
+              "Correct",
+              "(225/1500) x 100 = 15%"
+            ],
+            [
+              "Time and distance - Q54 (60 km/h for 2.5 h + 80 km/h for 1.5 h)",
+              "Correct",
+              "150 + 120 = 270 km"
+            ],
+            [
+              "Pipes and cisterns - Q55 (inlet 6 h, leak 10 h)",
+              "Correct",
+              "1/6 - 1/10 = 1/15 -> 15 hours"
+            ],
+            [
+              "School algebra - Q56 (a - b = 4, ab = 12; a^2 + b^2)",
+              "Correct",
+              "4^2 + 2(12) = 40"
+            ],
+            [
+              "Circles and tangents - Q57 (point 25 cm, radius 7 cm; tangent)",
+              "Correct",
+              "sqrt(25^2 - 7^2) = 24 cm"
+            ],
+            [
+              "Mensuration - sphere - Q58 (radius 3 cm; volume)",
+              "Correct",
+              "(4/3) pi x 27 = 36 pi cubic cm"
+            ],
+            [
+              "Heights and distances - Q59 (20 m ladder, 30 degrees; height)",
+              "Correct",
+              "20 sin 30 = 10 m"
+            ],
+            [
+              "Trigonometric ratios - Q60 (sin theta = 3/5; find sec theta)",
+              "Missed",
+              "cos = 4/5 -> sec = 5/4; your answer 3/4 is tan theta"
+            ]
+          ],
+          [
+            3.0,
+            0.6,
+            2.85
+          ],
+          7.5
+        ],
+        [
+          "h2",
+          "6.2 Q60 fix - the right-triangle ratio map"
+        ],
+        [
+          "table",
+          [
+            [
+              "Ratio",
+              "Definition (SOH-CAH-TOA)",
+              "Value for sin theta = 3/5",
+              "Trap answer"
+            ],
+            [
+              "sin theta",
+              "opposite / hypotenuse",
+              "3/5 (given)",
+              "-"
+            ],
+            [
+              "cos theta",
+              "adjacent / hypotenuse",
+              "4/5",
+              "Option (a) 4/5"
+            ],
+            [
+              "tan theta",
+              "opposite / adjacent",
+              "3/4",
+              "Your answer 3/4 - this is tan, not sec"
+            ],
+            [
+              "cot theta",
+              "adjacent / opposite",
+              "4/3",
+              "Reciprocal of tan"
+            ],
+            [
+              "sec theta",
+              "hypotenuse / adjacent (1/cos)",
+              "5/4",
+              "Correct answer (option c)"
+            ],
+            [
+              "cosec theta",
+              "hypotenuse / opposite (1/sin)",
+              "5/3",
+              "Option (d) 5/3"
+            ]
+          ],
+          [
+            0.95,
+            1.85,
+            1.85,
+            1.75
+          ],
+          7.7
+        ],
+        [
+          "bullets",
+          [
+            "**Construction:** sin theta = opposite/hypotenuse = 3/5, so take opposite = 3 and hypotenuse = 5. By Pythagoras, adjacent = sqrt(5^2 - 3^2) = sqrt(16) = 4. The triangle is the classic 3-4-5 right triangle.",
+            "**Reciprocal pairs:** sin = 1/cosec, cos = 1/sec, tan = 1/cot (and the reverse). Q60 asked for sec; sec = 1/cos = hypotenuse/adjacent = 5/4.",
+            "**Pythagorean identities:** sin^2(theta) + cos^2(theta) = 1; 1 + tan^2(theta) = sec^2(theta); 1 + cot^2(theta) = cosec^2(theta). Check: 1 + (3/4)^2 = 1 + 9/16 = 25/16 = (5/4)^2.",
+            "**Quadrant signs:** for an acute angle theta is in Quadrant I, so all ratios are positive. In general use ASTC: All positive in QI; Sin (and cosec) positive in QII; Tan (and cot) positive in QIII; Cos (and sec) positive in QIV.",
+            "**Keep these triples ready:** 3-4-5, 5-12-13, 8-15-17, 7-24-25, 9-40-41, 20-21-29. Any sin/cos value built from them converts to the other five ratios in seconds."
+          ]
+        ],
+        [
+          "h2",
+          "6.3 Maintenance drill - 10 questions (15 minutes)"
+        ],
+        [
+          "numbers",
+          [
+            "If theta is acute and sin(theta) = 3/5, find cos(theta), tan(theta) and sec(theta).",
+            "If theta is acute and cos(theta) = 12/13, find sin(theta) and cosec(theta).",
+            "A ladder 13 m long leans against a vertical wall with its foot 5 m from the wall. How high up the wall does it reach?",
+            "The interior angles of a triangle are in the ratio 3 : 4 : 5. Find the largest angle.",
+            "The average of 5 consecutive even numbers is 30. Find the largest number.",
+            "At what annual rate of simple interest will a sum double itself in 10 years?",
+            "Find the difference between compound interest and simple interest on Rs 12,000 for 2 years at 5% per annum, compounded annually.",
+            "What is the smallest three-digit whole number exactly divisible by 6, 8 and 12?",
+            "From a point 10 cm away from the centre of a circle of radius 6 cm, find the length of the tangent.",
+            "If a - b = 3 and ab = 10, find the value of a^2 + b^2."
+          ]
+        ],
+        [
+          "h2",
+          "6.4 Maintenance drill - answer key"
+        ],
+        [
+          "table",
+          [
+            [
+              "Q",
+              "Answer",
+              "Working"
+            ],
+            [
+              "1",
+              "cos = 4/5; tan = 3/4; sec = 5/4",
+              "3-4-5 triangle; adjacent = 4; sec = 1/cos = 5/4"
+            ],
+            [
+              "2",
+              "sin = 5/13; cosec = 13/5",
+              "5-12-13 triangle; opposite = sqrt(169 - 144) = 5; cosec = 1/sin"
+            ],
+            [
+              "3",
+              "12 m",
+              "Height = sqrt(13^2 - 5^2) = sqrt(169 - 25) = sqrt(144) = 12 m"
+            ],
+            [
+              "4",
+              "75 degrees",
+              "Sum of parts = 12; largest = (5/12) x 180 = 75 degrees"
+            ],
+            [
+              "5",
+              "34",
+              "Middle even number = 30; numbers 26, 28, 30, 32, 34; largest = 34"
+            ],
+            [
+              "6",
+              "10%",
+              "SI = P when sum doubles; P = P x R x 10 / 100 -> R = 100/10 = 10%"
+            ],
+            [
+              "7",
+              "Rs 30",
+              "CI - SI (2 years) = P(r/100)^2 = 12,000 x (0.05)^2 = 12,000 x 0.0025 = Rs 30"
+            ],
+            [
+              "8",
+              "120",
+              "LCM(6, 8, 12) = 24; smallest 3-digit multiple = 24 x 5 = 120"
+            ],
+            [
+              "9",
+              "8 cm",
+              "Tangent = sqrt(10^2 - 6^2) = sqrt(100 - 36) = sqrt(64) = 8 cm"
+            ],
+            [
+              "10",
+              "29",
+              "a^2 + b^2 = (a - b)^2 + 2ab = 3^2 + 2(10) = 9 + 20 = 29"
+            ]
+          ],
+          [
+            0.35,
+            1.65,
+            4.2
+          ],
+          7.8
+        ],
+        [
+          "h2",
+          "6.5 Link to the 2-3 January 2027 weekend plan (from the 25 Dec edition)"
+        ],
+        [
+          "bullets",
+          [
+            "**The 25 Dec plan stays valid:** Saturday 2 January - ratio/mixtures, CI-SI, surds/algebra and error log (150 min); Sunday 3 January - geometry/mensuration, trigonometry, mixed timed mini-test and formula card from memory (150 min). It was built around the eight QA formula traps missed on 25 Dec.",
+            "**Add today's maintenance drill:** do the 10 questions in 6.3 as a 15-minute warm-up on Saturday before Block 1, and again as a 10-minute check on Sunday evening. Aim for 9 or 10 correct.",
+            "**Today's only new item:** the reciprocal-ratio mapping (sin -> cos -> sec). Add one line to the formula card: 'sin = opp/hyp; cos = adj/hyp; sec = hyp/adj = 1/cos'.",
+            "**Pacing:** today's 39 min 29 s for 60 questions is about 39.5 s per question. The test timer is 36 minutes (36 s per question), so practise the maintenance drill with a timer and aim to finish a 15-question section in 8-9 minutes. Speed on easy one-line questions buys time for GK and English checks.",
+            "**Next quiz target:** keep QA at 14+/15, lift GK to 10+/15 and General Agriculture to 12+/15, and finish inside the 36-minute timer. The full 5-hour weekend timetable and 12-question drill with solutions are in Prelims_Revision_Digest_2026-12-25.pdf, Section 6."
+          ]
+        ],
+        [
+          "h1",
+          "7. Syllabus-linked reading - GK and Agriculture (16-27 December 2026)"
+        ],
+        [
+          "callout",
+          "**What this section is:** newspaper-style current-affairs reading limited to the official Paper-I syllabus (General Knowledge and General Agriculture). Every item below was checked against an official PIB release on 29 December 2026; Release IDs are listed in Section 9. This is a current-affairs digest, not a source of exam dates or vacancies - for examination logistics always follow asrb.gov.in."
+        ],
+        [
+          "h2",
+          "7.1 Agriculture and allied sectors"
+        ],
+        [
+          "h3",
+          "A1. Animal Husbandry and Dairying Year-End 2026: milk 253.81 million tonnes and 48.95 lakh KCCs (PIB, 16 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Milk and livestock output:** India retained global No. 1 in milk production with 253.81 million tonnes in 2025-26, contributing 25% of world milk output. Production grew at a CAGR of 5.14% over 12 years from 146.31 million tonnes in 2014-15. Per capita milk availability was 492 g/day in 2025-26 against the world average of 333 g/day.",
+            "**Eggs, meat and cattle productivity:** Egg production rose from 78.48 billion in 2014-15 to 156.88 billion in 2025-26 (CAGR 6.50%), with per capita availability up from 62 to 111 eggs per year. Meat production rose from 6.69 million tonnes to 10.63 million tonnes (CAGR 4.30%). Productivity of indigenous/non-descript cattle increased 65.25% from 2.36 to 3.9 kg/animal/day.",
+            "**Share in the economy:** Livestock GVA rose 17.20% between 2022-23 and 2024-25 (at 2022-23 base prices). In 2024-25 the sector accounted for 24.84% of agriculture and allied GVA and 4.80% of India's overall GVA (current prices).",
+            "**Delivery and finance:** 4,019 Mobile Veterinary Units (MVUs) operate in 29 States/UTs through toll-free number 1962, serving 1.53 crore farmers and treating 3.34 crore animals. More than 48.95 lakh fresh Kisan Credit Cards were sanctioned for animal husbandry and dairy farmers as on 30 November 2026; AHIDF supports dairy/meat processing, feed plants and breed improvement.",
+            "**Syllabus link and exam angle:** animal husbandry, dairy, livestock economy, schemes and credit. Remember 253.81 MT, 25%, 492 g/day, 24.84% of agri GVA, 4,019 MVUs (1962) and 48.95 lakh KCCs."
+          ]
+        ],
+        [
+          "h3",
+          "A2. Cooperation Year End 2026: PACS computerisation, 43,774 new societies and grain storage (PIB, 21 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Ministry and mandate:** The Ministry of Cooperation was created on 6 July 2021 with the vision 'Sahkar se Samriddhi'; the release counts 151 major initiatives in five years. Model bye-laws circulated to States/UTs let PACS undertake more than 25 business activities and broaden membership for women and SC/ST members; 32 States/UTs have adopted or aligned with them.",
+            "**PACS computerisation:** The project has an outlay of Rs 2,925.39 crore and puts functional PACS on a common ERP-based national software linked with NABARD through StCBs and DCCBs. As on date, 79,630 PACS from 31 States/UTs were sanctioned; 65,467 PACS are actively using the software (up from 47,155 on 2 January 2025), and hardware has been delivered to 70,491 PACS (about 88% of target).",
+            "**New multipurpose cooperatives:** A plan approved on 15 February 2023 aims to set up multipurpose PACS, dairy and fisheries cooperatives in every Panchayat/village over five years with support from NABARD, NDDB and NFDB. As on 25 November 2026, 43,774 new PACS, dairy and fishery cooperative societies were registered and 36,680 dairy and fisheries cooperatives strengthened.",
+            "**Decentralised grain storage and cash limits:** Warehouses, custom hiring centres and primary processing units are being created at PACS level by converging AIF, AMI, SMAM and PMFME. The cash deposit/payment limit for PACS and PCARDBs was raised from Rs 20,000 to Rs 2 lakh per member.",
+            "**Syllabus link and exam angle:** cooperatives, agricultural credit, PACS, storage and rural marketing. Remember 6 July 2021, >25 activities, Rs 2,925.39 crore outlay, 79,630 PACS sanctioned, 43,774 new societies and the 15 February 2023 approval date."
+          ]
+        ],
+        [
+          "h3",
+          "A3. Petroleum and Natural Gas Year-End 2026: E20, ethanol income and GOBARdhan CBG (PIB, 26 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Ethanol and farm income:** Ethanol blending in petrol rose from 38 crore litres in ESY 2013-14 to more than 1,100 crore litres in ESY 2025-26, achieving the 20% (E20) target under the National Policy on Biofuels 2018 as amended. Since ESY 2014-15 (up to November 2026), E20 delivered foreign-exchange savings of over Rs 2.32 lakh crore, substituted nearly 351 lakh tonnes of crude oil, avoided about 1,057 lakh tonnes of CO2 emissions and generated more than Rs 1.81 lakh crore in additional income for Indian farmers.",
+            "**Compressed biogas:** More than 217 CBG plants with about 2,000 tonnes per day (TPD) capacity are operational and 400+ are under construction. The central sector GOBARdhan scheme has an outlay of Rs 23,731 crore for FY 2026-27 to FY 2035-36; procurement of CBG by oil and gas marketing companies rose from 19,724 MT (FY 2023-24) to 96,513 MT (FY 2025-26).",
+            "**LPG and refining:** Active domestic LPG consumers reached 32.64 crore as on 1 November 2026, including 10.57 crore PMUY beneficiaries (16.63 crore on 1 April 2016; PMUY coverage from 62% to near saturation). India has 23 operating refineries with 267.1 MMTPA capacity (19 public, 3 private, 1 joint venture; 167.6 / 88.2 / 11.3 MMTPA) and expects about 300 MMTPA by 2030.",
+            "**Energy security:** Crude oil sourcing expanded from 27 countries in 2014 to 41 countries, and LNG from 6 to 15. PSU oil marketing companies operate 94,150 retail outlets, 9,295 CNG stations (from 783 in 2014), 1.80 crore PNG connections and 29,121 EV charging stations. Samudra Manthan is an Rs 84,084 crore national offshore exploration scheme; its first stratigraphic well AND-P-1 in the Andaman Basin was spudded on 27 January 2026.",
+            "**Syllabus link and exam angle:** energy, biofuels, agri-economy, environment and schemes. Link E20 to ethanol from sugarcane/maize and farmer income; GOBARdhan to CBG from cattle dung and agri-waste; PMUY to LPG; Samudra Manthan to offshore oil and gas exploration."
+          ]
+        ],
+        [
+          "h2",
+          "7.2 General Knowledge and current affairs"
+        ],
+        [
+          "h3",
+          "G1. Tourism Year-End 2026: tourism jobs, TTDI rank and Dholavira (PIB, 22 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Scale:** International Tourist Arrivals rose from 131 lakh in 2014 to 202.2 lakh in 2025 (+54.35%), and Domestic Tourist Visits from 128.3 crore to 428.5 crore (+234%). Tourism supported 9.9 crore jobs in 2025 (about 16.1% of all jobs in India, against 10.7% globally); tourism jobs grew 18% in 2024-25.",
+            "**Global rank:** India climbed from 40th (recalculated rank) in 2024 to 31st in the Travel and Tourism Development Index (TTDI) 2026, remaining the highest-ranked South Asian economy; its score rose 4.3%.",
+            "**UN Tourism villages:** Dholavira (Gujarat) was recognised as a Best Tourism Village 2026 by UN Tourism and Ahobilam (Andhra Pradesh) was selected for the Upgrade Programme, from over 260 applications from 65 countries.",
+            "**Schemes and facilitation:** Eight projects covering 495 tribal homestays were sanctioned; six PRASHAD projects were completed in 2026; 117 projects worth Rs 5,756.62 crore were sanctioned in 2024-25 and 2025-26 across tourism infrastructure schemes; 53 projects were sanctioned under Swadesh Darshan 2.0. e-Visa categories were rationalised from 13 to 9 and sub-categories from 49 to 23; a gratis 30-day multiple-entry e-Visa was extended to all 11 ASEAN Member States.",
+            "**Syllabus link and exam angle:** tourism, heritage, Harappan sites, schemes and current affairs. Link Dholavira to the Harappan Civilisation and its water reservoirs/signboard; link PRASHAD to pilgrimage tourism and Swadesh Darshan 2.0 to destination development."
+          ]
+        ],
+        [
+          "h3",
+          "G2. Ports, Shipping and Waterways Year-End 2026: 915 MT cargo, 218 MT inland waterways (PIB, 22 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Ports:** Major Ports handled 915.17 million tonnes of cargo in FY 2025-26, above the 904 MT target and up 7.06% year-on-year. Across the broader port sector, capacity reached 2,818 MT and total cargo handled was 1,668 MT.",
+            "**Inland waterways:** Cargo movement reached 218 MT in FY 2025-26 across 32 operational National Waterways, compared with 18 MT in FY 2013-14. Sixty-six community jetties along NW-1 serve about 4.5 crore users annually, and two Quick Pontoon Opening Mechanisms in Uttar Pradesh and Bihar cut vessel passage time from 48 hours to five minutes.",
+            "**Shipping and seafarers:** India became the world's largest ship-recycling nation in 2025 with a 35.4% global share. The Indian seafarer workforce reached 3.23 lakh (second globally). The e-Samudra platform offers 75 online services, and the Bharat Maritime Insurance Pool has USD 1.5 billion underwriting capacity.",
+            "**New initiatives:** Foundation stone for India's first port-based 150-TPD e-methanol plant at Kandla; tripartite MoU for India's first mega greenfield shipyard at Thoothukudi; Rs 10,000-crore Container Manufacturing Promotion Scheme to raise domestic capacity from 0.7 lakh to 7 lakh containers a year; 10 of 14 One Nation One Port Process (ONOP) reforms implemented in 2026 (the rest due by March 2027); Sagarmanthan 2026, the third Great Oceans Dialogue, held in New Delhi.",
+            "**Syllabus link and exam angle:** transport, ports, waterways, shipbuilding and current affairs. Remember 915.17 MT major-port cargo, 2,818 MT capacity, 218 MT inland waterways, 35.4% ship recycling and 3.23 lakh seafarers."
+          ]
+        ],
+        [
+          "h3",
+          "G3. Commerce and Industry Year-End 2026: exports US$ 862.8 billion and India-EU FTA (PIB, 23 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Trade in FY 2025-26:** Total exports of merchandise and services reached US$ 862.8 billion (from US$ 825.3 billion, +4.5%); total imports rose from US$ 919.9 billion to US$ 980.4 billion (+6.6%); the trade deficit widened to US$ 117.6 billion from US$ 94.6 billion.",
+            "**Momentum in FY 2026-27:** Combined exports in H1 (April-September 2026) reached a record US$ 479.0 billion, up 14.5% from US$ 418.3 billion in H1 FY 2025-26; imports were US$ 552.1 billion.",
+            "**Trade agreements:** India and the EU signed a Free Trade Agreement on 16 December 2026, linking markets of about USD 24 trillion (Rs 2,091.6 lakh crore) and nearly 2 billion people, together about 25% of global GDP and close to one-third of global trade. India continued implementing the India-EFTA TEPA, reviewing the ASEAN-India Trade in Goods Agreement (AITIGA), and engaging on a proposed trade agreement with the six-member GCC (joint statement on 24 February 2026).",
+            "**Export support:** The Rs 25,060-crore Export Promotion Mission was rolled out for export finance and competitiveness. Priorities include e-commerce exports, Districts as Export Hubs, a proposed Digital Trade Academy and faster Export Obligation Discharge Certificates (EODCs); APEDA, MPEDA and Commodity Boards continue promotion.",
+            "**Syllabus link and exam angle:** foreign trade, trade agreements, export schemes and current affairs. Remember US$ 862.8 billion total exports, US$ 117.6 billion deficit, India-EU FTA signed 16 December 2026, and Rs 25,060 crore Export Promotion Mission."
+          ]
+        ],
+        [
+          "h3",
+          "G4. Power Year-End 2026: 563 GW capacity, 271 GW peak demand, 0.2% shortage (PIB, 21 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Demand and supply:** India met a maximum power demand of about 271 GW in FY 2026-27 (up to October 2026), and the national energy shortage fell to 0.2% from 4.2% in FY 2013-14. Per capita electricity consumption rose to 1,488 kWh in 2025-26 from 957 kWh in 2013-14 (+55.5%).",
+            "**Capacity:** Installed generation capacity rose 126.15% from 249 GW on 31 March 2014 to 563.113 GW on 31 October 2026, with about 32.5 GW added in April-October 2026. Since April 2014, 227.1 GW of renewable capacity including large hydro was added (171.7 GW solar, 38.5 GW wind, 11.8 GW large hydro, 3.7 GW biomass, 1.4 GW small hydro).",
+            "**Transmission and distribution:** 77.5 GW of RE-linked inter-State transmission projects worth Rs 1,40,298 crore were approved in January-October 2026; about 335 GW of transmission network is needed to connect 280 GW of variable renewable energy by 2030. Under RDSS, 20.87 crore consumer smart meters, 54.91 lakh DT meters and 2.31 lakh feeder meters were sanctioned at Rs 1.39 lakh crore; AT&C losses fell to 15.04% in FY 2025 and the ACS-ARR gap to Rs 0.06/kWh.",
+            "**Storage and rules:** A new VGF scheme of Rs 14,500 crore was approved for 92 GWh of energy storage (30 GWh BESS, 60 GWh pumped storage, 2 GWh emerging technologies). The Electricity (Amendment) Rules, 2026 (13 March 2026) clarified captive generating plant ownership and permitted captive consumption through energy storage; cybersecurity regulations were notified.",
+            "**Syllabus link and exam angle:** energy, infrastructure, environment and current affairs. Remember 563.113 GW installed capacity, 271 GW peak demand, 0.2% shortage, 227.1 GW RE added since 2014, and the Rs 14,500-crore storage VGF (92 GWh)."
+          ]
+        ],
+        [
+          "h3",
+          "G5. Railways Year-End 2026: safety allocation Rs 1,20,389 crore, Kavach and 7 accidents (PIB, 26 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Safety:** Consequential train accidents fell to 7 in 2026-27 (up to November 2026). The 2026-27 Railway Budget provided a dedicated safety allocation of Rs 1,20,389 crore. Indian Railways renewed 6,972 track km with new rails and completed track renewal over 7,481 track km (up to November 2026).",
+            "**Kavach:** Kavach 4.0 was commissioned on 2,010 route km between January and November 2026, taking total rollout to 4,309 route km including Delhi-Mumbai and Delhi-Howrah; 4,551 locomotives received onboard Kavach in 2026, taking the total to 8,397. Kavach is the indigenous Automatic Train Protection system.",
+            "**Passenger services:** 170 Vande Bharat and 88 Amrit Bharat train services are running; 58 Amrit Bharat services were introduced in 2026. Video surveillance covers 3,890 stations and 631 manned level crossings were eliminated.",
+            "**High-speed rail:** The 508-km Mumbai-Ahmedabad High Speed Rail project reached about 64% physical progress as of November 2026; all 1,389.5 hectares of land were acquired; overhead equipment on the Surat-Bilimora section is live, track trials are expected by June 2027, and the first India-designed B-28 trainset is expected to roll out by the end of 2027.",
+            "**Syllabus link and exam angle:** transport, infrastructure, indigenisation and current affairs. Remember 7 accidents (to Nov 2026), Rs 1,20,389 crore safety allocation, Kavach 4,309 route km, and the 508-km Mumbai-Ahmedabad HSR with B-28 trainset."
+          ]
+        ],
+        [
+          "h3",
+          "G6. Chemicals and Petrochemicals Year-End 2026: BHAVYA Rasayan and RDI (PIB, 27 Dec 2026)"
+        ],
+        [
+          "bullets",
+          [
+            "**Chemical parks:** Bharat Audyogik Vikas Yojana Rasayan (BHAVYA Rasayan) will support States in setting up three dedicated chemical parks through a challenge-based selection process. It was approved by the Union Cabinet on 24 July 2026 and notified in the Gazette on 10 August 2026; guidelines have been issued and State proposals invited.",
+            "**Technology development:** Advanced chemicals, petrochemicals and material technologies were included under the Research, Development and Innovation (RDI) Scheme to support indigenous work in specialty chemicals, petrochemical intermediates, advanced polymers, high-performance materials and semiconductor-grade chemicals.",
+            "**India Chem 2026:** The biennial conference and expo (organised by the Department of Chemicals and Petrochemicals with FICCI) drew over 9,263 business visitors, 1,276 delegates, 142 speakers, 82 global CEOs and 153 exhibitors, with sessions on specialty chemicals, agrochemicals, petrochemicals, environment and infrastructure.",
+            "**Other structure:** Ten Plastic Parks have been approved in different States. HOCL's Kochi unit produces phenol, acetone and hydrogen peroxide; the Department also pursues quality monitoring of imported chemicals against BIS standards.",
+            "**Syllabus link and exam angle:** chemical industry, agrochemicals, petrochemicals, schemes and current affairs. Remember BHAVYA Rasayan = three chemical parks, Cabinet approval 24 July 2026, Gazette 10 August 2026; India Chem 2026; RDI covers specialty and semiconductor-grade chemicals."
+          ]
+        ],
+        [
+          "h2",
+          "7.3 One-line revision strip from the reading"
+        ],
+        [
+          "table",
+          [
+            [
+              "Item",
+              "One-line takeaway"
+            ],
+            [
+              "AHD Year-End 2026",
+              "Milk 253.81 MT (25% global; 492 g/day); egg 156.88 bn; meat 10.63 MT; 4,019 MVUs (1962); 48.95 lakh KCCs"
+            ],
+            [
+              "Cooperation Year End 2026",
+              "Ministry 6 July 2021; 43,774 new PACS/dairy/fishery societies; 79,630 PACS computerisation (Rs 2,925.39 crore); grain storage via AIF/AMI/SMAM/PMFME"
+            ],
+            [
+              "Petroleum Year-End 2026",
+              "E20 1,100+ crore litres; Rs 1.81 lakh crore farmer income; 32.64 crore LPG consumers (10.57 crore PMUY); refining 267.1 MMTPA; GOBARdhan Rs 23,731 crore"
+            ],
+            [
+              "Tourism Year-End 2026",
+              "ITAs 202.2 lakh; DTVs 428.5 crore; 9.9 crore jobs; TTDI 31st; Dholavira Best Tourism Village 2026"
+            ],
+            [
+              "Ports Year-End 2026",
+              "Major ports 915.17 MT; capacity 2,818 MT; inland waterways 218 MT; ship recycling 35.4%; ONOP 10/14"
+            ],
+            [
+              "Commerce Year-End 2026",
+              "Exports US$ 862.8 bn; deficit US$ 117.6 bn; H1 FY27 exports US$ 479.0 bn; India-EU FTA 16 Dec 2026; EPM Rs 25,060 crore"
+            ],
+            [
+              "Power Year-End 2026",
+              "Capacity 563.113 GW; peak demand 271 GW; shortage 0.2%; per capita 1,488 kWh; storage VGF Rs 14,500 crore (92 GWh)"
+            ],
+            [
+              "Railways Year-End 2026",
+              "7 accidents (to Nov 2026); safety Rs 1,20,389 crore; Kavach 4,309 route km; 170 Vande Bharat; 508-km HSR ~64%"
+            ],
+            [
+              "Chemicals Year-End 2026",
+              "BHAVYA Rasayan - 3 chemical parks (approved 24 July 2026); RDI includes advanced chemicals; India Chem 2026 - 9,263 visitors"
+            ]
+          ],
+          [
+            1.65,
+            4.2
+          ],
+          7.8
+        ],
+        [
+          "h1",
+          "8. Self-test - 15 questions (25 minutes)"
+        ],
+        [
+          "callout",
+          "**Instructions:** answer on paper without looking at the notes. The 15 questions cover all 18 misses from the 26 Dec quiz plus their immediate neighbours. Score 1 mark each (Q14 is a four-part quick check and counts as 1 mark only if all four parts are right); aim for 12 or more. If you miss a QA question, write which formula family it belongs to before checking the key."
+        ],
+        [
+          "numbers",
+          [
+            "Which tag colour identifies Certified Seed produced from Foundation Seed in India's seed certification system?",
+            "Name the soil conservation practice in which ploughing and planting are done along lines of equal elevation across a slope.",
+            "Name the phytoplasma disease of sugarcane that produces excessive thin grassy shoots instead of healthy millable canes.",
+            "Which marine pelagic fish, Sardinella longiceps, contributes heavily to landings along the Kerala-Karnataka coast?",
+            "Which bacterium causes brown rot (bacterial wilt) of potato, with browning of vascular rings and bacterial ooze from cut tubers?",
+            "Where were the 20th Asian Games 2026 held, and how many total medals did India win there?",
+            "How many medals did India win at the 2026 Asian Para Games, and what was its gold medal count?",
+            "Which city hosted the 10th BRICS Industry Ministers' Meeting on 6 August 2026 under India's BRICS Chairship?",
+            "Which pass in Ladakh connects Leh with the Shyok and Nubra valleys?",
+            "Which Article of the Constitution empowers Parliament to regulate the right of citizenship by law?",
+            "Which ancient university in Bihar was patronised by Gupta and Pala rulers before being destroyed in the late twelfth century?",
+            "Which human organ secretes bile, and which organ stores and concentrates it?",
+            "In which atmospheric layer is the highest concentration of ozone found?",
+            "English four-part check: (i) one word for 'a person who believes pleasure is the highest good'; (ii) correct spelling: Acknowlegement / Acknowledgement; (iii) fill in: 'Timely vaccination can ____ major livestock outbreaks' (provoke / accelerate / avert / worsen); (iv) choose the sentence avoiding a dangling modifier: (a) Walking through the orchard, the citrus trees looked heavily pruned. (b) Walking through the orchard, the irrigation pipes leaked steadily. (c) Walking through the orchard, the inspector noticed heavily pruned citrus trees. (d) Walking through the orchard, dark clouds covered the western ridge.",
+            "If theta is acute and sin(theta) = 3/5, find cos(theta), tan(theta) and sec(theta)."
+          ]
+        ],
+        [
+          "h2",
+          "Answer key"
+        ],
+        [
+          "table",
+          [
+            [
+              "Q",
+              "Answer",
+              "Revision pointer"
+            ],
+            [
+              "1",
+              "Azure blue",
+              "Section 3.1 - breeder golden yellow; foundation white; truthfully labelled opal green"
+            ],
+            [
+              "2",
+              "Contour farming",
+              "Section 3.2 - ridges run across the slope; downslope furrowing speeds erosion"
+            ],
+            [
+              "3",
+              "Grassy shoot disease (GSD)",
+              "Section 3.3 - phytoplasma; infected setts and leafhoppers; red rot is fungal"
+            ],
+            [
+              "4",
+              "Indian oil sardine (Sardinella longiceps)",
+              "Section 3.4 - west-coast pelagic; Catla, Rohu and common carp are freshwater"
+            ],
+            [
+              "5",
+              "Ralstonia solanacearum",
+              "Section 3.5 - brown rot/bacterial wilt; late blight = Phytophthora infestans"
+            ],
+            [
+              "6",
+              "Aichi-Nagoya, Japan; 85 medals (21 gold, 27 silver, 37 bronze)",
+              "Section 4.1 - 19 Sep-4 Oct 2026; India 4th; Hangzhou hosted 2022"
+            ],
+            [
+              "7",
+              "114 medals (30 gold, 35 silver, 49 bronze)",
+              "Section 4.1 - 18-24 Oct 2026; India 4th; best-ever"
+            ],
+            [
+              "8",
+              "Jaipur, Rajasthan",
+              "Section 4.2 - 10th Industry Ministers' Meeting, 6 Aug 2026, PartNIR; 16th Trade Ministers' Meeting also Jaipur, 7 Aug"
+            ],
+            [
+              "9",
+              "Khardung La",
+              "Section 4.3 - Leh-Nubra/Shyok; Rohtang is Manali-Lahaul"
+            ],
+            [
+              "10",
+              "Article 11",
+              "Section 4.4 - Part II (Articles 5-11); Article 19 is right to freedom"
+            ],
+            [
+              "11",
+              "Nalanda Mahavihara",
+              "Section 4.5 - Gupta and Pala patronage; destroyed c. 1193; Xuanzang and Yijing; Takshashila is in Pakistan"
+            ],
+            [
+              "12",
+              "Liver secretes bile; gallbladder stores and concentrates it",
+              "Section 4.6 - pancreas secretes pancreatic juice and insulin; bile emulsifies fat"
+            ],
+            [
+              "13",
+              "Stratosphere",
+              "Section 4.7 - ozone layer 15-35 km; absorbs UV-B; mesosphere is where meteors burn up"
+            ],
+            [
+              "14",
+              "(i) Hedonist; (ii) Acknowledgement; (iii) avert; (iv) (c)",
+              "Section 5 - ascetic practises self-denial; ack-n-o-w-l-e-d-g-e-m-e-n-t; avert = prevent; the inspector is the one walking"
+            ],
+            [
+              "15",
+              "cos = 4/5; tan = 3/4; sec = 5/4",
+              "Section 6.2 - 3-4-5 triangle; adjacent 4; sec = 1/cos"
+            ]
+          ],
+          [
+            0.35,
+            2.45,
+            3.05
+          ],
+          7.8
+        ],
+        [
+          "h1",
+          "9. Sources, verification and how this series works"
+        ],
+        [
+          "h2",
+          "9.1 Source list (all accessed 29 December 2026)"
+        ],
+        [
+          "table",
+          [
+            [
+              "Ref",
+              "Source and date",
+              "Used for"
+            ],
+            [
+              "S1",
+              "PIB Release ID 2350248, 16 Dec 2026 (Animal Husbandry and Dairying Year-End Review 2026)",
+              "Reading A1; animal husbandry facts"
+            ],
+            [
+              "S2",
+              "PIB Release ID 2352557, 21 Dec 2026 (Year Ender 2026 - Ministry of Cooperation)",
+              "Reading A2; PACS and grain storage"
+            ],
+            [
+              "S3",
+              "PIB Release ID 2355441, 26 Dec 2026 (Petroleum and Natural Gas Year-End Review 2026)",
+              "Reading A3; E20, LPG and GOBARdhan"
+            ],
+            [
+              "S4",
+              "PIB Release ID 2352891, 22 Dec 2026 (Ministry of Tourism Year-End Review 2026)",
+              "Reading G1; tourism and Dholavira"
+            ],
+            [
+              "S5",
+              "PIB Release ID 2352853, 22 Dec 2026 (Ports, Shipping and Waterways Year-End Review 2026)",
+              "Reading G2; ports and waterways"
+            ],
+            [
+              "S6",
+              "PIB Release ID 2353688, 23 Dec 2026 (Department of Commerce Year-End Review 2026)",
+              "Reading G3; exports and trade agreements"
+            ],
+            [
+              "S7",
+              "PIB Release ID 2352234, 21 Dec 2026 (Ministry of Power Year-End Review 2026)",
+              "Reading G4; power capacity and RDSS"
+            ],
+            [
+              "S8",
+              "PIB Release ID 2355519, 26 Dec 2026 (Ministry of Railways Year-End Review 2026)",
+              "Reading G5; safety, Kavach and HSR"
+            ],
+            [
+              "S9",
+              "PIB Release ID 2355606, 27 Dec 2026 (Chemicals and Petrochemicals Year-End Review 2026)",
+              "Reading G6; BHAVYA Rasayan and RDI"
+            ],
+            [
+              "S10",
+              "PIB Release ID 2350528, 16 Dec 2026 (Sports Year-End Review 2026) and PIB Release ID 2332462, 4 Nov 2026",
+              "Quiz check: Asian Games 85; Asian Para Games 114; CWG 39 medals"
+            ],
+            [
+              "S11",
+              "PIB Release ID 2295733, 6 Aug 2026 (Tenth BRICS Industry Ministers' Meeting, Jaipur)",
+              "Quiz check: BRICS Jaipur, 6 Aug 2026, PartNIR"
+            ],
+            [
+              "S12",
+              "PIB Release ID 2282525, 8 Jul 2026 (AISHE reports) and PIB Release ID 2354566, 24 Dec 2026 (Higher Education Year-End Review)",
+              "Quiz check: AISHE 2023-24 GER 30; enrolment 4.50 crore; GPI 1.08"
+            ],
+            [
+              "S13",
+              "Official NobelPrize.org 2026 Chemistry prize page (Kagan and Soai); accessed 29 Dec 2026",
+              "Quiz check: 2026 Nobel Chemistry (Q3 correct)"
+            ],
+            [
+              "S14",
+              "Daily quiz export (ExamForge, 29 Dec 2026): QUIZ_SYSTEM/daily_quiz_results/2026-12-26_asrb_prelims_daily_quiz.json",
+              "Score, error map, topic-wise leaks"
+            ],
+            [
+              "S15",
+              "ICAR-ASRB Notification F. No. 2(2)/2025-Exam dated 11.11.2026 and syllabus OM dated 28.09.2026",
+              "Paper-I pattern and syllabus scope"
+            ]
+          ],
+          [
+            0.42,
+            3.55,
+            1.78
+          ],
+          7.2
+        ],
+        [
+          "small",
+          "PIB releases are available on pib.gov.in by Release ID; ICAR releases on icar.org.in; Nobel pages on nobelprize.org. Facts are dated as published; if any later correction appears, the official release prevails. Examination dates, vacancies and timings are not covered here - see the official notification folders and 02_EXAM_DATES_AND_TIMINGS. Static facts in Sections 3-6 follow standard syllabus references and the quiz answer key."
+        ],
+        [
+          "h2",
+          "9.2 Status labels used in this repository"
+        ],
+        [
+          "table",
+          [
+            [
+              "Label",
+              "Meaning"
+            ],
+            [
+              "OFFICIALLY CONFIRMED",
+              "Stated in an official ASRB / ICAR / Government document or release"
+            ],
+            [
+              "TENTATIVE",
+              "Indicative only, subject to official announcement"
+            ],
+            [
+              "NOT ANNOUNCED",
+              "No official announcement available as on the date checked"
+            ],
+            [
+              "HISTORICAL REFERENCE",
+              "Past event or old paper, not current"
+            ],
+            [
+              "Original AI-assisted notes",
+              "Prepared in this repository for revision; not an official publication"
+            ]
+          ],
+          [
+            1.5,
+            4.25
+          ],
+          7.6
+        ],
+        [
+          "h2",
+          "9.3 How this digest is updated (the daily habit)"
+        ],
+        [
+          "bullets",
+          [
+            "Whenever a daily quiz result or newspaper-style syllabus item is shared, a new revision PDF is added to 14_PRELIMS_REVISION_DIGEST/ and pushed to git. If the share is for the same date as an existing PDF, the new material is appended at the END of that same PDF as an 'APPENDED UPDATE' (earlier pages stay in order); a new date gets a new source JSON and PDF and earlier PDFs are never overwritten.",
+            "Each contribution = quiz error review (weak and around-the-syllabus topics) + a topic-wise practice plan where needed + syllabus-linked GK/Agriculture reading + self-test. Only syllabus-relevant news is included."
+          ]
+        ],
+        [
+          "note",
+          "Disclaimer: This digest is original AI-assisted revision material prepared for personal study, based on the sources above. It is not an ASRB, ICAR, PIB, RBI or Government publication, and it does not guarantee any score. In case of any difference, the official notification, syllabus and official releases prevail."
+        ]
+      ]
+    }
+  ]
+}

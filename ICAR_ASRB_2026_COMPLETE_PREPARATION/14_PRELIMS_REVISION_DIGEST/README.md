@@ -22,6 +22,7 @@ Generator: `build/gen_prelims_digest.py <YYYY-MM-DD>` (uses `build/docgen.py` `b
 |---|---|---|---|
 | 2026-12-24 | `Prelims_Revision_Digest_2026-12-24.pdf` | 17 | ASRB Prelims Daily Quiz, 60 Q (33/60, 55%) shared 24 Dec 2026; archived at `QUIZ_SYSTEM/daily_quiz_results/2026-12-24_asrb_prelims_daily_quiz.json` |
 | 2026-12-25 | `Prelims_Revision_Digest_2026-12-25.pdf` | 18 | ASRB Prelims Daily Quiz (60 Q, 37/60, 31.25/60 = 52.08%) of 25 Dec 2026, shared 28 Dec 2026; archived at `QUIZ_SYSTEM/daily_quiz_results/2026-12-25_asrb_prelims_daily_quiz.json` |
+| 2026-12-26 | `Prelims_Revision_Digest_2026-12-26.pdf` | 19 | ASRB Prelims Daily Quiz (60 Q, 42/60, 37.5/60 = 62.50%) of 26 Dec 2026, shared 29 Dec 2026; archived at `QUIZ_SYSTEM/daily_quiz_results/2026-12-26_asrb_prelims_daily_quiz.json` |
 
 ### What is inside the 24 Dec 2026 edition
 1. Today's error map (section scores, accuracy, negative-marking cost, leaks)
@@ -43,6 +44,17 @@ Generator: `build/gen_prelims_digest.py <YYYY-MM-DD>` (uses `build/docgen.py` `b
 7. Syllabus-linked reading - GK and Agriculture (8 verified items from PIB releases, 22-28 Dec 2026: ICAR 2026 at a Glance, ICAR animal/fisheries science, Fisheries Year-End 2026, MNRE Year-End 2026, MeitY Year-End 2026, Mines Year-End 2026, Science & Technology Year-End 2026, Higher Education Year-End 2026)
 8. Self-test - 15 questions with answer key covering the 23 misses and the weekend QA plan
 9. Sources (PIB Release IDs, official Nobel pages, EU Council/MEA releases, quiz export, official notification), status labels, update rules
+
+### What is inside the 26 Dec 2026 edition
+1. Today's error map (4 sections, 37.5/60 = 62.5%, 18 wrong, 4.5 marks lost to negative marking, difficulty accuracy, pace vs 36-minute timer)
+2. Topic-wise error list - all 18 misses with your answer, correct answer and one-line fix
+3. Focus Zone A - General Agriculture (seed certification tag colours, contour farming and soil conservation, sugarcane grassy shoot disease, west-coast oil sardine, potato brown rot, around-the-syllabus quick recall)
+4. Focus Zone B - General Knowledge (2026 Asian Games, Asian Para Games and Commonwealth Games, BRICS Jaipur 2026, mountain passes, Article 11 and citizenship, ancient centres of learning, liver/bile, atmosphere and ozone, already-correct GK facts)
+5. Focus Zone C - General English (hedonist/ascetic and character words, spelling bank including acknowledgement, avert and context vocabulary, dangling modifiers, grammar warm-up, practice set + key)
+6. Focus Zone D - Quantitative Aptitude (14/15 scorecard, Q60 sin -> cos -> sec right-triangle map, 10-question maintenance drill + key, keep-warm formulae, link to the 2-3 January 2027 weekend plan from the 25 Dec edition)
+7. Syllabus-linked reading - GK and Agriculture (9 verified items from PIB releases, 16-27 Dec 2026: Animal Husbandry & Dairying, Cooperation, Petroleum & Natural Gas, Tourism, Ports/Shipping/Waterways, Commerce & Industry, Power, Railways, Chemicals & Petrochemicals)
+8. Self-test - 15 questions with answer key covering all 18 misses
+9. Sources (PIB Release IDs, NobelPrize.org, quiz export, official notification), status labels, update rules
 
 ## Update workflow (do this whenever a quiz result or reading item is shared)
 
